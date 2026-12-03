@@ -1,0 +1,465 @@
+<mujoco model="std_wholebody_pick_and_place">
+  <compiler angle="radian" meshdir="../../assets/robot/meshes" autolimits="true" inertiafromgeom="false" />
+  <option timestep="0.002" integrator="implicitfast" gravity="0 0 -9.81" cone="elliptic" iterations="80" />
+  <size njmax="3000" nconmax="1000" />
+  <visual>
+    <global offwidth="1280" offheight="960" />
+    <quality shadowsize="2048" />
+  </visual>
+  <default>
+    <joint damping="2" armature="0.02" />
+    <geom friction="1 0.01 0.001" solref="0.008 1" solimp="0.95 0.99 0.001" />
+  </default>
+  <asset>
+    <texture name="floor_tex" type="2d" builtin="checker" rgb1="0.18 0.22 0.25" rgb2="0.25 0.29 0.32" width="512" height="512" />
+    <material name="floor_mat" texture="floor_tex" texrepeat="4 4" />
+    <mesh name="A_left_Degree1_link" file="A_left_Degree1_link.STL" />
+    <mesh name="A_left_Degree2_link" file="A_left_Degree2_link.STL" />
+    <mesh name="A_left_Degree3_link" file="A_left_Degree3_link.STL" />
+    <mesh name="A_left_Degree4_link" file="A_left_Degree4_link.STL" />
+    <mesh name="A_left_Degree5_link" file="A_left_Degree5_link.STL" />
+    <mesh name="A_left_Degree6_link" file="A_left_Degree6_link.STL" />
+    <mesh name="A_left_Degree7_link" file="A_left_Degree7_link.STL" />
+    <mesh name="A_left_Degree8_link" file="A_left_Degree8_link.STL" />
+    <mesh name="A_left_Degree9_link" file="A_left_Degree9_link.STL" />
+    <mesh name="A_right_Degree1_link" file="A_right_Degree1_link.STL" />
+    <mesh name="A_right_Degree2_link" file="A_right_Degree2_link.STL" />
+    <mesh name="A_right_Degree3_link" file="A_right_Degree3_link.STL" />
+    <mesh name="A_right_Degree4_link" file="A_right_Degree4_link.STL" />
+    <mesh name="A_right_Degree5_link" file="A_right_Degree5_link.STL" />
+    <mesh name="A_right_Degree6_link" file="A_right_Degree6_link.STL" />
+    <mesh name="A_right_Degree7_link" file="A_right_Degree7_link.STL" />
+    <mesh name="A_right_Degree8_link" file="A_right_Degree8_link.STL" />
+    <mesh name="A_right_Degree9_link" file="A_right_Degree9_link.STL" />
+    <mesh name="C_Link" file="C_Link.obj" />
+    <mesh name="D_behind_Link" file="D_behind_Link.obj" />
+    <mesh name="D_left_Link" file="D_left_Link.obj" />
+    <mesh name="D_right_Link" file="D_right_Link.obj" />
+    <mesh name="H_Degree1_Link" file="H_Degree1_Link.STL" />
+    <mesh name="H_Degree2_link" file="H_Degree2_link.STL" />
+    <mesh name="H_Degree3_link" file="H_Degree3_link.STL" />
+    <mesh name="base_link" file="base_link.STL" />
+    <mesh name="left_pad_8" file="padding/left_pad_8.obj" />
+    <mesh name="left_pad_8_part_00" file="padding/left_pad_8_part_00.obj" />
+    <mesh name="left_pad_8_part_01" file="padding/left_pad_8_part_01.obj" />
+    <mesh name="left_pad_8_part_02" file="padding/left_pad_8_part_02.obj" />
+    <mesh name="left_pad_8_part_03" file="padding/left_pad_8_part_03.obj" />
+    <mesh name="left_pad_8_part_04" file="padding/left_pad_8_part_04.obj" />
+    <mesh name="left_pad_8_part_05" file="padding/left_pad_8_part_05.obj" />
+    <mesh name="left_pad_8_part_06" file="padding/left_pad_8_part_06.obj" />
+    <mesh name="left_pad_8_part_07" file="padding/left_pad_8_part_07.obj" />
+    <mesh name="left_pad_8_part_08" file="padding/left_pad_8_part_08.obj" />
+    <mesh name="left_pad_8_part_09" file="padding/left_pad_8_part_09.obj" />
+    <mesh name="left_pad_8_part_10" file="padding/left_pad_8_part_10.obj" />
+    <mesh name="left_pad_8_part_11" file="padding/left_pad_8_part_11.obj" />
+    <mesh name="left_pad_8_part_12" file="padding/left_pad_8_part_12.obj" />
+    <mesh name="left_pad_8_part_13" file="padding/left_pad_8_part_13.obj" />
+    <mesh name="left_pad_8_part_14" file="padding/left_pad_8_part_14.obj" />
+    <mesh name="left_pad_8_part_15" file="padding/left_pad_8_part_15.obj" />
+    <mesh name="left_pad_8_part_16" file="padding/left_pad_8_part_16.obj" />
+    <mesh name="left_pad_8_part_17" file="padding/left_pad_8_part_17.obj" />
+    <mesh name="left_pad_8_part_18" file="padding/left_pad_8_part_18.obj" />
+    <mesh name="left_pad_8_part_19" file="padding/left_pad_8_part_19.obj" />
+    <mesh name="left_pad_8_part_20" file="padding/left_pad_8_part_20.obj" />
+    <mesh name="left_pad_8_part_21" file="padding/left_pad_8_part_21.obj" />
+    <mesh name="left_pad_8_part_22" file="padding/left_pad_8_part_22.obj" />
+    <mesh name="left_pad_8_part_23" file="padding/left_pad_8_part_23.obj" />
+    <mesh name="left_pad_8_part_24" file="padding/left_pad_8_part_24.obj" />
+    <mesh name="left_pad_8_part_25" file="padding/left_pad_8_part_25.obj" />
+    <mesh name="left_pad_9" file="padding/left_pad_9.obj" />
+    <mesh name="left_pad_9_part_00" file="padding/left_pad_9_part_00.obj" />
+    <mesh name="left_pad_9_part_01" file="padding/left_pad_9_part_01.obj" />
+    <mesh name="left_pad_9_part_02" file="padding/left_pad_9_part_02.obj" />
+    <mesh name="left_pad_9_part_03" file="padding/left_pad_9_part_03.obj" />
+    <mesh name="left_pad_9_part_04" file="padding/left_pad_9_part_04.obj" />
+    <mesh name="left_pad_9_part_05" file="padding/left_pad_9_part_05.obj" />
+    <mesh name="left_pad_9_part_06" file="padding/left_pad_9_part_06.obj" />
+    <mesh name="left_pad_9_part_07" file="padding/left_pad_9_part_07.obj" />
+    <mesh name="left_pad_9_part_08" file="padding/left_pad_9_part_08.obj" />
+    <mesh name="left_pad_9_part_09" file="padding/left_pad_9_part_09.obj" />
+    <mesh name="left_pad_9_part_10" file="padding/left_pad_9_part_10.obj" />
+    <mesh name="left_pad_9_part_11" file="padding/left_pad_9_part_11.obj" />
+    <mesh name="left_pad_9_part_12" file="padding/left_pad_9_part_12.obj" />
+    <mesh name="left_pad_9_part_13" file="padding/left_pad_9_part_13.obj" />
+    <mesh name="left_pad_9_part_14" file="padding/left_pad_9_part_14.obj" />
+    <mesh name="left_pad_9_part_15" file="padding/left_pad_9_part_15.obj" />
+    <mesh name="left_pad_9_part_16" file="padding/left_pad_9_part_16.obj" />
+    <mesh name="left_pad_9_part_17" file="padding/left_pad_9_part_17.obj" />
+    <mesh name="left_pad_9_part_18" file="padding/left_pad_9_part_18.obj" />
+    <mesh name="left_pad_9_part_19" file="padding/left_pad_9_part_19.obj" />
+    <mesh name="left_pad_9_part_20" file="padding/left_pad_9_part_20.obj" />
+    <mesh name="left_pad_9_part_21" file="padding/left_pad_9_part_21.obj" />
+    <mesh name="left_pad_9_part_22" file="padding/left_pad_9_part_22.obj" />
+    <mesh name="left_pad_9_part_23" file="padding/left_pad_9_part_23.obj" />
+    <mesh name="left_pad_9_part_24" file="padding/left_pad_9_part_24.obj" />
+    <mesh name="left_pad_9_part_25" file="padding/left_pad_9_part_25.obj" />
+    <mesh name="right_pad_8" file="padding/right_pad_8.obj" />
+    <mesh name="right_pad_8_part_00" file="padding/right_pad_8_part_00.obj" />
+    <mesh name="right_pad_8_part_01" file="padding/right_pad_8_part_01.obj" />
+    <mesh name="right_pad_8_part_02" file="padding/right_pad_8_part_02.obj" />
+    <mesh name="right_pad_8_part_03" file="padding/right_pad_8_part_03.obj" />
+    <mesh name="right_pad_8_part_04" file="padding/right_pad_8_part_04.obj" />
+    <mesh name="right_pad_8_part_05" file="padding/right_pad_8_part_05.obj" />
+    <mesh name="right_pad_8_part_06" file="padding/right_pad_8_part_06.obj" />
+    <mesh name="right_pad_8_part_07" file="padding/right_pad_8_part_07.obj" />
+    <mesh name="right_pad_8_part_08" file="padding/right_pad_8_part_08.obj" />
+    <mesh name="right_pad_8_part_09" file="padding/right_pad_8_part_09.obj" />
+    <mesh name="right_pad_8_part_10" file="padding/right_pad_8_part_10.obj" />
+    <mesh name="right_pad_8_part_11" file="padding/right_pad_8_part_11.obj" />
+    <mesh name="right_pad_8_part_12" file="padding/right_pad_8_part_12.obj" />
+    <mesh name="right_pad_8_part_13" file="padding/right_pad_8_part_13.obj" />
+    <mesh name="right_pad_8_part_14" file="padding/right_pad_8_part_14.obj" />
+    <mesh name="right_pad_8_part_15" file="padding/right_pad_8_part_15.obj" />
+    <mesh name="right_pad_8_part_16" file="padding/right_pad_8_part_16.obj" />
+    <mesh name="right_pad_8_part_17" file="padding/right_pad_8_part_17.obj" />
+    <mesh name="right_pad_8_part_18" file="padding/right_pad_8_part_18.obj" />
+    <mesh name="right_pad_8_part_19" file="padding/right_pad_8_part_19.obj" />
+    <mesh name="right_pad_8_part_20" file="padding/right_pad_8_part_20.obj" />
+    <mesh name="right_pad_8_part_21" file="padding/right_pad_8_part_21.obj" />
+    <mesh name="right_pad_8_part_22" file="padding/right_pad_8_part_22.obj" />
+    <mesh name="right_pad_8_part_23" file="padding/right_pad_8_part_23.obj" />
+    <mesh name="right_pad_8_part_24" file="padding/right_pad_8_part_24.obj" />
+    <mesh name="right_pad_8_part_25" file="padding/right_pad_8_part_25.obj" />
+    <mesh name="right_pad_9" file="padding/right_pad_9.obj" />
+    <mesh name="right_pad_9_part_00" file="padding/right_pad_9_part_00.obj" />
+    <mesh name="right_pad_9_part_01" file="padding/right_pad_9_part_01.obj" />
+    <mesh name="right_pad_9_part_02" file="padding/right_pad_9_part_02.obj" />
+    <mesh name="right_pad_9_part_03" file="padding/right_pad_9_part_03.obj" />
+    <mesh name="right_pad_9_part_04" file="padding/right_pad_9_part_04.obj" />
+    <mesh name="right_pad_9_part_05" file="padding/right_pad_9_part_05.obj" />
+    <mesh name="right_pad_9_part_06" file="padding/right_pad_9_part_06.obj" />
+    <mesh name="right_pad_9_part_07" file="padding/right_pad_9_part_07.obj" />
+    <mesh name="right_pad_9_part_08" file="padding/right_pad_9_part_08.obj" />
+    <mesh name="right_pad_9_part_09" file="padding/right_pad_9_part_09.obj" />
+    <mesh name="right_pad_9_part_10" file="padding/right_pad_9_part_10.obj" />
+    <mesh name="right_pad_9_part_11" file="padding/right_pad_9_part_11.obj" />
+    <mesh name="right_pad_9_part_12" file="padding/right_pad_9_part_12.obj" />
+    <mesh name="right_pad_9_part_13" file="padding/right_pad_9_part_13.obj" />
+    <mesh name="right_pad_9_part_14" file="padding/right_pad_9_part_14.obj" />
+    <mesh name="right_pad_9_part_15" file="padding/right_pad_9_part_15.obj" />
+    <mesh name="right_pad_9_part_16" file="padding/right_pad_9_part_16.obj" />
+    <mesh name="right_pad_9_part_17" file="padding/right_pad_9_part_17.obj" />
+    <mesh name="right_pad_9_part_18" file="padding/right_pad_9_part_18.obj" />
+    <mesh name="right_pad_9_part_19" file="padding/right_pad_9_part_19.obj" />
+    <mesh name="right_pad_9_part_20" file="padding/right_pad_9_part_20.obj" />
+    <mesh name="right_pad_9_part_21" file="padding/right_pad_9_part_21.obj" />
+    <mesh name="right_pad_9_part_22" file="padding/right_pad_9_part_22.obj" />
+    <mesh name="right_pad_9_part_23" file="padding/right_pad_9_part_23.obj" />
+    <mesh name="right_pad_9_part_24" file="padding/right_pad_9_part_24.obj" />
+    <mesh name="right_pad_9_part_25" file="padding/right_pad_9_part_25.obj" />
+  </asset>
+  <worldbody>
+    <light pos="1 -1 3" dir="-0.3 0 -1" diffuse="0.8 0.8 0.8" />
+    <light pos="0 2 2" dir="0 -1 -1" diffuse="0.5 0.5 0.5" />
+    <geom name="floor" type="plane" size="3 3 .1" material="floor_mat" contype="1" conaffinity="3" />
+    <camera name="overview" pos="2 -2 1.7" xyaxes=".724 .690 0 -.210 .220 .952" fovy="50" />
+    <camera name="front" pos="1.7 .3 1.2" xyaxes="0 1 0 -.35 0 .94" />
+    <geom name="table" type="box" pos=".67 .25 .405" size=".29 .39 .025" rgba=".55 .38 .23 1" contype="1" conaffinity="3" />
+    <geom type="box" pos="0.32 -0.1 0.19" size=".025 .025 .19" rgba=".25 .25 .27 1" contype="1" conaffinity="3" />
+    <geom type="box" pos="0.32 0.6 0.19" size=".025 .025 .19" rgba=".25 .25 .27 1" contype="1" conaffinity="3" />
+    <geom type="box" pos="0.82 -0.1 0.19" size=".025 .025 .19" rgba=".25 .25 .27 1" contype="1" conaffinity="3" />
+    <geom type="box" pos="0.82 0.6 0.19" size=".025 .025 .19" rgba=".25 .25 .27 1" contype="1" conaffinity="3" />
+    <site name="target" type="cylinder" pos=".4 .28 .432" size=".055 .001" rgba="0.1 0.85 0.25 .55" />
+    <body name="base_footprint" pos="0 0 .055">
+      <body name="base_link" pos="0 0 0" quat="1 0 0 0">
+        <inertial pos="-0.0692290284006728 -0.00111167357139812 0.209437375706228" mass="13.9911595310973" fullinertia="0.228662864752 0.212945028652 0.173634455705 1.31797608624e-05 -0.000141913206055 -8.90835491728e-06" />
+        <geom name="base_link_visual_0" type="mesh" mesh="base_link" rgba="1 1 1 0.25" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="base_link_collision_0" type="mesh" mesh="base_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="1 0 0 0" />
+        <body name="D_left_Link" pos="0.124001411462432 0.214776659431165 0.0394999999999984" quat="-8.07772166726e-16 -0.499999925418 0.866025446844 1.39910271197e-15">
+          <inertial pos="-0.0240948939952943 3.58171314997213E-06 2.37958559246021E-06" mass="0.462675291076093" fullinertia="0.00117970810754 0.000678082524171 0.000678146178961 -1.3223734365e-08 -5.40665732652e-08 1.66871306835e-08" />
+          <geom name="D_left_Link_visual_0" type="mesh" mesh="D_left_Link" rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="D_left_Link_collision_0" type="mesh" mesh="D_left_Link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="1 0 0 0" />
+        </body>
+        <body name="D_right_Link" pos="0.124001337476132 -0.214776702147174 0.0394999999999984" quat="1.39910257284e-15 0.866025360724 -0.500000074582 -8.07772407707e-16">
+          <inertial pos="0.0240948966081713 -3.59252464567084E-06 2.36954156596081E-06" mass="0.462675301767314" fullinertia="0.00117970829542 0.000678082536967 0.000678146376883 -1.33318342011e-08 5.40747822434e-08 -1.66481261178e-08" />
+          <geom name="D_right_Link_visual_0" type="mesh" mesh="D_right_Link" rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="D_right_Link_collision_0" type="mesh" mesh="D_right_Link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="1 0 0 0" />
+        </body>
+        <body name="D_behind_Link" pos="-0.248002748938563 0 0.0394999999999985" quat="8.61200367188e-08 0 0 1">
+          <inertial pos="0.0240948893263476 3.57748299442684E-06 -2.37421673376925E-06" mass="0.462675307874263" fullinertia="0.00117970817372 0.000678082469947 0.000678146349619 1.33699502731e-08 -5.40500446589e-08 -1.65585453809e-08" />
+          <geom name="D_behind_Link_visual_0" type="mesh" mesh="D_behind_Link" rgba="0.776470588235294 0.756862745098039 0.737254901960784 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="D_behind_Link_collision_0" type="mesh" mesh="D_behind_Link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="1 0 0 0" />
+        </body>
+        <body name="C_Link" pos="-0.0475812630478771 0 0.76688026546364" quat="0.999999967885 0 -0.000253435349547 0">
+          <inertial pos="0.0651609981031324 -4.56560665158812E-06 -0.0549343453442789" mass="6.33265582297441" fullinertia="0.0172956273733 0.0167295573132 0.0103041437711 6.78553131541e-07 -5.69450339278e-06 -4.78559435388e-06" />
+          <joint name="C_joint" type="slide" axis="0.000506870682816193 0 0.999999871541047" range="-0.231 0.231" damping="10" />
+          <geom name="C_Link_visual_0" type="mesh" mesh="C_Link" rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="C_Link_collision_0" type="mesh" mesh="C_Link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="1 0 0 0" />
+          <body name="A_left_Degree1_link" pos="0.0769782744545503 0.082995695464067 -0.00591929831752525" quat="1 0 0 0">
+            <inertial pos="-0.06136942710654403 0.03278298565193102 -0.0001147092157852175" mass="0.637177782335949" fullinertia="0.00119249776217 0.000765847060039 0.000865688674892 4.50942318588e-06 -1.07179967394e-05 3.26255659311e-05" />
+            <joint name="A_left_Degree1_joint" type="hinge" axis="0 1 0" range="-2.069 1.022" damping="2" />
+            <geom name="A_left_Degree1_link_visual_0" type="mesh" mesh="A_left_Degree1_link" rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="-0.000179205854258 -0.707106758478 0.707106758478 0.000179205854258" />
+            <geom name="A_left_Degree1_link_collision_0" type="mesh" mesh="A_left_Degree1_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="-0.000179205854258 -0.707106758478 0.707106758478 0.000179205854258" />
+            <body name="A_left_Degree2_link" pos="-0.04349999441204076 0.09600000000000418 2.204887470264551e-05" quat="1 0 0 0">
+              <inertial pos="0.05344598044174122 0.0003094764626454895 0.02140185289886336" mass="0.359479854090502" fullinertia="0.000312475595228 0.000299195180823 0.000491699278497 1.24197072658e-06 3.44985952523e-06 1.0167600058e-06" />
+              <joint name="A_left_Degree2_joint" type="hinge" axis="1 0 0" range="-0.142 2.077" damping="2" />
+              <geom name="A_left_Degree2_link_visual_0" type="mesh" mesh="A_left_Degree2_link" rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.999999967885 0 0.000253435349549 0" />
+              <geom name="A_left_Degree2_link_collision_0" type="mesh" mesh="A_left_Degree2_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="0.999999967885 0 0.000253435349549 0" />
+              <body name="A_left_Degree3_link" pos="0.08350023003696787 0 0.0004576821067593415" quat="1 0 0 0">
+                <inertial pos="-0.004127633593930164 0.002878097974656229 -0.08907019063477664" mass="0.901970121053274" fullinertia="0.00277536691566 0.00325946430369 0.0011383922719 8.44862634293e-06 -0.000111880340967 9.77304802776e-05" />
+                <joint name="A_left_Degree3_joint" type="hinge" axis="0 0 1" range="-1.541 1.541" damping="2" />
+                <geom name="A_left_Degree3_link_visual_0" type="mesh" mesh="A_left_Degree3_link" rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.499873309878 -0.49987382937 0.500126744127 0.500126052702" />
+                <geom name="A_left_Degree3_link_collision_0" type="mesh" mesh="A_left_Degree3_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="0.499873309878 -0.49987382937 0.500126744127 0.500126052702" />
+                <body name="A_left_Degree4_link" pos="-0.0001140199226370478 0.03400000961672196 -0.2254999674069031" quat="1 0 0 0">
+                  <inertial pos="0.04361308070618899 -0.0334209548159082 0.0007508975845963218" mass="0.305652129268535" fullinertia="0.000161508382578 0.000123910914744 0.000117931426974 -5.66229728103e-08 1.37831621991e-06 4.65748356171e-07" />
+                  <joint name="A_left_Degree4_joint" type="hinge" axis="0 1 0" range="-0.529 1.355" damping="2" />
+                  <geom name="A_left_Degree4_link_visual_0" type="mesh" mesh="A_left_Degree4_link" rgba="0.647058823529412 0.619607843137255 0.588235294117647 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="-0.000179205308164 -0.707106758299 0.707106758657 0.000179206405276" />
+                  <geom name="A_left_Degree4_link_collision_0" type="mesh" mesh="A_left_Degree4_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="-0.000179205308164 -0.707106758299 0.707106758657 0.000179206405276" />
+                  <body name="A_left_Degree5_link" pos="0.1040000027028259 -0.03400001557480561 -5.271461263612263e-05" quat="1 0 0 0">
+                    <inertial pos="0.04420559292511755 0.0003738525863122557 0.003960003932007845" mass="0.43425362049979" fullinertia="0.000391356020486 0.000652340932507 0.000553620778878 5.23669652622e-06 -4.49968912848e-07 3.29637817817e-07" />
+                    <joint name="A_left_Degree5_joint" type="hinge" axis="1 0 0" range="-1.540 1.540" damping="2" />
+                    <geom name="A_left_Degree5_link_visual_0" type="mesh" mesh="A_left_Degree5_link" rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.999999967885 -8.05662850291e-08 0.00025343535303 2.07594346922e-11" />
+                    <geom name="A_left_Degree5_link_collision_0" type="mesh" mesh="A_left_Degree5_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="0.999999967885 -8.05662850291e-08 0.00025343535303 2.07594346922e-11" />
+                    <body name="A_left_Degree6_link" pos="0.10899995384968593235 0.022499994706963546508547 -0.00005524771126081" quat="1 0 0 0">
+                      <inertial pos="-0.00029895559537655425 -0.024953447264135027 0.00219685191192308" mass="0.0827530331926077" fullinertia="2.59552528318e-05 4.06798061397e-05 1.87876438225e-05 1.17295949696e-07 4.85480842693e-08 2.38368731602e-07" />
+                      <joint name="A_left_Degree6_joint" type="hinge" axis="0 1 0" range="-0.756 0.756" damping="2" />
+                      <geom name="A_left_Degree6_link_visual_0" type="mesh" mesh="A_left_Degree6_link" rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" contype="0" conaffinity="0" group="2" pos="-0.00001654299283043235 -0.02249999997592419 -0.03269999583197195" quat="0.499872914553 -0.499873617979 0.50012634936 0.500127053878" />
+                      <geom name="A_left_Degree6_link_collision_0" type="mesh" mesh="A_left_Degree6_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="-0.00001654299283043235 -0.02249999997592419 -0.03269999583197195" quat="0.499872914553 -0.499873617979 0.50012634936 0.500127053878" />
+                      <body name="A_left_Degree7_link" pos="-0.00001654299283043235 -0.02249999997592419 -0.03269999583197195" quat="1 0 0 0">
+                        <inertial pos="0.07481768735679464235 0.00500636160177467 0.032460396447146938" mass="0.20108533910921" fullinertia="0.000332799287137 3.68883638958e-05 0.000314811129881 -7.88107153619e-07 7.39286415552e-08 4.66989707336e-07" />
+                        <joint name="A_left_Degree7_joint" type="hinge" axis="0 0 1" range="-1.017 1.018" damping="2" />
+                        <geom name="A_left_Degree7_link_visual_0" type="mesh" mesh="A_left_Degree7_link" rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" contype="0" conaffinity="0" group="2" pos="0.00001654299283043235 0.02249999997592419 0.03269999583197195" quat="0.707106199482 0.000179206258413 0.000179205455011 0.707107317474" />
+                        <geom name="A_left_Degree7_link_collision_0" type="mesh" mesh="A_left_Degree7_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0.00001654299283043235 0.02249999997592419 0.03269999583197195" quat="0.707106199482 0.000179206258413 0.000179205455011 0.707107317474" />
+                        <site name="left_tcp" pos=".185245 0 .032629" size=".006" rgba="1 .2 .1 1" />
+                        <camera name="left_wrist" pos="0.09 0 0.09" quat="0.6324555320336759 0.31622776601683794 -0.31622776601683794 -0.6324555320336759" resolution="480 270" sensorsize="0.0048000000000000004 0.0027" focalpixel="252.90723006743096 252.90723006743096" principalpixel="0.0 0.0" />
+                        <body name="A_left_Degree8_link" pos="0.14024487490530613235 0.05291402896328523 0.03262891821388986183" quat="1 0 0 0">
+                          <inertial pos="-0.004842621143355352 0.0148128686925053 0.0003727465482928002" mass="0.0423315289500873" fullinertia="1.29984732861e-05 2.36537132672e-05 2.12008782271e-05 5.23571211559e-06 9.19822771114e-09 1.55670253862e-08" />
+                          <joint name="A_left_Degree8_joint" type="slide" axis="1.581079506403566e-06 -0.9999999999987499 -1.53688348019501e-09" range="0 0.04965" damping="2" />
+                          <geom name="A_left_Degree8_link_visual_0" type="mesh" mesh="A_left_Degree8_link" rgba="1 1 1 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.707106199482 0.000179206258413 0.000179205455011 0.707107317474" />
+                          <geom name="left_pad_8_visual" type="mesh" mesh="left_pad_8" rgba=".10 .11 .12 1" contype="0" conaffinity="0" group="2" />
+                          <geom name="left_pad_8_part_00" type="mesh" mesh="left_pad_8_part_00" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_01" type="mesh" mesh="left_pad_8_part_01" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_02" type="mesh" mesh="left_pad_8_part_02" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_03" type="mesh" mesh="left_pad_8_part_03" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_04" type="mesh" mesh="left_pad_8_part_04" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_05" type="mesh" mesh="left_pad_8_part_05" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_06" type="mesh" mesh="left_pad_8_part_06" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_07" type="mesh" mesh="left_pad_8_part_07" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_08" type="mesh" mesh="left_pad_8_part_08" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_09" type="mesh" mesh="left_pad_8_part_09" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_10" type="mesh" mesh="left_pad_8_part_10" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_11" type="mesh" mesh="left_pad_8_part_11" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_12" type="mesh" mesh="left_pad_8_part_12" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_13" type="mesh" mesh="left_pad_8_part_13" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_14" type="mesh" mesh="left_pad_8_part_14" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_15" type="mesh" mesh="left_pad_8_part_15" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_16" type="mesh" mesh="left_pad_8_part_16" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_17" type="mesh" mesh="left_pad_8_part_17" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_18" type="mesh" mesh="left_pad_8_part_18" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_19" type="mesh" mesh="left_pad_8_part_19" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_20" type="mesh" mesh="left_pad_8_part_20" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_21" type="mesh" mesh="left_pad_8_part_21" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_22" type="mesh" mesh="left_pad_8_part_22" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_23" type="mesh" mesh="left_pad_8_part_23" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_24" type="mesh" mesh="left_pad_8_part_24" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_8_part_25" type="mesh" mesh="left_pad_8_part_25" contype="4" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                        </body>
+                        <body name="A_left_Degree9_link" pos="0.14024504222717873235 -0.05291358558673097 0.03262891805124514928" quat="1 0 0 0">
+                          <inertial pos="-0.004842949669781211 -0.01481288400609765 -0.000367837266527206" mass="0.0423315289501455" fullinertia="1.29984961785e-05 2.36536801549e-05 2.12008884471e-05 -5.23572733786e-06 -8.83171263562e-10 2.08746758647e-08" />
+                          <joint name="A_left_Degree9_joint" type="slide" axis="-1.581079503172477e-06 0.9999999999987499 1.536883478557266e-09" range="0 0.04965" damping="2" />
+                          <geom name="A_left_Degree9_link_visual_0" type="mesh" mesh="A_left_Degree9_link" rgba="1 1 1 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.000179205455012 0.707107317474 -0.707106199482 -0.000179206258414" />
+                          <geom name="left_pad_9_visual" type="mesh" mesh="left_pad_9" rgba=".10 .11 .12 1" contype="0" conaffinity="0" group="2" />
+                          <geom name="left_pad_9_part_00" type="mesh" mesh="left_pad_9_part_00" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_01" type="mesh" mesh="left_pad_9_part_01" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_02" type="mesh" mesh="left_pad_9_part_02" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_03" type="mesh" mesh="left_pad_9_part_03" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_04" type="mesh" mesh="left_pad_9_part_04" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_05" type="mesh" mesh="left_pad_9_part_05" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_06" type="mesh" mesh="left_pad_9_part_06" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_07" type="mesh" mesh="left_pad_9_part_07" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_08" type="mesh" mesh="left_pad_9_part_08" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_09" type="mesh" mesh="left_pad_9_part_09" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_10" type="mesh" mesh="left_pad_9_part_10" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_11" type="mesh" mesh="left_pad_9_part_11" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_12" type="mesh" mesh="left_pad_9_part_12" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_13" type="mesh" mesh="left_pad_9_part_13" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_14" type="mesh" mesh="left_pad_9_part_14" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_15" type="mesh" mesh="left_pad_9_part_15" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_16" type="mesh" mesh="left_pad_9_part_16" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_17" type="mesh" mesh="left_pad_9_part_17" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_18" type="mesh" mesh="left_pad_9_part_18" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_19" type="mesh" mesh="left_pad_9_part_19" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_20" type="mesh" mesh="left_pad_9_part_20" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_21" type="mesh" mesh="left_pad_9_part_21" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_22" type="mesh" mesh="left_pad_9_part_22" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_23" type="mesh" mesh="left_pad_9_part_23" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_24" type="mesh" mesh="left_pad_9_part_24" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="left_pad_9_part_25" type="mesh" mesh="left_pad_9_part_25" contype="8" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="A_right_Degree1_link" pos="0.0769782677791134 -0.08300429589760019 -0.00591928425117105" quat="1 0 0 0">
+            <inertial pos="-0.05765706752024599 -0.05631265717919691 -0.0005952370210487381" mass="0.533105948836077" fullinertia="0.000800902814434 0.000578992613273 0.000620044241686 7.33315407335e-06 -5.3689141264e-06 -2.50053622281e-05" />
+            <joint name="A_right_Degree1_joint" type="hinge" axis="0 1 0" range="-2.069 1.022" damping="2" />
+            <geom name="A_right_Degree1_link_visual_0" type="mesh" mesh="A_right_Degree1_link" rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.707106758478 0.000179205854257 0.000179205854257 0.707106758478" />
+            <geom name="A_right_Degree1_link_collision_0" type="mesh" mesh="A_right_Degree1_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="0.707106758478 0.000179205854257 0.000179205854257 0.707106758478" />
+            <body name="A_right_Degree2_link" pos="-0.03849999505431746 -0.09599999999998944 1.95145212884166e-05" quat="1 0 0 0">
+              <inertial pos="0.04634668268609735 -0.0002167071384882744 0.02425248311895258" mass="0.407662660424642" fullinertia="0.000342511363959 0.000312653416762 0.000534908861286 6.89759707172e-07 3.45280329022e-06 -8.7210349019e-07" />
+              <joint name="A_right_Degree2_joint" type="hinge" axis="1 0 0" range="-2.077 0.142" damping="2" />
+              <geom name="A_right_Degree2_link_visual_0" type="mesh" mesh="A_right_Degree2_link" rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.980044296922 -0.198779052822 0.000248377876647 5.0377641793e-05" />
+              <geom name="A_right_Degree2_link_collision_0" type="mesh" mesh="A_right_Degree2_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="0.980044296922 -0.198779052822 0.000248377876647 5.0377641793e-05" />
+              <body name="A_right_Degree3_link" pos="0.07849770885655612 -1.007652606102994e-06 -0.004539788535956208" quat="1 0 0 0">
+                <inertial pos="-0.004357267557103239 -0.004420870257105473 -0.07955336656748961" mass="0.709724888648779" fullinertia="0.00186063582918 0.00211141229704 0.000806335060919 -8.27170487816e-06 -7.18742633006e-05 -9.38398307678e-05" />
+                <joint name="A_right_Degree3_joint" type="hinge" axis="0 0 1" range="-1.541 1.541" damping="2" />
+                <geom name="A_right_Degree3_link_visual_0" type="mesh" mesh="A_right_Degree3_link" rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.500126751753 0.500126665611 -0.499873302249 0.49987321615" />
+                <geom name="A_right_Degree3_link_collision_0" type="mesh" mesh="A_right_Degree3_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="0.500126751753 0.500126665611 -0.499873302249 0.49987321615" />
+                <body name="A_right_Degree4_link" pos="-0.0001117653620362219 0.03399999999974442 -0.2204999716804573" quat="1 0 0 0">
+                  <inertial pos="0.04370771265515304 -0.03443959780633002 0.0007508448653474711" mass="0.305652129385668" fullinertia="0.000161508382522 0.000123910914703 0.000117931427014 4.10727689884e-08 1.37831612122e-06 -4.16121913708e-07" />
+                  <joint name="A_right_Degree4_joint" type="hinge" axis="0 1 0" range="-0.529 1.355" damping="2" />
+                  <geom name="A_right_Degree4_link_visual_0" type="mesh" mesh="A_right_Degree4_link" rgba="0.647058823529412 0.619607843137255 0.588235294117647 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.000179205840999 0.707106758568 -0.707106758388 -0.000179205840247" />
+                  <geom name="A_right_Degree4_link_collision_0" type="mesh" mesh="A_right_Degree4_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="0.000179205840999 0.707106758568 -0.707106758388 -0.000179205840247" />
+                  <body name="A_right_Degree5_link" pos="0.1039999866488944 -0.03399999997365324 -5.271454696834708e-05" quat="1 0 0 0">
+                    <inertial pos="0.04391740359870756 -0.0003042980958367316 -0.0001020818673280553" mass="0.347078011571867" fullinertia="0.000313939053914 0.000545603158817 0.000409993057891 -2.61328275435e-06 3.40084693755e-06 -8.53938755015e-06" />
+                    <joint name="A_right_Degree5_joint" type="hinge" axis="1 0 0" range="-1.540 1.540" damping="2" />
+                    <geom name="A_right_Degree5_link_visual_0" type="mesh" mesh="A_right_Degree5_link" rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="-0.000253435330266 -1.26691285962e-10 0.999999967885 -5.32213683379e-13" />
+                    <geom name="A_right_Degree5_link_collision_0" type="mesh" mesh="A_right_Degree5_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="-0.000253435330266 -1.26691285962e-10 0.999999967885 -5.32213683379e-13" />
+                    <body name="A_right_Degree6_link" pos="0.1089999821282742027 -0.02249999997237573902087284 -0.00005524889824318" quat="1 0 0 0">
+                      <inertial pos="-0.0002760258938477888 0.025925044342417113 -0.00019644190855174" mass="0.0900031146261275" fullinertia="2.71167225797e-05 4.08226971646e-05 2.00592617768e-05 -1.17425813318e-07 3.63213494164e-08 -4.48673430878e-07" />
+                      <joint name="A_right_Degree6_joint" type="hinge" axis="0 1 0" range="-0.756 0.756" damping="2" />
+                      <geom name="A_right_Degree6_link_visual_0" type="mesh" mesh="A_right_Degree6_link" rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" contype="0" conaffinity="0" group="2" pos="-0.0000165708003660027 0.02249999999995746 -0.03269999580137573" quat="0.499873309263 -0.499873223292 0.500126744616 0.5001266586" />
+                      <geom name="A_right_Degree6_link_collision_0" type="mesh" mesh="A_right_Degree6_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="-0.0000165708003660027 0.02249999999995746 -0.03269999580137573" quat="0.499873309263 -0.499873223292 0.500126744616 0.5001266586" />
+                      <body name="A_right_Degree7_link" pos="-0.0000165708003660027 0.02249999999995746 -0.03269999580137573" quat="1 0 0 0">
+                        <inertial pos="0.0748177490511644527 -0.00500624394006048 0.032583371576758688" mass="0.201085345504632" fullinertia="0.000332799478051 3.68883679129e-05 0.000314810944046 7.88568043269e-07 2.6060918395e-07 -4.79274915228e-07" />
+                        <joint name="A_right_Degree7_joint" type="hinge" axis="0 0 1" range="-1.017 1.018" damping="2" />
+                        <geom name="A_right_Degree7_link_visual_0" type="mesh" mesh="A_right_Degree7_link" rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" contype="0" conaffinity="0" group="2" pos="0.0000165708003660027 -0.02249999999995746 0.03269999580137573" quat="0.707106758072 0.000179205840325 0.000179205840947 0.707106758884" />
+                        <geom name="A_right_Degree7_link_collision_0" type="mesh" mesh="A_right_Degree7_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0.0000165708003660027 -0.02249999999995746 0.03269999580137573" quat="0.707106758072 0.000179205840325 0.000179205840947 0.707106758884" />
+                        <site name="right_tcp" pos=".185245 0 .032629" size=".006" rgba=".2 .2 1 1" />
+                        <camera name="right_wrist" pos="0.09 0 0.09" quat="0.6324555320336759 0.31622776601683794 -0.31622776601683794 -0.6324555320336759" resolution="480 270" sensorsize="0.0048000000000000004 0.0027" focalpixel="252.90723006743096 252.90723006743096" principalpixel="0.0 0.0" />
+                        <body name="A_right_Degree8_link" pos="0.1402449507762176027 0.05291380743625254 0.0326289181428508162" quat="1 0 0 0">
+                          <inertial pos="-0.00484297033922013 -0.1206404909048813 -0.0003678372274177852" mass="0.0423315289483409" fullinertia="1.29984796338e-05 2.36536966985e-05 2.12008884465e-05 -5.23571050343e-06 -8.83130752338e-10 2.08746730061e-08" />
+                          <joint name="A_right_Degree8_joint" type="slide" axis="-1.149112297030216e-09 1 -5.880391486361062e-13" range="0 0.04965" damping="2" />
+                          <geom name="A_right_Degree8_link_visual_0" type="mesh" mesh="A_right_Degree8_link" rgba="1 1 1 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.707106758072 0.000179205840325 0.000179205840947 0.707106758884" />
+                          <geom name="right_pad_8_visual" type="mesh" mesh="right_pad_8" rgba=".10 .11 .12 1" contype="0" conaffinity="0" group="2" />
+                          <geom name="right_pad_8_part_00" type="mesh" mesh="right_pad_8_part_00" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_01" type="mesh" mesh="right_pad_8_part_01" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_02" type="mesh" mesh="right_pad_8_part_02" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_03" type="mesh" mesh="right_pad_8_part_03" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_04" type="mesh" mesh="right_pad_8_part_04" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_05" type="mesh" mesh="right_pad_8_part_05" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_06" type="mesh" mesh="right_pad_8_part_06" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_07" type="mesh" mesh="right_pad_8_part_07" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_08" type="mesh" mesh="right_pad_8_part_08" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_09" type="mesh" mesh="right_pad_8_part_09" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_10" type="mesh" mesh="right_pad_8_part_10" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_11" type="mesh" mesh="right_pad_8_part_11" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_12" type="mesh" mesh="right_pad_8_part_12" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_13" type="mesh" mesh="right_pad_8_part_13" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_14" type="mesh" mesh="right_pad_8_part_14" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_15" type="mesh" mesh="right_pad_8_part_15" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_16" type="mesh" mesh="right_pad_8_part_16" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_17" type="mesh" mesh="right_pad_8_part_17" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_18" type="mesh" mesh="right_pad_8_part_18" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_19" type="mesh" mesh="right_pad_8_part_19" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_20" type="mesh" mesh="right_pad_8_part_20" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_21" type="mesh" mesh="right_pad_8_part_21" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_22" type="mesh" mesh="right_pad_8_part_22" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_23" type="mesh" mesh="right_pad_8_part_23" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_24" type="mesh" mesh="right_pad_8_part_24" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_8_part_25" type="mesh" mesh="right_pad_8_part_25" contype="16" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                        </body>
+                        <body name="A_right_Degree9_link" pos="0.1402449508978253027 -0.05291380711389364 0.03262891814291304701" quat="1 0 0 0">
+                          <inertial pos="-0.004842595236263442 0.1206404908941745 0.0003727465626723244" mass="0.0423315289500868" fullinertia="1.29984898302e-05 2.36536967231e-05 2.12008782271e-05 5.23572895011e-06 9.19824388572e-09 1.55670073198e-08" />
+                          <joint name="A_right_Degree9_joint" type="slide" axis="1.149115528118949e-09 -1 5.880375108918676e-13" range="0 0.04965" damping="2" />
+                          <geom name="A_right_Degree9_link_visual_0" type="mesh" mesh="A_right_Degree9_link" rgba="1 1 1 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.000179205840946 0.707106758884 -0.707106758072 -0.000179205840324" />
+                          <geom name="right_pad_9_visual" type="mesh" mesh="right_pad_9" rgba=".10 .11 .12 1" contype="0" conaffinity="0" group="2" />
+                          <geom name="right_pad_9_part_00" type="mesh" mesh="right_pad_9_part_00" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_01" type="mesh" mesh="right_pad_9_part_01" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_02" type="mesh" mesh="right_pad_9_part_02" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_03" type="mesh" mesh="right_pad_9_part_03" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_04" type="mesh" mesh="right_pad_9_part_04" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_05" type="mesh" mesh="right_pad_9_part_05" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_06" type="mesh" mesh="right_pad_9_part_06" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_07" type="mesh" mesh="right_pad_9_part_07" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_08" type="mesh" mesh="right_pad_9_part_08" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_09" type="mesh" mesh="right_pad_9_part_09" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_10" type="mesh" mesh="right_pad_9_part_10" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_11" type="mesh" mesh="right_pad_9_part_11" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_12" type="mesh" mesh="right_pad_9_part_12" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_13" type="mesh" mesh="right_pad_9_part_13" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_14" type="mesh" mesh="right_pad_9_part_14" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_15" type="mesh" mesh="right_pad_9_part_15" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_16" type="mesh" mesh="right_pad_9_part_16" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_17" type="mesh" mesh="right_pad_9_part_17" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_18" type="mesh" mesh="right_pad_9_part_18" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_19" type="mesh" mesh="right_pad_9_part_19" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_20" type="mesh" mesh="right_pad_9_part_20" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_21" type="mesh" mesh="right_pad_9_part_21" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_22" type="mesh" mesh="right_pad_9_part_22" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_23" type="mesh" mesh="right_pad_9_part_23" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_24" type="mesh" mesh="right_pad_9_part_24" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                          <geom name="right_pad_9_part_25" type="mesh" mesh="right_pad_9_part_25" contype="32" conaffinity="1" group="3" friction="2 .02 .002" condim="4" />
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="H_Degree1_Link" pos="0.0966216027047007 0 0.0795707701001659" quat="1 0 0 0">
+            <inertial pos="-0.02708151876279371 0.01009122675420483 0.08197383731621981" mass="0.448403215424371" fullinertia="0.000707658611838 0.000576337013007 0.000759859393666 -1.02196209821e-05 0.000134833167962 1.16669375523e-08" />
+            <joint name="H_Degree1_joint" type="hinge" axis="0 0 1" range="-2.0944 2.0944" damping="2" />
+            <geom name="H_Degree1_Link_visual_0" type="mesh" mesh="H_Degree1_Link" rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.500126744689 0.500126658546 -0.499873309317 0.499873223219" />
+            <geom name="H_Degree1_Link_collision_0" type="mesh" mesh="H_Degree1_Link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="0.500126744689 0.500126658546 -0.499873309317 0.499873223219" />
+            <body name="H_Degree2_link" pos="-0.07435450768229898 1.281731919551012e-08 0.1197410391411445" quat="1 0 0 0">
+              <inertial pos="0.04743979970268117 0.01151657500456056 -0.01842414464127487" mass="0.391963477171488" fullinertia="0.000845018660033 0.000560666041262 0.000993011920799 -1.51160676145e-05 8.33081446426e-05 -1.205122566e-10" />
+              <joint name="H_Degree2_joint" type="hinge" axis="1 0 0" range="-0.6981 0.6981" damping="2" />
+              <geom name="H_Degree2_link_visual_0" type="mesh" mesh="H_Degree2_link" rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.999999967862 6.83251366294e-06 0.000253435347893 -8.78519166563e-08" />
+              <geom name="H_Degree2_link_collision_0" type="mesh" mesh="H_Degree2_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="0.999999967862 6.83251366294e-06 0.000253435347893 -8.78519166563e-08" />
+              <body name="H_Degree3_link" pos="0.09961620127967459 0.06850022646523188 -4.955647739572536e-05" quat="1 0 0 0">
+                <inertial pos="0.2277997044039474 -0.06838811148465082 0.0001975025705215302" mass="17.1573718140124" fullinertia="0.245582360318 0.0767562359563 0.224421281936 -1.08857023963e-05 -1.43193902746e-05 -1.85746661017e-06" />
+                <joint name="H_Degree3_joint" type="hinge" axis="0 1 0" range="-0.7854 0.7854" damping="2" />
+                <geom name="H_Degree3_link_visual_0" type="mesh" mesh="H_Degree3_link" rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" contype="0" conaffinity="0" group="2" pos="0 0 0" quat="0.000179205471695 0.707108305295 -0.707105211658 -0.000179206236984" />
+                <geom name="H_Degree3_link_collision_0" type="mesh" mesh="H_Degree3_link" contype="2" conaffinity="1" group="3" rgba=".8 .2 .2 .2" pos="0 0 0" quat="0.000179205471695 0.707108305295 -0.707105211658 -0.000179206236984" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="cube" pos=".4 .2 .451">
+      <freejoint name="cube_free" />
+      <inertial pos="0 0 0" mass=".06" diaginertia=".000016 .000016 .000016" />
+      <geom name="cube" type="box" size=".02 .02 .02" rgba=".9 .15 .08 1" contype="1" conaffinity="3" condim="4" />
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="C_joint" joint="C_joint" kp="4000" kv="40" ctrlrange="-0.231 0.231" forcerange="-600 600" />
+    <position name="A_left_Degree1_joint" joint="A_left_Degree1_joint" kp="350" kv="40" ctrlrange="-2.069 1.022" forcerange="-100 100" />
+    <position name="A_left_Degree2_joint" joint="A_left_Degree2_joint" kp="350" kv="40" ctrlrange="-0.142 2.077" forcerange="-100 100" />
+    <position name="A_left_Degree3_joint" joint="A_left_Degree3_joint" kp="350" kv="40" ctrlrange="-1.541 1.541" forcerange="-100 100" />
+    <position name="A_left_Degree4_joint" joint="A_left_Degree4_joint" kp="350" kv="40" ctrlrange="-0.529 1.355" forcerange="-100 100" />
+    <position name="A_left_Degree5_joint" joint="A_left_Degree5_joint" kp="350" kv="40" ctrlrange="-1.540 1.540" forcerange="-100 100" />
+    <position name="A_left_Degree6_joint" joint="A_left_Degree6_joint" kp="350" kv="40" ctrlrange="-0.756 0.756" forcerange="-100 100" />
+    <position name="A_left_Degree7_joint" joint="A_left_Degree7_joint" kp="350" kv="40" ctrlrange="-1.017 1.018" forcerange="-100 100" />
+    <position name="A_left_Degree8_joint" joint="A_left_Degree8_joint" kp="800" kv="80" ctrlrange="0 0.045664999999406486" forcerange="-25 25" />
+    <position name="A_left_Degree9_joint" joint="A_left_Degree9_joint" kp="800" kv="80" ctrlrange="0 0.045664999999406486" forcerange="-25 25" />
+    <position name="A_right_Degree1_joint" joint="A_right_Degree1_joint" kp="350" kv="40" ctrlrange="-2.069 1.022" forcerange="-100 100" />
+    <position name="A_right_Degree2_joint" joint="A_right_Degree2_joint" kp="350" kv="40" ctrlrange="-2.077 0.142" forcerange="-100 100" />
+    <position name="A_right_Degree3_joint" joint="A_right_Degree3_joint" kp="350" kv="40" ctrlrange="-1.541 1.541" forcerange="-100 100" />
+    <position name="A_right_Degree4_joint" joint="A_right_Degree4_joint" kp="350" kv="40" ctrlrange="-0.529 1.355" forcerange="-100 100" />
+    <position name="A_right_Degree5_joint" joint="A_right_Degree5_joint" kp="350" kv="40" ctrlrange="-1.540 1.540" forcerange="-100 100" />
+    <position name="A_right_Degree6_joint" joint="A_right_Degree6_joint" kp="350" kv="40" ctrlrange="-0.756 0.756" forcerange="-100 100" />
+    <position name="A_right_Degree7_joint" joint="A_right_Degree7_joint" kp="350" kv="40" ctrlrange="-1.017 1.018" forcerange="-100 100" />
+    <position name="A_right_Degree8_joint" joint="A_right_Degree8_joint" kp="800" kv="80" ctrlrange="0 0.04566499662183095" forcerange="-25 25" />
+    <position name="A_right_Degree9_joint" joint="A_right_Degree9_joint" kp="800" kv="80" ctrlrange="0 0.04566499662183095" forcerange="-25 25" />
+    <position name="H_Degree1_joint" joint="H_Degree1_joint" kp="350" kv="40" ctrlrange="-2.0944 2.0944" forcerange="-100 100" />
+    <position name="H_Degree2_joint" joint="H_Degree2_joint" kp="350" kv="40" ctrlrange="-0.6981 0.6981" forcerange="-100 100" />
+    <position name="H_Degree3_joint" joint="H_Degree3_joint" kp="350" kv="40" ctrlrange="-0.7854 0.7854" forcerange="-100 100" />
+  </actuator>
+  <tendon>
+    <fixed name="left_padded_closure" limited="true" range="0 0.0913299999988" solreflimit=".008 1" solimplimit=".999 .999 .001">
+      <joint joint="A_left_Degree8_joint" coef="1" />
+      <joint joint="A_left_Degree9_joint" coef="1" />
+    </fixed>
+    <fixed name="right_padded_closure" limited="true" range="0 0.0913299932437" solreflimit=".008 1" solimplimit=".999 .999 .001">
+      <joint joint="A_right_Degree8_joint" coef="1" />
+      <joint joint="A_right_Degree9_joint" coef="1" />
+    </fixed>
+  </tendon>
+</mujoco>

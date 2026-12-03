@@ -1,0 +1,232 @@
+{
+  "dataset_count": 175,
+  "frames": 138688,
+  "screening": {
+    "gripper_not_open": 1592,
+    "low_motion": 75,
+    "state_outside_nominal_limits": 133,
+    "action_outside_nominal_limits": 6
+  },
+  "reviewed_windows": {
+    "train": 21,
+    "validation": 6,
+    "test": 7
+  },
+  "source_hz": 30,
+  "window_frames": 30,
+  "metrics": {
+    "validation_baseline": {
+      "rmse_rad": 0.008719936432744739,
+      "per_joint_rmse_rad": {
+        "A_left_Degree1_joint": 0.006138648380009752,
+        "A_left_Degree2_joint": 0.0016204757762571704,
+        "A_left_Degree3_joint": 0.0031381230457923925,
+        "A_left_Degree4_joint": 0.0012763784653726225,
+        "A_left_Degree5_joint": 0.0015553972731116395,
+        "A_left_Degree6_joint": 0.0009740132058276748,
+        "A_left_Degree7_joint": 0.0013601127107563708,
+        "A_right_Degree1_joint": 0.016135541915897687,
+        "A_right_Degree2_joint": 0.00842907193970758,
+        "A_right_Degree3_joint": 0.010046676619071371,
+        "A_right_Degree4_joint": 0.014994209989782252,
+        "A_right_Degree5_joint": 0.0006395289906818181,
+        "A_right_Degree6_joint": 0.0015864470190362027,
+        "A_right_Degree7_joint": 0.018639353103327726
+      },
+      "windows": 6,
+      "seconds_scored": 4.8
+    },
+    "validation_candidate": {
+      "rmse_rad": 0.0026237736942994402,
+      "per_joint_rmse_rad": {
+        "A_left_Degree1_joint": 0.0018384048413935298,
+        "A_left_Degree2_joint": 0.0014089683878586346,
+        "A_left_Degree3_joint": 0.0009178074277782077,
+        "A_left_Degree4_joint": 0.0005898874464441645,
+        "A_left_Degree5_joint": 0.0013719959817593053,
+        "A_left_Degree6_joint": 0.0020296505627355296,
+        "A_left_Degree7_joint": 0.0006344757023660334,
+        "A_right_Degree1_joint": 0.004931465662038211,
+        "A_right_Degree2_joint": 0.0017275936199500819,
+        "A_right_Degree3_joint": 0.006546821931263399,
+        "A_right_Degree4_joint": 0.001583660255069621,
+        "A_right_Degree5_joint": 0.0018565959219156226,
+        "A_right_Degree6_joint": 0.0015666940761104888,
+        "A_right_Degree7_joint": 0.002201066240255258
+      },
+      "windows": 6,
+      "seconds_scored": 4.8
+    },
+    "validation_selected": {
+      "rmse_rad": 0.002537728106031052,
+      "per_joint_rmse_rad": {
+        "A_left_Degree1_joint": 0.0018378621779743267,
+        "A_left_Degree2_joint": 0.001408086726142372,
+        "A_left_Degree3_joint": 0.0009188699574303124,
+        "A_left_Degree4_joint": 0.0005906901640512225,
+        "A_left_Degree5_joint": 0.0013719927528705953,
+        "A_left_Degree6_joint": 0.0009713139685979575,
+        "A_left_Degree7_joint": 0.0006344828097738761,
+        "A_right_Degree1_joint": 0.004929676316320694,
+        "A_right_Degree2_joint": 0.0017237023101384092,
+        "A_right_Degree3_joint": 0.006549571050414491,
+        "A_right_Degree4_joint": 0.0015919560875966483,
+        "A_right_Degree5_joint": 0.0006352867117529401,
+        "A_right_Degree6_joint": 0.0015580619291926325,
+        "A_right_Degree7_joint": 0.0022008225180903374
+      },
+      "windows": 6,
+      "seconds_scored": 4.8
+    },
+    "test_baseline": {
+      "rmse_rad": 0.006808018729052444,
+      "per_joint_rmse_rad": {
+        "A_left_Degree1_joint": 0.010386641918313497,
+        "A_left_Degree2_joint": 0.00531652381056171,
+        "A_left_Degree3_joint": 0.0021063449201912093,
+        "A_left_Degree4_joint": 0.006652475986266201,
+        "A_left_Degree5_joint": 0.00437362623628532,
+        "A_left_Degree6_joint": 0.0010207961519764276,
+        "A_left_Degree7_joint": 0.014427581683874825,
+        "A_right_Degree1_joint": 0.010054514790681195,
+        "A_right_Degree2_joint": 0.0054244497223284605,
+        "A_right_Degree3_joint": 0.0032320369181038093,
+        "A_right_Degree4_joint": 0.009007713378895735,
+        "A_right_Degree5_joint": 0.0022947874305765635,
+        "A_right_Degree6_joint": 0.0027363931265505736,
+        "A_right_Degree7_joint": 0.0009301925462640523
+      },
+      "windows": 7,
+      "seconds_scored": 5.6
+    },
+    "test_selected": {
+      "rmse_rad": 0.0031639996735154685,
+      "per_joint_rmse_rad": {
+        "A_left_Degree1_joint": 0.002936114878241514,
+        "A_left_Degree2_joint": 0.0017319189280107072,
+        "A_left_Degree3_joint": 0.0008794570936154602,
+        "A_left_Degree4_joint": 0.003680789143198197,
+        "A_left_Degree5_joint": 0.0014345171093650506,
+        "A_left_Degree6_joint": 0.0010186432812200347,
+        "A_left_Degree7_joint": 0.00511489716531178,
+        "A_right_Degree1_joint": 0.003906651079601524,
+        "A_right_Degree2_joint": 0.002082476147424293,
+        "A_right_Degree3_joint": 0.0024169871715555595,
+        "A_right_Degree4_joint": 0.006161011149006561,
+        "A_right_Degree5_joint": 0.002289206407734284,
+        "A_right_Degree6_joint": 0.0027563978132609315,
+        "A_right_Degree7_joint": 0.002952319687153288
+      },
+      "windows": 7,
+      "seconds_scored": 5.6
+    },
+    "selected_joints": [
+      "A_left_Degree1_joint",
+      "A_left_Degree2_joint",
+      "A_left_Degree3_joint",
+      "A_left_Degree4_joint",
+      "A_left_Degree5_joint",
+      "A_left_Degree7_joint",
+      "A_right_Degree1_joint",
+      "A_right_Degree2_joint",
+      "A_right_Degree3_joint",
+      "A_right_Degree4_joint",
+      "A_right_Degree7_joint"
+    ],
+    "fallback_joints": [
+      "A_left_Degree6_joint",
+      "A_right_Degree5_joint",
+      "A_right_Degree6_joint"
+    ],
+    "force_clipped_steps": {
+      "validation_candidate": 0,
+      "validation_selected": 0,
+      "test_selected": 0
+    },
+    "contacts_disabled_for_response_replay": true,
+    "test_selection": "up to 60 reviewed windows in deterministic hash order; task-disjoint from train and validation; some task groups were evaluated in exploratory round 1",
+    "test_windows": [
+      {
+        "episode": "coil_the_cable_into_a_loop_20261002_180857_ep002",
+        "start": 900
+      },
+      {
+        "episode": "ring_the_bell_20261002_202555_ep001",
+        "start": 720
+      },
+      {
+        "episode": "drop_a_sponge_into_the_plate_from_as_high_as_you_can_reach_20261002_154247_ep001",
+        "start": 360
+      },
+      {
+        "episode": "pick_up_the_pen_from_the_table_and_balance_it_across_the_top_of_the_box_20261002_195006_ep002",
+        "start": 780
+      },
+      {
+        "episode": "knock_the_cup_over_and_set_it_upright_20261002_215927_ep002",
+        "start": 0
+      },
+      {
+        "episode": "stir_the_water_with_a_wooden_spoon_20261002_201832_ep001",
+        "start": 480
+      },
+      {
+        "episode": "take_the_pen_off_the_box_and_lay_it_down_in_front_of_you_20261002_195154_ep001",
+        "start": 0
+      }
+    ],
+    "validation_windows": [
+      {
+        "episode": "throw_the_cubes_into_the_box_20261002_220937_ep003",
+        "start": 0
+      },
+      {
+        "episode": "throw_the_cubes_into_the_box_20261002_220937_ep003",
+        "start": 300
+      },
+      {
+        "episode": "pour_the_beans_from_the_cup_into_the_container_with_the_left_hand_steadying_the_container_with_the_right_20261002_160718_ep001",
+        "start": 600
+      },
+      {
+        "episode": "unfold_the_towel_and_shake_it_out_20261002_174147_ep001",
+        "start": 1200
+      },
+      {
+        "episode": "take_the_balls_out_of_the_plate_one_at_a_time_and_set_them_on_the_table_slowly_and_gently_20261002_154050_ep001",
+        "start": 960
+      },
+      {
+        "episode": "find_the_bean_hidden_under_one_of_the_three_upside_down_cups_lifting_one_cup_at_a_time_20261002_155116_ep002",
+        "start": 0
+      }
+    ],
+    "heldout_improvement_fraction": 0.5352539704373227,
+    "accepted": true
+  },
+  "task_cluster_bootstrap_improvement_95pct_interval": [
+    0.3833701570961435,
+    0.6490495395473908
+  ],
+  "fresh_test_only": {
+    "windows": 2,
+    "groups": [
+      "knock_the_cup_over_and_set_it_upright",
+      "take_the_pen_off_the_box_and_lay_it_down_in_front_of_you"
+    ],
+    "baseline_rmse_rad": 0.0018567221751854491,
+    "selected_rmse_rad": 0.0013880448713638072,
+    "improvement_fraction": 0.25242188092832496
+  },
+  "reviewed_test_was_previously_used_in_exploratory_round": "some task groups; no fitting or per-joint selection used test errors",
+  "default_profile": "realdata_v1",
+  "camera_extrinsics": "nominal, uncalibrated",
+  "not_identified": [
+    "true motor gains",
+    "actuator torque/current calibration",
+    "link mass/inertia",
+    "contact friction/compliance",
+    "gripper metric opening scale",
+    "head/torso response"
+  ]
+}

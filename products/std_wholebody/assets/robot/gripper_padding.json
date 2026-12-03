@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "pads": {
+    "A_left_Degree8_link": {
+      "name": "left_pad_8",
+      "source_mesh": "A_left_Degree8_link.STL",
+      "source_sha256": "df61f91bddffa9672b8274bb275e2cd7e1a8bec589c40164742c9a33d23714d8",
+      "derived_sha256": {
+        "left_pad_8.obj": "976f4e30c3a8cbdf0a97a6cdebcb40c74c6264889f1b060a3b3ba2d12f466a7a",
+        "left_pad_8_part_00.obj": "05d77bce91b8792ecf44e198c7beec34df6b02ddd8350816a1250b5af84d906e",
+        "left_pad_8_part_01.obj": "7bc03ff4b4e1a508dcfaeb3cb011267ac0fc9a5817ee4af51a474c72f7bd403d",
+        "left_pad_8_part_02.obj": "ef1a4a1710f7ceecc83a2b38ef790a806598371803ff7c22436d79257e630dc5",
+        "left_pad_8_part_03.obj": "ca3d9ddaedc31c9022b6a2a786cc8a089f104e98fcf6bc3dde4ed38904749444",
+        "left_pad_8_part_04.obj": "86383fbe38501f726a607d44edd5ee33f1edf0f6b6afda84742336e5b4211d88",
+        "left_pad_8_part_05.obj": "50f64347ddaeb06cdeb79be4a0654330a28d71f12c2d7a7803f430cfacf167c4",
+        "left_pad_8_part_06.obj": "174b9076265a18699e1d3c8ddd74feb7c9fccc5bbc1bf3a238020b3022ba1b2e",
+        "left_pad_8_part_07.obj": "16c6500a5e9f53abe8ba1709026714bbab10e7f033fb398415f3a28096eb0749",
+        "left_pad_8_part_08.obj": "c388fa97930ed5dffa0ecbb758c04acd218ae446fe94f0edc125112d760e98c9",
+        "left_pad_8_part_09.obj": "47bc0126560b324de6a54cbf6c5969490435d04fabe60ce5dc2808e68c7017b2",
+        "left_pad_8_part_10.obj": "93f8eaa0cd3f6b052080f77255f2e748c5d56efb19626290ac4d6f963601f452",
+        "left_pad_8_part_11.obj": "1a5dbddcdc9c87a550c2824fc56184a2a55c5f7c88c5d23b3e6be0f17f487df4",
+        "left_pad_8_part_12.obj": "87523be0fe1b1c112f6153898bccaf1ddbfebdd53d55354069f73c9e0d1d7e85",
+        "left_pad_8_part_13.obj": "7ec7e376978662120a921949e860350fca30afa72c01330a793b0192c35581cc",
+        "left_pad_8_part_14.obj": "6904477adb87c27d9711f490ed100fe15870c955d231db24187d543f562c72d4",
+        "left_pad_8_part_15.obj": "36014807c8b1fa95f30107e0d92edb464db6879a8385398156c2e2d03bd02967",
+        "left_pad_8_part_16.obj": "44c0a5bd2739e12291a1d9f5be4cf062f8c21f6e7a43b72816046d7f91a93b55",
+        "left_pad_8_part_17.obj": "df48f5b90abaac95a5aec8c4285488efb1b0510931c2983b0eb51872291274c8",
+        "left_pad_8_part_18.obj": "46b6828841e0c98b8074cf4a7412c46831e869aadce6dc3e854c0e39a0d0806e",
+        "left_pad_8_part_19.obj": "711a50118a4b658a54fbcecafe06ef02575cf6582f6b3952d2c09725ca72a08e",
+        "left_pad_8_part_20.obj": "98160a8c703ff3a88970a7d5afe625fe5db22da99b6d7944883952e55f0f46da",
+        "left_pad_8_part_21.obj": "c1a524648b348a6474e8e9efd561ccdc88eca1725faff5bed8235782a748f32c",
+        "left_pad_8_part_22.obj": "984979733289ff48797162c13c322c74325f098daca4b9d66cd0333bf316a5b2",
+        "left_pad_8_part_23.obj": "2b8e5c46c151f5ef3c7d90c2dbaacdefe2ba58c4893eceaf05866fda3cf38380",
+        "left_pad_8_part_24.obj": "6b47cdbc5c19f56e26a6d34029471a8de94ee0f4bca03c4719d5396700f36803",
+        "left_pad_8_part_25.obj": "87e3fb4cd8c8f7668b15af5d40e49536a03b32f6054c8b07edbf44d51e2feb09",
+        "left_pad_8_construction.npz": "e560b40f4cdca60f72aac2f8461b7efcc4e1802f4fd35d5a6d03b3be68f53011"
+      },
+      "source_to_body_rotation": [
+        [
+          -1.5810795063678257e-06,
+          -0.9999998715397937,
+          0.0005068706897605965
+        ],
+        [
+          0.9999999999987501,
+          -1.581080082265192e-06,
+          -7.354804228104793e-10
+        ],
+        [
+          1.536883480195011e-09,
+          0.0005068706897588001,
+          0.9999998715410436
+        ]
+      ],
+      "source_to_body_translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inward_axis": [
+        1.5810795064035665e-06,
+        -0.9999999999987501,
+        -1.5368834801950105e-09
+      ],
+      "source_contact_faces": [
+        1041,
+        1060,
+        1059,
+        1058,
+        1057,
+        1056,
+        1055,
+        1054,
+        1053,
+        1052,
+        4584,
+        4586,
+        4587,
+        4588,
+        4589,
+        4585,
+        1051,
+        1050,
+        1049,
+        1044,
+        1048,
+        1047,
+        1046,
+        1045,
+        1043,
+        1042
+      ],
+      "contact_area_m2": 0.0024352536610911055,
+      "thickness_m": 0.004,
+      "normal_thickness_min_m": 0.003999746839365807,
+      "normal_thickness_max_m": 0.00400026178686267,
+      "base_bounds_m": [
+        [
+          -0.023141081631465336,
+          -0.0032487578392431057,
+          -0.025042320771802202
+        ],
+        [
+          0.059548366924681365,
+          0.0017511561795819977,
+          0.025061721104027542
+        ]
+      ],
+      "pad_bounds_m": [
+        [
+          -0.02339053293924301,
+          -0.007248758249823588,
+          -0.025067816821206824
+        ],
+        [
+          0.05954837324899939,
+          0.0017511561795819977,
+          0.025200570627703072
+        ]
+      ],
+      "visual_mesh": "left_pad_8.obj",
+      "collision_meshes": [
+        "left_pad_8_part_00.obj",
+        "left_pad_8_part_01.obj",
+        "left_pad_8_part_02.obj",
+        "left_pad_8_part_03.obj",
+        "left_pad_8_part_04.obj",
+        "left_pad_8_part_05.obj",
+        "left_pad_8_part_06.obj",
+        "left_pad_8_part_07.obj",
+        "left_pad_8_part_08.obj",
+        "left_pad_8_part_09.obj",
+        "left_pad_8_part_10.obj",
+        "left_pad_8_part_11.obj",
+        "left_pad_8_part_12.obj",
+        "left_pad_8_part_13.obj",
+        "left_pad_8_part_14.obj",
+        "left_pad_8_part_15.obj",
+        "left_pad_8_part_16.obj",
+        "left_pad_8_part_17.obj",
+        "left_pad_8_part_18.obj",
+        "left_pad_8_part_19.obj",
+        "left_pad_8_part_20.obj",
+        "left_pad_8_part_21.obj",
+        "left_pad_8_part_22.obj",
+        "left_pad_8_part_23.obj",
+        "left_pad_8_part_24.obj",
+        "left_pad_8_part_25.obj"
+      ],
+      "construction_certificate": "left_pad_8_construction.npz",
+      "offset_method": "mitered normal offset of largest connected inward-facing CAD patch",
+      "collision_method": "closed convex solids per source triangle",
+      "material_status": "unmeasured; inherits previous friction and contact solver parameters",
+      "mass_status": "not added; density unknown, original CAD body inertials retained"
+    },
+    "A_left_Degree9_link": {
+      "name": "left_pad_9",
+      "source_mesh": "A_left_Degree9_link.STL",
+      "source_sha256": "acce7ce96662f0d10ebbdb6e3c0a1dca36aa5225e8cf611c04f91c03d0780e00",
+      "derived_sha256": {
+        "left_pad_9.obj": "e993847055218d533533df1289c63c0a8d3f202a6c6ffb55ac32d71993d665d0",
+        "left_pad_9_part_00.obj": "cfef477ef8b673b61c882c617ad29ff3f41a439e43b6c3e8192479e712c2c4e8",
+        "left_pad_9_part_01.obj": "75a03e55f57642e14ed3242e6abea1327e7635e28366c808cc23685eb7b23d53",
+        "left_pad_9_part_02.obj": "3eeb1ac9ca90b3f8ba296e88995616207335ac77fa788d8f58747f24388223d2",
+        "left_pad_9_part_03.obj": "4a33b0cc1771cf1ab984f4c198d92e4bbaba960afdb181def0b6c080a2ab99b1",
+        "left_pad_9_part_04.obj": "20250f5615ddd6ed749f9e2da79247b1f17b94f2cc4319720c73ec4d2b88d4ef",
+        "left_pad_9_part_05.obj": "b7b3b14c43258b77ee5ae97bd1b0e979c9ba6a16f403d4f0c69f1bdc4b35b354",
+        "left_pad_9_part_06.obj": "b1604ff3ef31bbe7ac231391cbde88bfb81c6c87cd412476d982e813b784e09b",
+        "left_pad_9_part_07.obj": "4c57cdf0135df1abe48e9da87499148989e6b46f5f50a130771424a2faf7a98d",
+        "left_pad_9_part_08.obj": "e40d9b792e7234870595193edf4d49e8151aac25ddbc16085b36f8a7c2fd5a33",
+        "left_pad_9_part_09.obj": "e3a7771f2db81caab1eede94357815a52a91c9b71f5c609f80c32009a8510244",
+        "left_pad_9_part_10.obj": "66e1884fab6bd8905e788a205c93ec15394b99e17d1e9302c3da16a5383ce365",
+        "left_pad_9_part_11.obj": "ecdd00a25a3dac36055e0940594562c5ebdee4ad953e6dead22d735dd01a4c6a",
+        "left_pad_9_part_12.obj": "afa96a8946b236fc0a370fa127feb99893d4739b58e0cc27d7fb94887941fada",
+        "left_pad_9_part_13.obj": "93e31500ad86101c24b242159493f6cacf9e54823c651c6723d141ba62588c9e",
+        "left_pad_9_part_14.obj": "ea7b49f9a3ebd72872d6b25e8d4736e26e0f95a658dc88ab3fd60f880335820d",
+        "left_pad_9_part_15.obj": "a936fd3b7f458db91517e5180e9e2ee0bf4f7df760e97f5838fb67470d5f2aea",
+        "left_pad_9_part_16.obj": "adf2619d421dcc6283b52ab00dfe5d670b49f69c0ad2897fcf7fd2be8c769713",
+        "left_pad_9_part_17.obj": "ebf8fcd16dafedd92f636bf339101c77f03dc0588941069102b46799f085cd0e",
+        "left_pad_9_part_18.obj": "e6bd6526c321410f7bb8f359120e09cef5c9ff39c15fa2e3fd686ae2bbf0157f",
+        "left_pad_9_part_19.obj": "e48d001673a2f9a83e701cb6c6fcf84f0f61b44fe4f3aa026e33d6a430cf3b60",
+        "left_pad_9_part_20.obj": "435bfe90ee4240eb7baeef0c224bb93805b469e143c9f89c02b2d03aca14d178",
+        "left_pad_9_part_21.obj": "d2d0074ce8cb04ab618e45b743d6dc571bc92714009c5c9382bee1f05a0462af",
+        "left_pad_9_part_22.obj": "818e0e3f1c98a41ef886b9c1c9c36a2ed7bd474e6d4dd0858516364692674152",
+        "left_pad_9_part_23.obj": "5e438efd12873b50b998533e17e420ee8a50bb9318aeabfec5d4b0edcd8efcd1",
+        "left_pad_9_part_24.obj": "96580dd1b173ed6f49ef63c6220d57c7ff624120ecacea241e5074f7e13f7d84",
+        "left_pad_9_part_25.obj": "b5d3c81320f69b3a5a50546b055398eaca025213f243bfe121b5f226383b974f",
+        "left_pad_9_construction.npz": "7a73499df7272627e49ef8bbc85c3691ca4da73684f1065437304138caa66d90"
+      },
+      "source_to_body_rotation": [
+        [
+          1.5810795036037105e-06,
+          -0.9999998715397937,
+          -0.0005068706897640475
+        ],
+        [
+          -0.9999999999987501,
+          -1.5810800795010764e-06,
+          7.35480422568328e-10
+        ],
+        [
+          -1.536883478557267e-09,
+          0.0005068706897622511,
+          -0.9999998715410436
+        ]
+      ],
+      "source_to_body_translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inward_axis": [
+        -1.5810795031724774e-06,
+        0.9999999999987501,
+        1.5368834785572665e-09
+      ],
+      "source_contact_faces": [
+        1041,
+        1060,
+        1059,
+        1058,
+        1057,
+        1056,
+        1055,
+        1054,
+        1053,
+        1052,
+        4584,
+        4586,
+        4587,
+        4588,
+        4589,
+        4585,
+        1051,
+        1050,
+        1049,
+        1044,
+        1048,
+        1047,
+        1046,
+        1045,
+        1043,
+        1042
+      ],
+      "contact_area_m2": 0.0024352536606603533,
+      "thickness_m": 0.004,
+      "normal_thickness_min_m": 0.003999746839439498,
+      "normal_thickness_max_m": 0.004000261786738315,
+      "base_bounds_m": [
+        [
+          -0.023141076093915556,
+          -0.0017512293152387815,
+          -0.025042320775791976
+        ],
+        [
+          0.05954835665143618,
+          0.0032489014261627832,
+          0.025061721098644865
+        ]
+      ],
+      "pad_bounds_m": [
+        [
+          -0.02339054002417235,
+          -0.0017512293152387815,
+          -0.025184990412196583
+        ],
+        [
+          0.05954835665143618,
+          0.007248901426157784,
+          0.025083414923978434
+        ]
+      ],
+      "visual_mesh": "left_pad_9.obj",
+      "collision_meshes": [
+        "left_pad_9_part_00.obj",
+        "left_pad_9_part_01.obj",
+        "left_pad_9_part_02.obj",
+        "left_pad_9_part_03.obj",
+        "left_pad_9_part_04.obj",
+        "left_pad_9_part_05.obj",
+        "left_pad_9_part_06.obj",
+        "left_pad_9_part_07.obj",
+        "left_pad_9_part_08.obj",
+        "left_pad_9_part_09.obj",
+        "left_pad_9_part_10.obj",
+        "left_pad_9_part_11.obj",
+        "left_pad_9_part_12.obj",
+        "left_pad_9_part_13.obj",
+        "left_pad_9_part_14.obj",
+        "left_pad_9_part_15.obj",
+        "left_pad_9_part_16.obj",
+        "left_pad_9_part_17.obj",
+        "left_pad_9_part_18.obj",
+        "left_pad_9_part_19.obj",
+        "left_pad_9_part_20.obj",
+        "left_pad_9_part_21.obj",
+        "left_pad_9_part_22.obj",
+        "left_pad_9_part_23.obj",
+        "left_pad_9_part_24.obj",
+        "left_pad_9_part_25.obj"
+      ],
+      "construction_certificate": "left_pad_9_construction.npz",
+      "offset_method": "mitered normal offset of largest connected inward-facing CAD patch",
+      "collision_method": "closed convex solids per source triangle",
+      "material_status": "unmeasured; inherits previous friction and contact solver parameters",
+      "mass_status": "not added; density unknown, original CAD body inertials retained"
+    },
+    "A_right_Degree8_link": {
+      "name": "right_pad_8",
+      "source_mesh": "A_right_Degree8_link.STL",
+      "source_sha256": "b01ae03aa7fd013f61c2ef0e7db00062c268db63fc58357958459b70d8e79b6c",
+      "derived_sha256": {
+        "right_pad_8.obj": "6b7afc18c63c72c4f4abb90dcce063d09f664cbcb1fa4f7f6b791c2c821f5af3",
+        "right_pad_8_part_00.obj": "2657dea1877e651a85aa7700f3f9e8b3d80bc2e60fc0b6a1cfc61751bf600c74",
+        "right_pad_8_part_01.obj": "d6bead167da98912f0656ebe348b4e88e39341ae51604e5f850b36f7c206d9d8",
+        "right_pad_8_part_02.obj": "d687b286ee206e9cf70eb724daec932a647e74fdf208424beaf9733dff56cd17",
+        "right_pad_8_part_03.obj": "a96537fda6c86be8c2eaaa7ee3b501be2543c1100729725b5730a0935b43f5a6",
+        "right_pad_8_part_04.obj": "4d49b2e60cb5aa52caf288de7d2b4c849b39c91a2a880fe1b6a2dff12acf22ef",
+        "right_pad_8_part_05.obj": "80397daf36fe0818f63f99ddc67cf7c97c366b2be1fe89d55ace9c826cfd37d3",
+        "right_pad_8_part_06.obj": "b2c895addbce53f6f93d5f65bd5ff75d5e5d77a6b8a0f3bc7d0093d54314c527",
+        "right_pad_8_part_07.obj": "2fb9ccc04663094d0c54a5e2a0c9e21ed683889e673ecf5c28b3f56914de1dae",
+        "right_pad_8_part_08.obj": "b3173425cb7b1a3f2a7852c9a3d94e2f371d0bec578bf5a7b3937977298377fb",
+        "right_pad_8_part_09.obj": "907007067fa9324f062e4a5707ad111ee60fe983179b44da11fc5803248a3433",
+        "right_pad_8_part_10.obj": "33c060b139e2d37e5a4274c949cacbb943bede536e4e6fd900e0f99a4b98a3ba",
+        "right_pad_8_part_11.obj": "7898a609e40190d97248686d2a50f6ce45a497de6f3c945bee4e16bbee03fc8d",
+        "right_pad_8_part_12.obj": "d89b581f326801754cb8f2466ace4a5bdc9ac0613d3df62ec07b165409681db4",
+        "right_pad_8_part_13.obj": "cb0bfd9180941c06a6d37fa7e2977e24c4759b7a1d719140b35543c94221041a",
+        "right_pad_8_part_14.obj": "5ae14c624ca6e4025f9eb9df2d2556bf83c6d4f6324dee799f27d6076721525d",
+        "right_pad_8_part_15.obj": "761785d381172ff2065b0fb65068aaa76dfd29fccd8411743efb62a8722df549",
+        "right_pad_8_part_16.obj": "00620bd4b8000f452172aeac70437511bce88618d4ea97093015804edba3a6f5",
+        "right_pad_8_part_17.obj": "6c6e96b64c9fccaf020dd670c94d05d45eca090024d5a23778fa688720e27ef7",
+        "right_pad_8_part_18.obj": "38886ef53d91f6532d31248b384b158fb5c6edc79d4a0bf803a18b4e94a2d6bd",
+        "right_pad_8_part_19.obj": "d7535e537a69eec573fc7cb921dcf6422489539a3ad63c54d79d4af64df6b6ba",
+        "right_pad_8_part_20.obj": "9781a8e67c321c7861a83c2c86980631c6d2e165417885e5ff5a34ed81d98cbf",
+        "right_pad_8_part_21.obj": "863064f77e139eef22a1ed5a8c9f7b409d29161017db65b86192efb0417cc0c4",
+        "right_pad_8_part_22.obj": "c1c036cd7ae472a23cffd36db465bb052269a65ab84d61723f7022dffa963466",
+        "right_pad_8_part_23.obj": "c0438be15be33eed2ad9d6004667d51bd94141b8e79e556b12f494d8b03c7a23",
+        "right_pad_8_part_24.obj": "3a16566c105372d28587d190c34eadb6951521dea97dbbd751858c621010f79a",
+        "right_pad_8_part_25.obj": "909ca50dbd169014350a5eb2c323634a9a69c9f0c790a1a45e7c7e6c7f9ad256",
+        "right_pad_8_construction.npz": "04dd8b795c28c91449e8273edd9399e146693fdb6b40fbfa38d3678b8a9f5a23"
+      },
+      "source_to_body_rotation": [
+        [
+          -1.1491122995885964e-09,
+          -0.9999998715410667,
+          0.0005068706442898548
+        ],
+        [
+          1.0,
+          -1.1491118539150741e-09,
+          1.170490364751093e-12
+        ],
+        [
+          -5.880391486361063e-13,
+          0.0005068706442898548,
+          0.9999998715410667
+        ]
+      ],
+      "source_to_body_translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inward_axis": [
+        -1.149112297030216e-09,
+        1.0,
+        -5.880391486361062e-13
+      ],
+      "source_contact_faces": [
+        1041,
+        1060,
+        1059,
+        1058,
+        1057,
+        1056,
+        1055,
+        1054,
+        1053,
+        1052,
+        4584,
+        4586,
+        4587,
+        4588,
+        4589,
+        4585,
+        1051,
+        1050,
+        1049,
+        1044,
+        1048,
+        1047,
+        1046,
+        1045,
+        1043,
+        1042
+      ],
+      "contact_area_m2": 0.0024352537439772553,
+      "thickness_m": 0.004,
+      "normal_thickness_min_m": 0.003999746813522842,
+      "normal_thickness_max_m": 0.004000261829221988,
+      "base_bounds_m": [
+        [
+          -0.02314109177741916,
+          -0.10757880660571945,
+          -0.02504232263140324
+        ],
+        [
+          0.05954835072926492,
+          -0.10257880382847412,
+          0.02506171924431231
+        ]
+      ],
+      "pad_bounds_m": [
+        [
+          -0.0233905491656242,
+          -0.10757880660571945,
+          -0.025184993591787785
+        ],
+        [
+          0.05954835072926492,
+          -0.09857880382847412,
+          0.02508341330321492
+        ]
+      ],
+      "visual_mesh": "right_pad_8.obj",
+      "collision_meshes": [
+        "right_pad_8_part_00.obj",
+        "right_pad_8_part_01.obj",
+        "right_pad_8_part_02.obj",
+        "right_pad_8_part_03.obj",
+        "right_pad_8_part_04.obj",
+        "right_pad_8_part_05.obj",
+        "right_pad_8_part_06.obj",
+        "right_pad_8_part_07.obj",
+        "right_pad_8_part_08.obj",
+        "right_pad_8_part_09.obj",
+        "right_pad_8_part_10.obj",
+        "right_pad_8_part_11.obj",
+        "right_pad_8_part_12.obj",
+        "right_pad_8_part_13.obj",
+        "right_pad_8_part_14.obj",
+        "right_pad_8_part_15.obj",
+        "right_pad_8_part_16.obj",
+        "right_pad_8_part_17.obj",
+        "right_pad_8_part_18.obj",
+        "right_pad_8_part_19.obj",
+        "right_pad_8_part_20.obj",
+        "right_pad_8_part_21.obj",
+        "right_pad_8_part_22.obj",
+        "right_pad_8_part_23.obj",
+        "right_pad_8_part_24.obj",
+        "right_pad_8_part_25.obj"
+      ],
+      "construction_certificate": "right_pad_8_construction.npz",
+      "offset_method": "mitered normal offset of largest connected inward-facing CAD patch",
+      "collision_method": "closed convex solids per source triangle",
+      "material_status": "unmeasured; inherits previous friction and contact solver parameters",
+      "mass_status": "not added; density unknown, original CAD body inertials retained"
+    },
+    "A_right_Degree9_link": {
+      "name": "right_pad_9",
+      "source_mesh": "A_right_Degree9_link.STL",
+      "source_sha256": "6c709e434d53f2eaed170bbd447708cc8511f05e2452ec352544e039391e53df",
+      "derived_sha256": {
+        "right_pad_9.obj": "ed91ba406d9bd14cce4c48c3c62ec1061272d48d8b5a5f3eb01724a31b0a1b05",
+        "right_pad_9_part_00.obj": "d5099aef53aade0c34a88f9304eb8047c8191b8beec683af42c6925076a2170a",
+        "right_pad_9_part_01.obj": "9bebd0192151ad6a5d36ea34e44c14baa5c30c7ac3e0dca0f570ec980b502995",
+        "right_pad_9_part_02.obj": "f9997ff1707e7e6ebf4a8e40635f0ee11230be2ccb7e09286613b8c1d92d5e5d",
+        "right_pad_9_part_03.obj": "52c081ce6540d60436c44acd1c518727726cbd44614f5c36715c705a1b99b120",
+        "right_pad_9_part_04.obj": "c94ef0d3b3086dbd77ca637932fbf1dfbbcae26252c6248be9e9322e036ea099",
+        "right_pad_9_part_05.obj": "c1998236e05847f9a152430e9d8d29dbab974b0968c72f6e1fdb2cef654376f1",
+        "right_pad_9_part_06.obj": "5bd1b127aad15b1f2c1c3c4ba21b26e489bcf712bf76e4ff3503b2e970391d92",
+        "right_pad_9_part_07.obj": "f3d98cab1d59ee114244b372422dacdc157628910ecfadebc8bfe20532ae1e9d",
+        "right_pad_9_part_08.obj": "954365f65840367d8259d6bea21bfa21dd6aa7b613379754f21b6579c16fc52b",
+        "right_pad_9_part_09.obj": "062b5943ecc8767b9e57e463139913485d3d6bc727a00da714a15e19a051a7fc",
+        "right_pad_9_part_10.obj": "a45d91ad7485aac2f868a5e58d2a5a8aacb85231f83c47d568841a4f3cc17844",
+        "right_pad_9_part_11.obj": "4ab7fa206ab9dfd7eae0fe58b798c986dfe4a61fbcc4d8c460e12ae88b242672",
+        "right_pad_9_part_12.obj": "d7e4679222ada66d0ded57070396bf6dbbedc1c8a82e6a40ec2f13bb72742f94",
+        "right_pad_9_part_13.obj": "ac95b6c06f4f080a66eb359b472428dec332620178b6c8c7e868e117c2479c7e",
+        "right_pad_9_part_14.obj": "13e600aa4429f70ae5708e84445807465c1b22f4a2da79541c553e58ca32bc38",
+        "right_pad_9_part_15.obj": "6087c6cbf46c89430622915ee77cc1a74058302eeb575a98a025961359313a0b",
+        "right_pad_9_part_16.obj": "3266cd94dd3765187e7877b67b004c5b4e3dff3069ae32e61f5ba9b891aaa3ca",
+        "right_pad_9_part_17.obj": "de9e6f24ae16272ae149f1de8974e554b192d5b6f5c2b430435e2b13efea90dc",
+        "right_pad_9_part_18.obj": "136f3e239d8e055d792dc7193906ce592e0e2dbf4c50a150bbee24a7e3637f5d",
+        "right_pad_9_part_19.obj": "074d925cdaab3192ce46174c6fe9458cc24924b0d517eb358e08fba855fbe1c3",
+        "right_pad_9_part_20.obj": "6fcb480ff8cd22a2a06a3462c8855fb18dbbef508ea1e5adcb84bd13d60e19ba",
+        "right_pad_9_part_21.obj": "c79c02291b87e944675512c9d5078f1a0e6ec6fd435735cba328589b457c5907",
+        "right_pad_9_part_22.obj": "1fcffe7a2251254584e9efb0058505ab409406e7068369a384b0818a91d743c0",
+        "right_pad_9_part_23.obj": "414315acd0859c9066ed273b52aaadc13dd6b0b0a3f4a6cc30964045c3375a37",
+        "right_pad_9_part_24.obj": "9fc177c63118d6ee7dbbc919bc9beca9bb5e8caea457a11c848201de19f367e8",
+        "right_pad_9_part_25.obj": "934aaab525f24e3f5661a88f6a42b184fd19f8e998ee8a9ec6fee513781d44c0",
+        "right_pad_9_construction.npz": "d6bb1b1698f3a8945aadaf38d81248b47f558bff9c2a36f0c482f0c1af73a0f8"
+      },
+      "source_to_body_rotation": [
+        [
+          1.1491155306777453e-09,
+          -0.9999998715410667,
+          -0.0005068706442861896
+        ],
+        [
+          -1.0,
+          -1.149115085004638e-09,
+          -1.1704903647470919e-12
+        ],
+        [
+          5.880375108918677e-13,
+          0.0005068706442861896,
+          -0.9999998715410667
+        ]
+      ],
+      "source_to_body_translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inward_axis": [
+        1.149115528118949e-09,
+        -1.0,
+        5.880375108918676e-13
+      ],
+      "source_contact_faces": [
+        1041,
+        1060,
+        1059,
+        1058,
+        1057,
+        1056,
+        1055,
+        1054,
+        1053,
+        1052,
+        4584,
+        4586,
+        4587,
+        4588,
+        4589,
+        4585,
+        1051,
+        1050,
+        1049,
+        1044,
+        1048,
+        1047,
+        1046,
+        1045,
+        1043,
+        1042
+      ],
+      "contact_area_m2": 0.0024352537439772553,
+      "thickness_m": 0.004,
+      "normal_thickness_min_m": 0.003999746813522842,
+      "normal_thickness_max_m": 0.0040002618292219886,
+      "base_bounds_m": [
+        [
+          -0.023141092024659676,
+          0.10257880393282724,
+          -0.025042322631529286
+        ],
+        [
+          0.059548350493515444,
+          0.10757880655256515,
+          0.025061719244185706
+        ]
+      ],
+      "pad_bounds_m": [
+        [
+          -0.023390549403690872,
+          0.09857880393252884,
+          -0.025067818916163283
+        ],
+        [
+          0.05954835049811191,
+          0.10757880655256515,
+          0.02520057009141035
+        ]
+      ],
+      "visual_mesh": "right_pad_9.obj",
+      "collision_meshes": [
+        "right_pad_9_part_00.obj",
+        "right_pad_9_part_01.obj",
+        "right_pad_9_part_02.obj",
+        "right_pad_9_part_03.obj",
+        "right_pad_9_part_04.obj",
+        "right_pad_9_part_05.obj",
+        "right_pad_9_part_06.obj",
+        "right_pad_9_part_07.obj",
+        "right_pad_9_part_08.obj",
+        "right_pad_9_part_09.obj",
+        "right_pad_9_part_10.obj",
+        "right_pad_9_part_11.obj",
+        "right_pad_9_part_12.obj",
+        "right_pad_9_part_13.obj",
+        "right_pad_9_part_14.obj",
+        "right_pad_9_part_15.obj",
+        "right_pad_9_part_16.obj",
+        "right_pad_9_part_17.obj",
+        "right_pad_9_part_18.obj",
+        "right_pad_9_part_19.obj",
+        "right_pad_9_part_20.obj",
+        "right_pad_9_part_21.obj",
+        "right_pad_9_part_22.obj",
+        "right_pad_9_part_23.obj",
+        "right_pad_9_part_24.obj",
+        "right_pad_9_part_25.obj"
+      ],
+      "construction_certificate": "right_pad_9_construction.npz",
+      "offset_method": "mitered normal offset of largest connected inward-facing CAD patch",
+      "collision_method": "closed convex solids per source triangle",
+      "material_status": "unmeasured; inherits previous friction and contact solver parameters",
+      "mass_status": "not added; density unknown, original CAD body inertials retained"
+    }
+  },
+  "coverage": "largest connected inner CAD contact surface on all four fingers",
+  "opposing_pad_contacts_enabled": false,
+  "unmeasured_material_parameters_retained": true,
+  "sum_finger_travel_limit_m": {
+    "left": 0.09132999999881297,
+    "right": 0.0913299932436619
+  },
+  "closure_safety_margin_m": 0,
+  "symmetric_actuator_travel_limit_m": {
+    "left": 0.045664999999406486,
+    "right": 0.04566499662183095
+  },
+  "closure_stop_status": "numerical geometric stop, not measured pad compression; gripper servo damping increased to 80 for stable closure",
+  "closure_constraint": "fixed tendon limits the sum of opposing slide travel at the geometric pad-to-pad gap; bare URDF joint ranges unchanged"
+}

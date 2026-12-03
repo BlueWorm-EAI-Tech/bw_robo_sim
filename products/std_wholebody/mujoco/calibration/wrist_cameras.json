@@ -1,0 +1,50 @@
+{
+  "status": "nominal_uncalibrated",
+  "reference": "paired left/right wrist RGB videos; direction and gross viewpoint only",
+  "environment_camera_used": false,
+  "recorded_resolution": [
+    480,
+    270
+  ],
+  "cameras": {
+    "left": {
+      "body": "A_left_Degree7_link",
+      "pos_m": [
+        0.09,
+        0,
+        0.09
+      ],
+      "xyaxes": [
+        0,
+        -1,
+        0,
+        0.6,
+        0,
+        0.8
+      ],
+      "vertical_fov_deg": 45,
+      "extrinsics_measured": false,
+      "intrinsics_measured": false
+    },
+    "right": {
+      "body": "A_right_Degree7_link",
+      "pos_m": [
+        0.09,
+        0,
+        0.09
+      ],
+      "xyaxes": [
+        0,
+        -1,
+        0,
+        0.6,
+        0,
+        0.8
+      ],
+      "vertical_fov_deg": 45,
+      "extrinsics_measured": false,
+      "intrinsics_measured": false
+    }
+  },
+  "limitations": "No hand-eye calibration, no pixel-accurate reprojection claim. Render at 480x270 to match recorded aspect ratio."
+}

@@ -1,0 +1,2359 @@
+{
+  "source_data_root": "/home/szw-bot1/mantis_data/wholebody",
+  "datasets": [
+    {
+      "name": "add_two_ladles_of_beans_to_the_left_cup_20261002_161639_ep001",
+      "group": "add_two_ladles_of_beans_to_the_left_cup",
+      "split": "train",
+      "frames": 991,
+      "sources": [
+        {
+          "path": "add_two_ladles_of_beans_to_the_left_cup_20261002_161639_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "4f04744bc9a5f8ab91c912fb8ed8f182fea0138beb5a479abd9d7c5f4d33ca7d"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "carry_a_ball_toward_the_container_stop_halfway_and_hold_it_still_for_two_seconds_then_drop_it_in_20261002_153648_ep001",
+      "group": "carry_a_ball_toward_the_container_stop_halfway_and_hold_it_still_for_two_seconds_then_drop_it_in",
+      "split": "train",
+      "frames": 535,
+      "sources": [
+        {
+          "path": "carry_a_ball_toward_the_container_stop_halfway_and_hold_it_still_for_two_seconds_then_drop_it_in_20261002_153648_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "ea6e1445ff936e15ef759904ebf1500e0c3a945462c82bba2d06a4641b385873"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "carry_the_container_with_both_hands_to_the_back_left_corner_20261002_141158_ep002",
+      "group": "carry_the_container_with_both_hands_to_the_back_left_corner",
+      "split": "train",
+      "frames": 487,
+      "sources": [
+        {
+          "path": "carry_the_container_with_both_hands_to_the_back_left_corner_20261002_141158_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "d44d0c73bc453018f7a66fa1dae955e993caaa983bbb8e05d087590466c7ecf1"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "carry_the_container_with_both_hands_to_the_back_left_corner_20261002_141904_ep001",
+      "group": "carry_the_container_with_both_hands_to_the_back_left_corner",
+      "split": "train",
+      "frames": 467,
+      "sources": [
+        {
+          "path": "carry_the_container_with_both_hands_to_the_back_left_corner_20261002_141904_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "f30d0dcd69742d544f6dd6c1056ba581d851c09b0c37e34288ec428c65565233"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "carry_the_stack_of_books_with_both_hands_to_the_far_side_of_the_table_20261002_192638_ep001",
+      "group": "carry_the_stack_of_books_with_both_hands_to_the_far_side_of_the_table",
+      "split": "train",
+      "frames": 500,
+      "sources": [
+        {
+          "path": "carry_the_stack_of_books_with_both_hands_to_the_far_side_of_the_table_20261002_192638_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "aa564a5c65990595f8bf91ba855dd2504c29f7964f25f221e3e377aa56baa414"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "carry_the_tray_with_both_hands_to_the_far_side_of_the_table_20261002_151009_ep001",
+      "group": "carry_the_tray_with_both_hands_to_the_far_side_of_the_table",
+      "split": "validation",
+      "frames": 716,
+      "sources": [
+        {
+          "path": "carry_the_tray_with_both_hands_to_the_far_side_of_the_table_20261002_151009_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "4b196f716ec59671b5b5108e57887e5647d272e4494fda41013f003a09ae4824"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "coil_the_cable_into_a_loop_20261002_180857_ep001",
+      "group": "coil_the_cable_into_a_loop",
+      "split": "test",
+      "frames": 1067,
+      "sources": [
+        {
+          "path": "coil_the_cable_into_a_loop_20261002_180857_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "de1ceed3576a21e267e924ed70d1bae02e4216af9badf8a763d0f81e5ed355f6"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "coil_the_cable_into_a_loop_20261002_180857_ep002",
+      "group": "coil_the_cable_into_a_loop",
+      "split": "test",
+      "frames": 1016,
+      "sources": [
+        {
+          "path": "coil_the_cable_into_a_loop_20261002_180857_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "947326a934823b6a41c38b157b148ee6df48e797048c7d732d732b21c6e7cab8"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "cover_the_bottle_with_a_towel_20261002_172137_ep001",
+      "group": "cover_the_bottle_with_a_towel",
+      "split": "train",
+      "frames": 795,
+      "sources": [
+        {
+          "path": "cover_the_bottle_with_a_towel_20261002_172137_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "5fe1914a6ec473dfb7a4c08717080294640d3249db4cadc8ccd0d33f2d3a8494"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "cover_the_bottle_with_a_towel_20261002_172137_ep002",
+      "group": "cover_the_bottle_with_a_towel",
+      "split": "train",
+      "frames": 829,
+      "sources": [
+        {
+          "path": "cover_the_bottle_with_a_towel_20261002_172137_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "c0e26a0707ca6dc60b7b4384a20b06e0af85fb1db68466b1ab6730e07d2d5038"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "crumple_the_paper_into_a_ball_and_toss_it_into_the_box_20261002_182728_ep002",
+      "group": "crumple_the_paper_into_a_ball_and_toss_it_into_the_box",
+      "split": "train",
+      "frames": 1334,
+      "sources": [
+        {
+          "path": "crumple_the_paper_into_a_ball_and_toss_it_into_the_box_20261002_182728_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "47f7c7a5555a22cc0932761fc6195f4e19ef20eee67c6b4580baee1e242ff05b"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "crumple_the_towel_into_a_ball_then_spread_it_out_flat_20261002_171313_ep001",
+      "group": "crumple_the_towel_into_a_ball_then_spread_it_out_flat",
+      "split": "validation",
+      "frames": 1100,
+      "sources": [
+        {
+          "path": "crumple_the_towel_into_a_ball_then_spread_it_out_flat_20261002_171313_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "4305ae96cbb7730f9c2a4e8ec663da151f92a502ea7f9cc9adefaf791e18d6ea"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "cut_the_egg_tart_in_half_20261002_220117_ep003",
+      "group": "cut_the_egg_tart_in_half",
+      "split": "test",
+      "frames": 612,
+      "sources": [
+        {
+          "path": "cut_the_egg_tart_in_half_20261002_220117_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "a4ae8153e70f04f1b041c9003e328a84bde7e22797f53d7adefe53c562a66a8f"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "cut_the_tofu_20261002_202738_ep003",
+      "group": "cut_the_tofu",
+      "split": "train",
+      "frames": 491,
+      "sources": [
+        {
+          "path": "cut_the_tofu_20261002_202738_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "f240e418043d1d605290f856d68419e6c8814865a214334d49c67306141ab889"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "drag_the_cable_across_the_table_by_one_end_20261002_175808_ep001",
+      "group": "drag_the_cable_across_the_table_by_one_end",
+      "split": "test",
+      "frames": 384,
+      "sources": [
+        {
+          "path": "drag_the_cable_across_the_table_by_one_end_20261002_175808_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "45034207e3006c8f665c6ca96862b1384c157c44a174d00304c518d7146af903"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "drag_the_towel_across_the_table_from_left_to_right_with_the_right_hand_20261002_165532_ep002",
+      "group": "drag_the_towel_across_the_table_from_left_to_right_with_the_right_hand",
+      "split": "train",
+      "frames": 413,
+      "sources": [
+        {
+          "path": "drag_the_towel_across_the_table_from_left_to_right_with_the_right_hand_20261002_165532_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "68f0d236bb0f63f1c2304cf42791eee13dcf85b92326ec599f696163813b8904"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "drag_the_towel_across_the_table_from_right_to_left_with_the_left_hand_20261002_165650_ep001",
+      "group": "drag_the_towel_across_the_table_from_right_to_left_with_the_left_hand",
+      "split": "train",
+      "frames": 592,
+      "sources": [
+        {
+          "path": "drag_the_towel_across_the_table_from_right_to_left_with_the_left_hand_20261002_165650_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "b9569163ca9f7c94813a70dc9ca0fb4c551de7809f7b6b1c93f1a90f2e4f9956"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "drop_a_sponge_into_the_plate_from_as_high_as_you_can_reach_20261002_154247_ep001",
+      "group": "drop_a_sponge_into_the_plate_from_as_high_as_you_can_reach",
+      "split": "test",
+      "frames": 423,
+      "sources": [
+        {
+          "path": "drop_a_sponge_into_the_plate_from_as_high_as_you_can_reach_20261002_154247_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "c71cd7bceb7496ce85c48358bbd02081cab38b538219e0e20cc09723a7017401"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "drop_three_small_items_into_the_bag_one_after_another_20261002_174602_ep001",
+      "group": "drop_three_small_items_into_the_bag_one_after_another",
+      "split": "validation",
+      "frames": 757,
+      "sources": [
+        {
+          "path": "drop_three_small_items_into_the_bag_one_after_another_20261002_174602_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "1dfabf1493e285f16108c66780277fae2899580feb3cb323e73cb5a91d5c994f"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "drop_three_small_items_into_the_bag_one_after_another_20261002_174602_ep002",
+      "group": "drop_three_small_items_into_the_bag_one_after_another",
+      "split": "validation",
+      "frames": 793,
+      "sources": [
+        {
+          "path": "drop_three_small_items_into_the_bag_one_after_another_20261002_174602_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "fa376b19ea732a37b2908a93abf5da7126362b4880c68a985a0e44fe600b1456"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "dump_the_beans_out_of_the_cup_onto_the_tray_20261002_160927_ep001",
+      "group": "dump_the_beans_out_of_the_cup_onto_the_tray",
+      "split": "test",
+      "frames": 420,
+      "sources": [
+        {
+          "path": "dump_the_beans_out_of_the_cup_onto_the_tray_20261002_160927_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "88673000a6f9df81d5ba17bc66060efd59a3a4c2d06ab4700ad5b4a0d9289929"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "find_the_bean_hidden_under_one_of_the_three_upside_down_cups_lifting_one_cup_at_a_time_20261002_155116_ep002",
+      "group": "find_the_bean_hidden_under_one_of_the_three_upside_down_cups_lifting_one_cup_at_a_time",
+      "split": "validation",
+      "frames": 878,
+      "sources": [
+        {
+          "path": "find_the_bean_hidden_under_one_of_the_three_upside_down_cups_lifting_one_cup_at_a_time_20261002_155116_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "f865ddeb5fc69ea90b2417f87691cabfc5e160452daf9df47757d27951292234"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "fit_the_tape_onto_the_upright_post_20261002_204002_ep001",
+      "group": "fit_the_tape_onto_the_upright_post",
+      "split": "train",
+      "frames": 475,
+      "sources": [
+        {
+          "path": "fit_the_tape_onto_the_upright_post_20261002_204002_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "927de9de560618e60df8b551619fe5a47ed5f724a657f60e818a8edcd49cbac4"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "fit_the_tape_onto_the_upright_post_20261002_204002_ep002",
+      "group": "fit_the_tape_onto_the_upright_post",
+      "split": "train",
+      "frames": 591,
+      "sources": [
+        {
+          "path": "fit_the_tape_onto_the_upright_post_20261002_204002_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "476943b9b9a37483cec9b8e85024414bfab8a10b488a330b7b382dc6f80f3fea"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "flatten_the_bag_and_fold_it_in_half_from_left_to_right_20261002_175508_ep001",
+      "group": "flatten_the_bag_and_fold_it_in_half_from_left_to_right",
+      "split": "test",
+      "frames": 1826,
+      "sources": [
+        {
+          "path": "flatten_the_bag_and_fold_it_in_half_from_left_to_right_20261002_175508_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "eb1ff8009e9b56aa8beebdf9a1db55c5b123a93ac4af174b3f32b796b76d4f64"
+        }
+      ],
+      "windows": 6
+    },
+    {
+      "name": "flip_the_book_over_20261002_194118_ep003",
+      "group": "flip_the_book_over",
+      "split": "train",
+      "frames": 393,
+      "sources": [
+        {
+          "path": "flip_the_book_over_20261002_194118_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "4dd39075e83dd607ee217ebdbeaf68fae4fd6c24d6189e63f527250245bcd0a3"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "flip_the_container_upside_down_then_right_side_up_20261002_142742_ep001",
+      "group": "flip_the_container_upside_down_then_right_side_up",
+      "split": "validation",
+      "frames": 971,
+      "sources": [
+        {
+          "path": "flip_the_container_upside_down_then_right_side_up_20261002_142742_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "4ce784c8bf9ab8c9664c2065b58953d28ee3c19d39798e92d507fe1a2dd0ac81"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "flip_the_container_upside_down_then_right_side_up_20261002_142742_ep002",
+      "group": "flip_the_container_upside_down_then_right_side_up",
+      "split": "validation",
+      "frames": 847,
+      "sources": [
+        {
+          "path": "flip_the_container_upside_down_then_right_side_up_20261002_142742_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "44a5635afdd230686616de8058f67e7325194b2b5724ef298146ea86bc439b6d"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "flip_the_paper_over_20261002_182610_ep001",
+      "group": "flip_the_paper_over",
+      "split": "validation",
+      "frames": 380,
+      "sources": [
+        {
+          "path": "flip_the_paper_over_20261002_182610_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "103b1047af937bdc6907647f9c075d978016ae03174291cdf5e4c40fcb727eb4"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "flip_the_tape_roll_over_20261002_111756_ep001",
+      "group": "flip_the_tape_roll_over",
+      "split": "train",
+      "frames": 583,
+      "sources": [
+        {
+          "path": "flip_the_tape_roll_over_20261002_111756_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "46138e31366f3db616cccec9b6c8524b878689fe6572f12295f4aa206ce69ccd"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "flip_the_tape_roll_over_20261002_111756_ep002",
+      "group": "flip_the_tape_roll_over",
+      "split": "train",
+      "frames": 544,
+      "sources": [
+        {
+          "path": "flip_the_tape_roll_over_20261002_111756_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "e4f704230e1b22b87172a722acc9c20a18f32712ca48f48ba91b685431a55deb"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "fold_the_towel_in_half_from_bottom_to_top_then_in_half_again_from_left_to_right_20261002_170354_ep002",
+      "group": "fold_the_towel_in_half_from_bottom_to_top_then_in_half_again_from_left_to_right",
+      "split": "validation",
+      "frames": 1374,
+      "sources": [
+        {
+          "path": "fold_the_towel_in_half_from_bottom_to_top_then_in_half_again_from_left_to_right_20261002_170354_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "b180c046ba2f653bc15033a539d80002cb2262293267911e1bd5c313ef12a513"
+        }
+      ],
+      "windows": 5
+    },
+    {
+      "name": "grind_the_workpiece_20261002_215307_ep001",
+      "group": "grind_the_workpiece",
+      "split": "train",
+      "frames": 486,
+      "sources": [
+        {
+          "path": "grind_the_workpiece_20261002_215307_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "f6e4018972e478bee5f4ee210ad09e2371beeac22ec690a021ad3447cbb54070"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "grind_the_workpiece_20261002_215307_ep002",
+      "group": "grind_the_workpiece",
+      "split": "train",
+      "frames": 478,
+      "sources": [
+        {
+          "path": "grind_the_workpiece_20261002_215307_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "e181114781aa9deea12658145e9e8165b58f87cbe944f6f85729379a420682bb"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "hand_the_book_from_the_right_hand_to_the_left_hand_20261002_192318_ep001",
+      "group": "hand_the_book_from_the_right_hand_to_the_left_hand",
+      "split": "train",
+      "frames": 772,
+      "sources": [
+        {
+          "path": "hand_the_book_from_the_right_hand_to_the_left_hand_20261002_192318_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "58cb8ce7ba9c34bb1a50c99992080aa7aebb1874be467b7fbc4774f9a25e8fc2"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "hand_the_bottle_from_the_left_hand_to_the_right_hand_then_from_the_right_hand_back_to_the_left_20261002_114111_ep002",
+      "group": "hand_the_bottle_from_the_left_hand_to_the_right_hand_then_from_the_right_hand_back_to_the_left",
+      "split": "train",
+      "frames": 773,
+      "sources": [
+        {
+          "path": "hand_the_bottle_from_the_left_hand_to_the_right_hand_then_from_the_right_hand_back_to_the_left_20261002_114111_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "34b01747d53d33f938f10ea30abb32516c209097b5c547a503e4b5bb45718524"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "hand_the_bottle_from_the_right_hand_to_the_left_hand_then_from_the_left_hand_back_to_the_right_20261002_113916_ep001",
+      "group": "hand_the_bottle_from_the_right_hand_to_the_left_hand_then_from_the_left_hand_back_to_the_right",
+      "split": "test",
+      "frames": 1044,
+      "sources": [
+        {
+          "path": "hand_the_bottle_from_the_right_hand_to_the_left_hand_then_from_the_left_hand_back_to_the_right_20261002_113916_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "cbfe2799a764d7dd946d1ad4e992bdee5550284de9f5a0bd72c1936425213cd0"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "hand_the_pen_from_the_left_hand_to_the_right_hand_then_from_the_right_hand_back_to_the_left_20261002_194818_ep001",
+      "group": "hand_the_pen_from_the_left_hand_to_the_right_hand_then_from_the_right_hand_back_to_the_left",
+      "split": "validation",
+      "frames": 1197,
+      "sources": [
+        {
+          "path": "hand_the_pen_from_the_left_hand_to_the_right_hand_then_from_the_right_hand_back_to_the_left_20261002_194818_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "b8a3037eb73a6b51a5f677d8635f28ed3dc62781665c1ec57fc9d1286f7a55f7"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "hand_the_tape_roll_from_the_left_hand_to_the_right_hand_turning_it_over_on_the_way_20261002_104554_ep001",
+      "group": "hand_the_tape_roll_from_the_left_hand_to_the_right_hand_turning_it_over_on_the_way",
+      "split": "validation",
+      "frames": 382,
+      "sources": [
+        {
+          "path": "hand_the_tape_roll_from_the_left_hand_to_the_right_hand_turning_it_over_on_the_way_20261002_104554_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "85c49f9faf85dc85d56469bf8f69265268ef8a308140c0673e506c94de4e9ad5"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "hand_the_tape_roll_from_the_right_hand_to_the_left_hand_turning_it_over_on_the_way_20261002_105921_ep003",
+      "group": "hand_the_tape_roll_from_the_right_hand_to_the_left_hand_turning_it_over_on_the_way",
+      "split": "train",
+      "frames": 527,
+      "sources": [
+        {
+          "path": "hand_the_tape_roll_from_the_right_hand_to_the_left_hand_turning_it_over_on_the_way_20261002_105921_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "aa9d38031002da466ac6d2b482f894cd5ad82140a1e8c2712e5fa6fd4a1ca5f3"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "hand_the_towel_from_the_left_hand_to_the_right_hand_then_toss_it_into_the_box_20261002_163241_ep002",
+      "group": "hand_the_towel_from_the_left_hand_to_the_right_hand_then_toss_it_into_the_box",
+      "split": "train",
+      "frames": 937,
+      "sources": [
+        {
+          "path": "hand_the_towel_from_the_left_hand_to_the_right_hand_then_toss_it_into_the_box_20261002_163241_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "cd0ec86e7575aacfc3d3d79f5515353163b78ba8cd00e14f370f8985cb4a6145"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "hand_the_towel_from_the_right_hand_to_the_left_hand_then_toss_it_into_the_box_20261002_165405_ep001",
+      "group": "hand_the_towel_from_the_right_hand_to_the_left_hand_then_toss_it_into_the_box",
+      "split": "validation",
+      "frames": 566,
+      "sources": [
+        {
+          "path": "hand_the_towel_from_the_right_hand_to_the_left_hand_then_toss_it_into_the_box_20261002_165405_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "a2e800c44063ad7f377fc954d0826220cd0c1e8bccf22b02a0a440fa9abadff6"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "hang_the_tape_roll_on_the_corner_of_the_box_20261002_110249_ep001",
+      "group": "hang_the_tape_roll_on_the_corner_of_the_box",
+      "split": "train",
+      "frames": 291,
+      "sources": [
+        {
+          "path": "hang_the_tape_roll_on_the_corner_of_the_box_20261002_110249_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "8c8047d817d8d600159f7a6d521ed402e7bf732617148168d82594351684f7bb"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "hang_the_tape_roll_on_the_corner_of_the_box_20261002_110249_ep002",
+      "group": "hang_the_tape_roll_on_the_corner_of_the_box",
+      "split": "train",
+      "frames": 453,
+      "sources": [
+        {
+          "path": "hang_the_tape_roll_on_the_corner_of_the_box_20261002_110249_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "88ed6a7392e22fa9fb34b15ca410734e2f3eb0e023889336491b4b3cf60e63b8"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "hold_a_cup_with_both_hands_then_let_go_with_the_left_hand_and_keep_holding_it_with_the_right_20261002_153451_ep001",
+      "group": "hold_a_cup_with_both_hands_then_let_go_with_the_left_hand_and_keep_holding_it_with_the_right",
+      "split": "train",
+      "frames": 451,
+      "sources": [
+        {
+          "path": "hold_a_cup_with_both_hands_then_let_go_with_the_left_hand_and_keep_holding_it_with_the_right_20261002_153451_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "b930e54dda1743b49e0cfe1f3e025227cd86a72744a1e1bb086742ca42b077c1"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "hold_the_bottle_with_the_left_hand_and_put_the_tape_roll_over_it_with_the_right_hand_20261002_112055_ep001",
+      "group": "hold_the_bottle_with_the_left_hand_and_put_the_tape_roll_over_it_with_the_right_hand",
+      "split": "train",
+      "frames": 489,
+      "sources": [
+        {
+          "path": "hold_the_bottle_with_the_left_hand_and_put_the_tape_roll_over_it_with_the_right_hand_20261002_112055_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "d1038aa381d79b97cc8ece73142da9b07d6aaf8fe5f2e77dcbf63b41285bdaf2"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "hold_the_bottle_with_the_left_hand_and_put_the_tape_roll_over_it_with_the_right_hand_20261002_112055_ep002",
+      "group": "hold_the_bottle_with_the_left_hand_and_put_the_tape_roll_over_it_with_the_right_hand",
+      "split": "train",
+      "frames": 440,
+      "sources": [
+        {
+          "path": "hold_the_bottle_with_the_left_hand_and_put_the_tape_roll_over_it_with_the_right_hand_20261002_112055_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "f01d69f1414adc04261fa46e6eb8a32ac8eefbaaec549407ffe2e3d340cb6bb8"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "insert_the_pen_into_the_cup_20261002_195230_ep001",
+      "group": "insert_the_pen_into_the_cup",
+      "split": "train",
+      "frames": 844,
+      "sources": [
+        {
+          "path": "insert_the_pen_into_the_cup_20261002_195230_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "9940bdc201af72636613e235e51d1a8cca68fa80a08abc4f9f142d240dda3324"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "insert_the_pen_into_the_cup_20261002_195230_ep002",
+      "group": "insert_the_pen_into_the_cup",
+      "split": "train",
+      "frames": 478,
+      "sources": [
+        {
+          "path": "insert_the_pen_into_the_cup_20261002_195230_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "6900dcc64e70919831d13f5f4265b162dc33d36b27e4d2097812796a6e7713f4"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "knock_the_cup_over_and_set_it_upright_20261002_215927_ep001",
+      "group": "knock_the_cup_over_and_set_it_upright",
+      "split": "test",
+      "frames": 495,
+      "sources": [
+        {
+          "path": "knock_the_cup_over_and_set_it_upright_20261002_215927_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "8b89416ff53443375485643359930ce43c465f62a57461f73cb2a8da819e40c1"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "knock_the_cup_over_and_set_it_upright_20261002_215927_ep002",
+      "group": "knock_the_cup_over_and_set_it_upright",
+      "split": "test",
+      "frames": 834,
+      "sources": [
+        {
+          "path": "knock_the_cup_over_and_set_it_upright_20261002_215927_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "736f48f3c4823258ab1efd2e2241bed91d6ecc3c028615d1a279b10a59808847"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "ladle_beans_from_the_container_into_the_right_cup_until_the_cup_is_full_20261002_161203_ep001",
+      "group": "ladle_beans_from_the_container_into_the_right_cup_until_the_cup_is_full",
+      "split": "test",
+      "frames": 3861,
+      "sources": [
+        {
+          "path": "ladle_beans_from_the_container_into_the_right_cup_until_the_cup_is_full_20261002_161203_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "0fc40d1d4fa4af666f9576fffb53c6e1a3b7df8120c220bff210f0ae9e3a189e"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "lift_the_bag_by_its_top_edge_and_carry_it_across_the_table_20261002_174821_ep002",
+      "group": "lift_the_bag_by_its_top_edge_and_carry_it_across_the_table",
+      "split": "test",
+      "frames": 351,
+      "sources": [
+        {
+          "path": "lift_the_bag_by_its_top_edge_and_carry_it_across_the_table_20261002_174821_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "9a159d7272f131ab10001fd6a9377e9f28084d4b632bb850695325b3c19cb62d"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "lift_the_bottle_hold_it_still_in_the_air_for_two_seconds_then_set_it_down_in_the_same_spot_20261002_115612_ep001",
+      "group": "lift_the_bottle_hold_it_still_in_the_air_for_two_seconds_then_set_it_down_in_the_same_spot",
+      "split": "test",
+      "frames": 638,
+      "sources": [
+        {
+          "path": "lift_the_bottle_hold_it_still_in_the_air_for_two_seconds_then_set_it_down_in_the_same_spot_20261002_115612_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "9b6399aeaec4771408c0a3641fa557dddda5338c34fa322429db17fb9dec46e5"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "lift_the_bottle_hold_it_still_in_the_air_for_two_seconds_then_set_it_down_in_the_same_spot_20261002_115612_ep002",
+      "group": "lift_the_bottle_hold_it_still_in_the_air_for_two_seconds_then_set_it_down_in_the_same_spot",
+      "split": "test",
+      "frames": 456,
+      "sources": [
+        {
+          "path": "lift_the_bottle_hold_it_still_in_the_air_for_two_seconds_then_set_it_down_in_the_same_spot_20261002_115612_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "63c7c8bfa3970a610ed8fcc51f5c1597f1ec4272d64740e9a6badd7cff1c1fff"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "lift_the_bottle_slowly_as_high_as_you_can_then_set_it_down_fast_on_the_far_side_of_the_table_20261002_120050_ep001",
+      "group": "lift_the_bottle_slowly_as_high_as_you_can_then_set_it_down_fast_on_the_far_side_of_the_table",
+      "split": "train",
+      "frames": 682,
+      "sources": [
+        {
+          "path": "lift_the_bottle_slowly_as_high_as_you_can_then_set_it_down_fast_on_the_far_side_of_the_table_20261002_120050_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "a8687ffd83ce691bfc7c26fa6dd865786ec2410e62488403e148d904bb61d675"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "lift_the_bottle_slowly_as_high_as_you_can_then_set_it_down_fast_on_the_far_side_of_the_table_20261002_120050_ep002",
+      "group": "lift_the_bottle_slowly_as_high_as_you_can_then_set_it_down_fast_on_the_far_side_of_the_table",
+      "split": "train",
+      "frames": 702,
+      "sources": [
+        {
+          "path": "lift_the_bottle_slowly_as_high_as_you_can_then_set_it_down_fast_on_the_far_side_of_the_table_20261002_120050_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "5eeccea11b75715a4af9b6891cc787ced6c107435bbe1bc564584d60587826b8"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "lift_the_stack_of_books_with_the_left_hand_and_the_right_hand_pulled_a_book_out_from_the_middle_20261002_193904_ep001",
+      "group": "lift_the_stack_of_books_with_the_left_hand_and_the_right_hand_pulled_a_book_out_from_the_middle",
+      "split": "test",
+      "frames": 884,
+      "sources": [
+        {
+          "path": "lift_the_stack_of_books_with_the_left_hand_and_the_right_hand_pulled_a_book_out_from_the_middle_20261002_193904_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "b5e680a52f60b669f829a1707a467610a80f3d98762f9e41d73b54fbe173e4eb"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "look_under_the_container_for_the_bean_then_set_the_container_back_down_20261002_154917_ep001",
+      "group": "look_under_the_container_for_the_bean_then_set_the_container_back_down",
+      "split": "validation",
+      "frames": 301,
+      "sources": [
+        {
+          "path": "look_under_the_container_for_the_bean_then_set_the_container_back_down_20261002_154917_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "a83c3ba2fc62e43f165d3e60762f982b7037fa74ecc21c8ae93f69fe93fa6da3"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "measure_out_one_cup_of_beans_and_pour_the_beans_into_the_bag_20261002_162514_ep001",
+      "group": "measure_out_one_cup_of_beans_and_pour_the_beans_into_the_bag",
+      "split": "train",
+      "frames": 1049,
+      "sources": [
+        {
+          "path": "measure_out_one_cup_of_beans_and_pour_the_beans_into_the_bag_20261002_162514_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "112a61b2cff152a639c8c99e69e61ce38dbe981adab32f0c70e58cf9cf1b8aa9"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "measure_out_one_cup_of_beans_and_pour_the_beans_into_the_bag_20261002_162514_ep002",
+      "group": "measure_out_one_cup_of_beans_and_pour_the_beans_into_the_bag",
+      "split": "train",
+      "frames": 3075,
+      "sources": [
+        {
+          "path": "measure_out_one_cup_of_beans_and_pour_the_beans_into_the_bag_20261002_162514_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "85270a9fb22e24efc47c7c9d755735c0af0c24fdecfe269a47d1405d6897794d"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "move_the_books_from_one_shelf_of_the_bookcase_to_the_shelf_above_20261002_214840_ep001",
+      "group": "move_the_books_from_one_shelf_of_the_bookcase_to_the_shelf_above",
+      "split": "train",
+      "frames": 266,
+      "sources": [
+        {
+          "path": "move_the_books_from_one_shelf_of_the_bookcase_to_the_shelf_above_20261002_214840_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "fb52869ac93e9f28fd8d171a32bf9c514417a21e762c59ebb417b33cf1412308"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "move_the_books_from_one_shelf_of_the_bookcase_to_the_shelf_above_20261002_214840_ep003",
+      "group": "move_the_books_from_one_shelf_of_the_bookcase_to_the_shelf_above",
+      "split": "train",
+      "frames": 561,
+      "sources": [
+        {
+          "path": "move_the_books_from_one_shelf_of_the_bookcase_to_the_shelf_above_20261002_214840_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "626d4334aada8c013c9493fa34475bc10b7e6f88a6defc564ace47d0ecb1c90c"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "move_the_bottle_to_the_plate_then_to_the_box_and_finally_back_to_the_center_20261002_135428_ep003",
+      "group": "move_the_bottle_to_the_plate_then_to_the_box_and_finally_back_to_the_center",
+      "split": "train",
+      "frames": 841,
+      "sources": [
+        {
+          "path": "move_the_bottle_to_the_plate_then_to_the_box_and_finally_back_to_the_center_20261002_135428_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "4d1503bbef0a3848b99480b7eb6dbc913589533ce3e93d06a63e32d622d569e5"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "nest_the_tennis_ball_inside_the_container_and_stack_the_lid_on_top_20261002_142304_ep001",
+      "group": "nest_the_tennis_ball_inside_the_container_and_stack_the_lid_on_top",
+      "split": "test",
+      "frames": 676,
+      "sources": [
+        {
+          "path": "nest_the_tennis_ball_inside_the_container_and_stack_the_lid_on_top_20261002_142304_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "bd0bca34729079c9a9cf0dba7ddca6e4a366593f1ce445c2733885e88648c009"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "nest_the_tennis_ball_inside_the_container_and_stack_the_lid_on_top_20261002_142304_ep002",
+      "group": "nest_the_tennis_ball_inside_the_container_and_stack_the_lid_on_top",
+      "split": "test",
+      "frames": 756,
+      "sources": [
+        {
+          "path": "nest_the_tennis_ball_inside_the_container_and_stack_the_lid_on_top_20261002_142304_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "fdc4a20f6d26261a530772b45a142614ea67d5eab6dfa631e10ab209fc748edb"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "open_the_bottle_cap_20261002_215035_ep001",
+      "group": "open_the_bottle_cap",
+      "split": "train",
+      "frames": 603,
+      "sources": [
+        {
+          "path": "open_the_bottle_cap_20261002_215035_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "fc106f125f29c4bdbfdd8afc3c676bf76c3f9233378f8d6f75f92b4c6d1014d5"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "open_the_box_lid_20261002_214527_ep001",
+      "group": "open_the_box_lid",
+      "split": "train",
+      "frames": 317,
+      "sources": [
+        {
+          "path": "open_the_box_lid_20261002_214527_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "6d158985c317ebaaa14266842618eeea27d26c1b7f4629212cbad83adfcdb5b4"
+        }
+      ],
+      "windows": 5
+    },
+    {
+      "name": "open_the_box_lid_20261002_214527_ep002",
+      "group": "open_the_box_lid",
+      "split": "train",
+      "frames": 271,
+      "sources": [
+        {
+          "path": "open_the_box_lid_20261002_214527_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "2f6e25deb8263f8e0d61f0dca33c3b04c239068def6bb3ac9d3f8506e87ccdbb"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "open_the_box_lid_20261002_214527_ep003",
+      "group": "open_the_box_lid",
+      "split": "train",
+      "frames": 801,
+      "sources": [
+        {
+          "path": "open_the_box_lid_20261002_214527_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "1e3cbfab1ef4592ce1c0592a87766534fe2d6562bc22cf5931952c80b8894148"
+        }
+      ],
+      "windows": 6
+    },
+    {
+      "name": "peel_a_strip_of_tape_off_the_tape_roll_and_stick_it_onto_the_box_20261002_113433_ep001",
+      "group": "peel_a_strip_of_tape_off_the_tape_roll_and_stick_it_onto_the_box",
+      "split": "test",
+      "frames": 964,
+      "sources": [
+        {
+          "path": "peel_a_strip_of_tape_off_the_tape_roll_and_stick_it_onto_the_box_20261002_113433_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "5f1d152ed9192f7d1b504f86895c1b006b75c4f9f9e57350d8963c929169e580"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "pick_the_towel_up_by_two_corners_one_in_each_hand_and_stretch_it_out_20261002_170001_ep001",
+      "group": "pick_the_towel_up_by_two_corners_one_in_each_hand_and_stretch_it_out",
+      "split": "train",
+      "frames": 908,
+      "sources": [
+        {
+          "path": "pick_the_towel_up_by_two_corners_one_in_each_hand_and_stretch_it_out_20261002_170001_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "ab68c852fc0453c0532d9663c594ae5f81a5b6e1f3f48c61f04228ec32b8011d"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "pick_the_towel_up_by_two_corners_one_in_each_hand_and_stretch_it_out_20261002_170001_ep003",
+      "group": "pick_the_towel_up_by_two_corners_one_in_each_hand_and_stretch_it_out",
+      "split": "train",
+      "frames": 1091,
+      "sources": [
+        {
+          "path": "pick_the_towel_up_by_two_corners_one_in_each_hand_and_stretch_it_out_20261002_170001_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "ad701dd8688fada2f0ee067f09a6bed71437c83493853ce0a01f3545924829bb"
+        }
+      ],
+      "windows": 6
+    },
+    {
+      "name": "pick_up_one_bean_and_drop_it_into_the_cup_20261002_155904_ep001",
+      "group": "pick_up_one_bean_and_drop_it_into_the_cup",
+      "split": "train",
+      "frames": 549,
+      "sources": [
+        {
+          "path": "pick_up_one_bean_and_drop_it_into_the_cup_20261002_155904_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "224e336c6e33ea8189ecaa0ff724c3c83f3fc06c74e0a98347e0b3abfaceaec4"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "pick_up_the_bottle_rotate_it_to_a_horizontal_position_on_the_plate_and_then_place_it_upright_on_the_plate_20261002_135915_ep002",
+      "group": "pick_up_the_bottle_rotate_it_to_a_horizontal_position_on_the_plate_and_then_place_it_upright_on_the_plate",
+      "split": "test",
+      "frames": 781,
+      "sources": [
+        {
+          "path": "pick_up_the_bottle_rotate_it_to_a_horizontal_position_on_the_plate_and_then_place_it_upright_on_the_plate_20261002_135915_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "fd16de70ebfb51d12b15d4eba884cd0ca1985a14a4d40278ccfcec034e1b8a8c"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "pick_up_the_bottle_rotate_it_to_a_horizontal_position_on_the_plate_and_then_place_it_upright_on_the_plate_20261002_135915_ep003",
+      "group": "pick_up_the_bottle_rotate_it_to_a_horizontal_position_on_the_plate_and_then_place_it_upright_on_the_plate",
+      "split": "test",
+      "frames": 971,
+      "sources": [
+        {
+          "path": "pick_up_the_bottle_rotate_it_to_a_horizontal_position_on_the_plate_and_then_place_it_upright_on_the_plate_20261002_135915_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "3b4a882879c5e1c4f0d81e6d6f0ace4405a33adb145094a3fb576d2b5703772f"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "pick_up_the_pen_from_the_table_and_balance_it_across_the_top_of_the_box_20261002_195006_ep002",
+      "group": "pick_up_the_pen_from_the_table_and_balance_it_across_the_top_of_the_box",
+      "split": "test",
+      "frames": 843,
+      "sources": [
+        {
+          "path": "pick_up_the_pen_from_the_table_and_balance_it_across_the_top_of_the_box_20261002_195006_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "ee35530cf844bd1993452a965868ff49f7c60051cb93db4c5d899b6cfd2aeb8f"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "pierce_one_fish_tofu_cube_with_a_wooden_skewer_20261002_204520_ep003",
+      "group": "pierce_one_fish_tofu_cube_with_a_wooden_skewer",
+      "split": "train",
+      "frames": 772,
+      "sources": [
+        {
+          "path": "pierce_one_fish_tofu_cube_with_a_wooden_skewer_20261002_204520_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "42c3ce4dc5ba58f22adc140516b1da052ef86e744747205cc00fa6d8a3d70837"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "pour_the_beans_from_the_cup_into_the_container_20261002_160503_ep001",
+      "group": "pour_the_beans_from_the_cup_into_the_container",
+      "split": "test",
+      "frames": 462,
+      "sources": [
+        {
+          "path": "pour_the_beans_from_the_cup_into_the_container_20261002_160503_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "bf049110da9aac75ea1760ae70f83319b90bf9d5fdda5644aa4027db03f339d3"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "pour_the_beans_from_the_cup_into_the_container_with_the_left_hand_steadying_the_container_with_the_right_20261002_160718_ep001",
+      "group": "pour_the_beans_from_the_cup_into_the_container_with_the_left_hand_steadying_the_container_with_the_right",
+      "split": "validation",
+      "frames": 670,
+      "sources": [
+        {
+          "path": "pour_the_beans_from_the_cup_into_the_container_with_the_left_hand_steadying_the_container_with_the_right_20261002_160718_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "b5f4dc178c17bb5203e805f61baef66b155f8515d24895fcfaeed8b2f7f9ce01"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "pour_the_beans_from_the_cup_into_the_container_with_the_right_hand_steadying_the_container_with_the_left_20261002_160620_ep001",
+      "group": "pour_the_beans_from_the_cup_into_the_container_with_the_right_hand_steadying_the_container_with_the_left",
+      "split": "validation",
+      "frames": 567,
+      "sources": [
+        {
+          "path": "pour_the_beans_from_the_cup_into_the_container_with_the_right_hand_steadying_the_container_with_the_left_20261002_160620_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "50e3e6696318aa3604b56482fa45ae86b5faa1f22699c14f4d22f4f69fd460fa"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "pour_the_beans_from_the_full_cup_into_the_empty_cup_20261002_160829_ep001",
+      "group": "pour_the_beans_from_the_full_cup_into_the_empty_cup",
+      "split": "train",
+      "frames": 744,
+      "sources": [
+        {
+          "path": "pour_the_beans_from_the_full_cup_into_the_empty_cup_20261002_160829_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "ead292716874b7d9a3fbcb12bb4f3092838f11f2e12d1ffca3ab6e8ad553d021"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "pour_the_water_from_the_bottle_into_the_container_20261002_201712_ep001",
+      "group": "pour_the_water_from_the_bottle_into_the_container",
+      "split": "validation",
+      "frames": 660,
+      "sources": [
+        {
+          "path": "pour_the_water_from_the_bottle_into_the_container_20261002_201712_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "09eb425989e9f986414f5885f82a06aa118b9c79aeb20a900a39298cd36989ac"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "press_the_stapler_20261002_195810_ep002",
+      "group": "press_the_stapler",
+      "split": "train",
+      "frames": 347,
+      "sources": [
+        {
+          "path": "press_the_stapler_20261002_195810_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "e9cfbe071f645bb5dcc865f2770b7cacecbd52687e4aa4a88e4dc4159347b81c"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "pull_out_a_tissue_and_tear_it_20261002_200339_ep001",
+      "group": "pull_out_a_tissue_and_tear_it",
+      "split": "train",
+      "frames": 951,
+      "sources": [
+        {
+          "path": "pull_out_a_tissue_and_tear_it_20261002_200339_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "30e6e87c84d5504a7145e1c02216647b0f68e6129e7974b27d6dd8874a5989a6"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "pull_out_a_tissue_and_wipe_the_book_20261002_200455_ep001",
+      "group": "pull_out_a_tissue_and_wipe_the_book",
+      "split": "validation",
+      "frames": 443,
+      "sources": [
+        {
+          "path": "pull_out_a_tissue_and_wipe_the_book_20261002_200455_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "51fdbcd10cc3c02458b7a85644bdc6e54b0168dab285d9999d930ca283be9ab3"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "pull_the_cable_out_of_the_handle_of_the_cup_20261002_180700_ep001",
+      "group": "pull_the_cable_out_of_the_handle_of_the_cup",
+      "split": "train",
+      "frames": 465,
+      "sources": [
+        {
+          "path": "pull_the_cable_out_of_the_handle_of_the_cup_20261002_180700_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "01911a8b5529722030c2d164ad7a7b458acc9fa611f076143b0cf49bfe1cab8a"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "pull_the_cable_out_of_the_handle_of_the_cup_20261002_180700_ep002",
+      "group": "pull_the_cable_out_of_the_handle_of_the_cup",
+      "split": "train",
+      "frames": 363,
+      "sources": [
+        {
+          "path": "pull_the_cable_out_of_the_handle_of_the_cup_20261002_180700_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "8ad2f52673b93a675c468b072c4d84c7739b39dfb1a02cf3b5683943d82fea21"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "push_the_container_to_the_left_with_the_closed_gripper_then_place_it_back_to_the_center_20261002_145456_ep002",
+      "group": "push_the_container_to_the_left_with_the_closed_gripper_then_place_it_back_to_the_center",
+      "split": "train",
+      "frames": 662,
+      "sources": [
+        {
+          "path": "push_the_container_to_the_left_with_the_closed_gripper_then_place_it_back_to_the_center_20261002_145456_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "4d8879f42a3098b0099e62cee3d7668429b43f7c408e4f82f4f127f4f76cffd1"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "push_the_cup_to_the_left_with_the_closed_gripper_then_place_it_back_to_the_center_20261002_145207_ep001",
+      "group": "push_the_cup_to_the_left_with_the_closed_gripper_then_place_it_back_to_the_center",
+      "split": "train",
+      "frames": 973,
+      "sources": [
+        {
+          "path": "push_the_cup_to_the_left_with_the_closed_gripper_then_place_it_back_to_the_center_20261002_145207_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "a329af0695a07d4b7887b2f891252b287b60d0287b5bbe3ae451ca660fbfc14a"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "push_the_cup_to_the_left_with_the_closed_gripper_then_place_it_back_to_the_center_20261002_145207_ep003",
+      "group": "push_the_cup_to_the_left_with_the_closed_gripper_then_place_it_back_to_the_center",
+      "split": "train",
+      "frames": 808,
+      "sources": [
+        {
+          "path": "push_the_cup_to_the_left_with_the_closed_gripper_then_place_it_back_to_the_center_20261002_145207_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "61d671023ed05909237e1970192cf3d00f5a068b01671d197737c8e1300a2d74"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "push_the_spoon_under_the_tray_then_pull_it_back_out_20261002_151309_ep003",
+      "group": "push_the_spoon_under_the_tray_then_pull_it_back_out",
+      "split": "train",
+      "frames": 1243,
+      "sources": [
+        {
+          "path": "push_the_spoon_under_the_tray_then_pull_it_back_out_20261002_151309_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "c4efa1a3e3abcc4d0eaabaa9c317f7af1ceacc93d721a77790987d672be5b317"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "push_the_tray_to_the_far_side_of_the_table_with_both_hands_20261002_151825_ep001",
+      "group": "push_the_tray_to_the_far_side_of_the_table_with_both_hands",
+      "split": "train",
+      "frames": 704,
+      "sources": [
+        {
+          "path": "push_the_tray_to_the_far_side_of_the_table_with_both_hands_20261002_151825_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "46e8aff37b564013a3242588c475950b7852a6251ef96c67e7b99f2bea4bcc9f"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "put_the_balls_into_the_plate_one_at_a_time_as_fast_as_you_can_20261002_154004_ep001",
+      "group": "put_the_balls_into_the_plate_one_at_a_time_as_fast_as_you_can",
+      "split": "train",
+      "frames": 284,
+      "sources": [
+        {
+          "path": "put_the_balls_into_the_plate_one_at_a_time_as_fast_as_you_can_20261002_154004_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "fff18bf73c6a63ab34d484d241b7ebce318a01b6cf24f29153e87fee0346c501"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "put_the_cup_in_the_middle_of_the_bowl_full_of_beans_then_stack_the_other_cup_on_top_20261002_155442_ep001",
+      "group": "put_the_cup_in_the_middle_of_the_bowl_full_of_beans_then_stack_the_other_cup_on_top",
+      "split": "train",
+      "frames": 1257,
+      "sources": [
+        {
+          "path": "put_the_cup_in_the_middle_of_the_bowl_full_of_beans_then_stack_the_other_cup_on_top_20261002_155442_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "450e3a2861c239aeafc43ff601f898b81534aeda102d96e7f382d8818d0c7da3"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "put_the_tape_roll_over_the_bottle_20261002_112341_ep002",
+      "group": "put_the_tape_roll_over_the_bottle",
+      "split": "test",
+      "frames": 467,
+      "sources": [
+        {
+          "path": "put_the_tape_roll_over_the_bottle_20261002_112341_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "b3ba1494f5e7991481b8e52ac8d18fe6c95f32308d97353ca701700d8da5834a"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "put_the_tape_roll_over_the_bottle_20261002_112341_ep003",
+      "group": "put_the_tape_roll_over_the_bottle",
+      "split": "test",
+      "frames": 472,
+      "sources": [
+        {
+          "path": "put_the_tape_roll_over_the_bottle_20261002_112341_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "c8d3f5dc3b36c2e9c26bcb7b52e613e1cd5b85bd622e9986946b1d1b68e014e6"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "put_the_tools_in_the_box_20261002_220538_ep001",
+      "group": "put_the_tools_in_the_box",
+      "split": "train",
+      "frames": 859,
+      "sources": [
+        {
+          "path": "put_the_tools_in_the_box_20261002_220538_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "33a91c7083f79472a5f805c98d07d5d24500604c5c7e4122d2833726aa9ff274"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "put_the_tools_in_the_box_20261002_220538_ep002",
+      "group": "put_the_tools_in_the_box",
+      "split": "train",
+      "frames": 467,
+      "sources": [
+        {
+          "path": "put_the_tools_in_the_box_20261002_220538_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "2491380a3173b80f7c3f592c0dcbf1f579d9b7089e0f4a9e79fa086bc4e30fea"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "remove_the_fish_tofu_cube_from_the_skewer_to_the_plate_20261002_204353_ep001",
+      "group": "remove_the_fish_tofu_cube_from_the_skewer_to_the_plate",
+      "split": "test",
+      "frames": 1078,
+      "sources": [
+        {
+          "path": "remove_the_fish_tofu_cube_from_the_skewer_to_the_plate_20261002_204353_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "d38881186850307a29f00b463c77d2e6cece97c6ef16c3ffedeb4c20db9ee25c"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "ring_the_bell_20261002_202555_ep001",
+      "group": "ring_the_bell",
+      "split": "test",
+      "frames": 813,
+      "sources": [
+        {
+          "path": "ring_the_bell_20261002_202555_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "04b92922080e0da7b1906f5d06494978982024298453a02f98ef1c6189705f25"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "roll_the_bottle_across_the_table_20261002_140337_ep003",
+      "group": "roll_the_bottle_across_the_table",
+      "split": "test",
+      "frames": 372,
+      "sources": [
+        {
+          "path": "roll_the_bottle_across_the_table_20261002_140337_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "57737bfd872d1fa2fb66d466803ff1fa6a2bf2ef1da8590d85ddc53695dc99b0"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "roll_the_bottle_across_the_table_20261002_140337_ep006",
+      "group": "roll_the_bottle_across_the_table",
+      "split": "test",
+      "frames": 364,
+      "sources": [
+        {
+          "path": "roll_the_bottle_across_the_table_20261002_140337_ep006/data/chunk-000/file-000.parquet",
+          "sha256": "46813d98e1cc5f5ea69ec296de2dedc6e1fe1953e0be2a196f42f68d8a8bf646"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "roll_the_tape_roll_across_the_table_20261002_110737_ep002",
+      "group": "roll_the_tape_roll_across_the_table",
+      "split": "validation",
+      "frames": 207,
+      "sources": [
+        {
+          "path": "roll_the_tape_roll_across_the_table_20261002_110737_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "8ba2b34e8d050c1a00b94fa61adfb0e38aa96f502cf8d7889816865b0c08f7b1"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "scoop_a_ball_up_with_the_container_20261002_154512_ep002",
+      "group": "scoop_a_ball_up_with_the_container",
+      "split": "test",
+      "frames": 963,
+      "sources": [
+        {
+          "path": "scoop_a_ball_up_with_the_container_20261002_154512_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "4baa00965caea5d07fb16d505e73fd3f7d11a54ce92c3e5ce7c0b91297732a29"
+        }
+      ],
+      "windows": 7
+    },
+    {
+      "name": "separate_the_two_snack_bags_20261002_220409_ep001",
+      "group": "separate_the_two_snack_bags",
+      "split": "train",
+      "frames": 497,
+      "sources": [
+        {
+          "path": "separate_the_two_snack_bags_20261002_220409_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "ff63e938712a9e28ce7239e2c07f4bc5dd62800a8ef8b28b258b021c00b2afae"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "shake_a_tray_filled_with_beans_20261002_160013_ep001",
+      "group": "shake_a_tray_filled_with_beans",
+      "split": "train",
+      "frames": 442,
+      "sources": [
+        {
+          "path": "shake_a_tray_filled_with_beans_20261002_160013_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "b2c0619e1c24ad92a96b224157eea6373962f4c95b6de80756536027034d0026"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "shake_the_bag_out_until_it_is_empty_20261002_175403_ep001",
+      "group": "shake_the_bag_out_until_it_is_empty",
+      "split": "train",
+      "frames": 752,
+      "sources": [
+        {
+          "path": "shake_the_bag_out_until_it_is_empty_20261002_175403_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "839888d64bed584cfb872445c6c22d17e21638737fed4a6c68031a70f15d1e59"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "shake_the_bottle_then_set_it_down_gently_20261002_140836_ep001",
+      "group": "shake_the_bottle_then_set_it_down_gently",
+      "split": "train",
+      "frames": 847,
+      "sources": [
+        {
+          "path": "shake_the_bottle_then_set_it_down_gently_20261002_140836_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "53da0d9fdbc8896f34d76df9d489f494f0db6f3c0bd79ee3faf248cb946673b4"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "shake_the_cup_of_beans_then_set_it_down_gently_20261002_163046_ep001",
+      "group": "shake_the_cup_of_beans_then_set_it_down_gently",
+      "split": "train",
+      "frames": 468,
+      "sources": [
+        {
+          "path": "shake_the_cup_of_beans_then_set_it_down_gently_20261002_163046_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "54d90fb547e65d802d5deccb032b0bd9c01db3062c92f4c53e9f99fdda5b9117"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "slide_one_cup_into_the_other_then_slide_them_into_the_box_20261002_222407_ep002",
+      "group": "slide_one_cup_into_the_other_then_slide_them_into_the_box",
+      "split": "test",
+      "frames": 3269,
+      "sources": [
+        {
+          "path": "slide_one_cup_into_the_other_then_slide_them_into_the_box_20261002_222407_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "5dccd1093844f8116e87f2b32cb367248cb25e71c5c8f82ebc8eeeaf8ddd2a45"
+        }
+      ],
+      "windows": 30
+    },
+    {
+      "name": "slide_the_sponge_into_the_box_20261002_143913_ep001",
+      "group": "slide_the_sponge_into_the_box",
+      "split": "validation",
+      "frames": 275,
+      "sources": [
+        {
+          "path": "slide_the_sponge_into_the_box_20261002_143913_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "6063dbf04943add76069de5041849488058c8ffc58d89bc499bf25c4bf6ec16c"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "slide_the_sponge_into_the_box_20261002_143913_ep002",
+      "group": "slide_the_sponge_into_the_box",
+      "split": "validation",
+      "frames": 534,
+      "sources": [
+        {
+          "path": "slide_the_sponge_into_the_box_20261002_143913_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "45a8ee76a9d40981ec230a8fb72a457a8ca6edba897d045489feaec56c6a8a40"
+        }
+      ],
+      "windows": 8
+    },
+    {
+      "name": "smooth_the_labels_on_the_book_20261002_205805_ep001",
+      "group": "smooth_the_labels_on_the_book",
+      "split": "train",
+      "frames": 343,
+      "sources": [
+        {
+          "path": "smooth_the_labels_on_the_book_20261002_205805_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "21820ab4b58c124d863cd15cacb5cf67638c6a754868fa8f405dd256cab4f004"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "snap_the_lid_onto_the_container_and_press_each_corner_down_20261002_144250_ep001",
+      "group": "snap_the_lid_onto_the_container_and_press_each_corner_down",
+      "split": "train",
+      "frames": 815,
+      "sources": [
+        {
+          "path": "snap_the_lid_onto_the_container_and_press_each_corner_down_20261002_144250_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "cacb34bffd815810b582eb6a4bf3c3b1cbe37670c8ba542eb8540bbb533fdfd2"
+        }
+      ],
+      "windows": 7
+    },
+    {
+      "name": "spin_the_tape_roll_flat_on_the_table_20261002_111241_ep003",
+      "group": "spin_the_tape_roll_flat_on_the_table",
+      "split": "train",
+      "frames": 486,
+      "sources": [
+        {
+          "path": "spin_the_tape_roll_flat_on_the_table_20261002_111241_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "0e1047997cbf35b64d10c6a1143243ef642626f374fa21db412c6e7909081009"
+        }
+      ],
+      "windows": 8
+    },
+    {
+      "name": "spin_the_tape_roll_flat_on_the_table_20261002_111241_ep004",
+      "group": "spin_the_tape_roll_flat_on_the_table",
+      "split": "train",
+      "frames": 473,
+      "sources": [
+        {
+          "path": "spin_the_tape_roll_flat_on_the_table_20261002_111241_ep004/data/chunk-000/file-000.parquet",
+          "sha256": "1da170f21666774c7450b6196df190a3467f952fc14094a6ec6a00bdb3ad24f2"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "spread_the_towel_flat_on_the_table_with_both_hands_20261002_170937_ep001",
+      "group": "spread_the_towel_flat_on_the_table_with_both_hands",
+      "split": "train",
+      "frames": 1169,
+      "sources": [
+        {
+          "path": "spread_the_towel_flat_on_the_table_with_both_hands_20261002_170937_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "ec9c29a50ca03cb397b352be93818299064f205444d8f8dccd538ebda17e0f68"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "spread_the_towel_flat_on_the_table_with_both_hands_20261002_170937_ep002",
+      "group": "spread_the_towel_flat_on_the_table_with_both_hands",
+      "split": "train",
+      "frames": 809,
+      "sources": [
+        {
+          "path": "spread_the_towel_flat_on_the_table_with_both_hands_20261002_170937_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "f44788d29e4cc7103259196f7704140405d6db9f38340916b06da258f80f5b6d"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "sprinkle_a_pinch_of_beans_over_the_tray_20261002_161018_ep001",
+      "group": "sprinkle_a_pinch_of_beans_over_the_tray",
+      "split": "test",
+      "frames": 513,
+      "sources": [
+        {
+          "path": "sprinkle_a_pinch_of_beans_over_the_tray_20261002_161018_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "d7a66f31a0436160f1e19d45efdc0ce33fa3ee8feb39c9ee011fff9ce3845b27"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "stack_the_blocks_into_a_tower_20261002_221215_ep001",
+      "group": "stack_the_blocks_into_a_tower",
+      "split": "train",
+      "frames": 578,
+      "sources": [
+        {
+          "path": "stack_the_blocks_into_a_tower_20261002_221215_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "9288bd38fc1e8e38b23737c42ea8deab34726fc8c153bb05a863fb86e8c2d9b2"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "stack_the_cup_on_the_container_then_the_container_on_the_tray_20261002_152021_ep001",
+      "group": "stack_the_cup_on_the_container_then_the_container_on_the_tray",
+      "split": "train",
+      "frames": 587,
+      "sources": [
+        {
+          "path": "stack_the_cup_on_the_container_then_the_container_on_the_tray_20261002_152021_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "2042b211901774fd6d3c828ae751bf18589ddcd5713c6381195d1d5e0d112331"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "stack_the_cups_from_the_table_and_place_them_on_the_tray_20261002_215635_ep003",
+      "group": "stack_the_cups_from_the_table_and_place_them_on_the_tray",
+      "split": "train",
+      "frames": 890,
+      "sources": [
+        {
+          "path": "stack_the_cups_from_the_table_and_place_them_on_the_tray_20261002_215635_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "1bedbc1b7451d00acb5f63d54aece07691567e0b65ca85f373cc69f19dbcbf87"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "stack_the_two_cups_then_unstack_them_20261002_144833_ep001",
+      "group": "stack_the_two_cups_then_unstack_them",
+      "split": "test",
+      "frames": 719,
+      "sources": [
+        {
+          "path": "stack_the_two_cups_then_unstack_them_20261002_144833_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "b69dcd37a7c906e706b2c6d180ba29d8ee00a837aeba1b30aca68c7079375f89"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "stack_the_two_tape_rolls_20261002_110457_ep001",
+      "group": "stack_the_two_tape_rolls",
+      "split": "train",
+      "frames": 336,
+      "sources": [
+        {
+          "path": "stack_the_two_tape_rolls_20261002_110457_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "bf0aa8b09cdb482ad504b8a74dcdc76405dfe3895237060c50b8431fb8ee6714"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "stack_the_two_tape_rolls_20261002_110457_ep002",
+      "group": "stack_the_two_tape_rolls",
+      "split": "train",
+      "frames": 316,
+      "sources": [
+        {
+          "path": "stack_the_two_tape_rolls_20261002_110457_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "ef5ffb0f15af2c16ef1367f3a714642e6f90a78f5f948ff261a63c1d33e047e2"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "stick_a_label_on_the_book_20261002_205228_ep001",
+      "group": "stick_a_label_on_the_book",
+      "split": "train",
+      "frames": 1282,
+      "sources": [
+        {
+          "path": "stick_a_label_on_the_book_20261002_205228_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "d8832405fc05ef7d7e5dcb7f16de2c212735d7438f759b265212a0d9872678fa"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "stir_the_beans_in_the_container_with_the_spoon_20261002_162101_ep001",
+      "group": "stir_the_beans_in_the_container_with_the_spoon",
+      "split": "test",
+      "frames": 422,
+      "sources": [
+        {
+          "path": "stir_the_beans_in_the_container_with_the_spoon_20261002_162101_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "5c5d9e0b611705815c5f28006aca93a5e06fedfe572dd1818ad0b663032b1293"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "stir_the_water_with_a_wooden_spoon_20261002_201832_ep001",
+      "group": "stir_the_water_with_a_wooden_spoon",
+      "split": "test",
+      "frames": 562,
+      "sources": [
+        {
+          "path": "stir_the_water_with_a_wooden_spoon_20261002_201832_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "930e4bc3454ffb5cc84f550941904b240ab348bbb99f2777f19dbf1936ce30e6"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "straighten_the_cable_out_into_a_line_20261002_181648_ep001",
+      "group": "straighten_the_cable_out_into_a_line",
+      "split": "train",
+      "frames": 1093,
+      "sources": [
+        {
+          "path": "straighten_the_cable_out_into_a_line_20261002_181648_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "defe20de218deaf1cde253ece7fc0e4ac132051c68b8ce8b0c3057550890f309"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "straighten_the_cable_out_into_a_line_20261002_181648_ep003",
+      "group": "straighten_the_cable_out_into_a_line",
+      "split": "train",
+      "frames": 1026,
+      "sources": [
+        {
+          "path": "straighten_the_cable_out_into_a_line_20261002_181648_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "93eddd2f2bcfb7cf52659726d8c042c04f6758159d0f8fb1ba9e08c77b93c6df"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "stuff_the_towel_into_the_bag_20261002_173750_ep002",
+      "group": "stuff_the_towel_into_the_bag",
+      "split": "train",
+      "frames": 907,
+      "sources": [
+        {
+          "path": "stuff_the_towel_into_the_bag_20261002_173750_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "fe40f2ada5b0e8106a1919c55f55c474d700cc791eb5a211f2e956e932ecffa9"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "stuff_the_towel_into_the_box_then_pull_it_out_20261002_165756_ep001",
+      "group": "stuff_the_towel_into_the_box_then_pull_it_out",
+      "split": "train",
+      "frames": 898,
+      "sources": [
+        {
+          "path": "stuff_the_towel_into_the_box_then_pull_it_out_20261002_165756_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "a3c9da5ba2c6dc53c3e794cfde658c61c9c427a3f24e319eb54975a876977b35"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "stuff_the_towel_into_the_box_then_pull_it_out_20261002_165756_ep002",
+      "group": "stuff_the_towel_into_the_box_then_pull_it_out",
+      "split": "train",
+      "frames": 1081,
+      "sources": [
+        {
+          "path": "stuff_the_towel_into_the_box_then_pull_it_out_20261002_165756_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "45ed0c4aa386de21ba96f3e6a974c287f365745d3c167dd07efc64da531a91ca"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "switch_the_full_cup_from_the_left_hand_to_the_right_hand_then_switch_the_cup_back_to_the_left_20261002_144553_ep001",
+      "group": "switch_the_full_cup_from_the_left_hand_to_the_right_hand_then_switch_the_cup_back_to_the_left",
+      "split": "train",
+      "frames": 1091,
+      "sources": [
+        {
+          "path": "switch_the_full_cup_from_the_left_hand_to_the_right_hand_then_switch_the_cup_back_to_the_left_20261002_144553_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "8b3d18b0c6923d73aa454b05fa4603972247f6fa8babcbe72114464a03ea1612"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "take_everything_out_of_the_bag_20261002_175218_ep001",
+      "group": "take_everything_out_of_the_bag",
+      "split": "train",
+      "frames": 1161,
+      "sources": [
+        {
+          "path": "take_everything_out_of_the_bag_20261002_175218_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "e1d94edcbb9a215b5f3a45aa0205aa1a54561602037a2b8ddbf8ef37f3de7429"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "take_out_the_book_on_top_20261002_194017_ep001",
+      "group": "take_out_the_book_on_top",
+      "split": "train",
+      "frames": 303,
+      "sources": [
+        {
+          "path": "take_out_the_book_on_top_20261002_194017_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "787e26258ea688aa5d43749e37f7bb98840a2b4470934887e6883f57e993480f"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "take_the_balls_out_of_the_plate_one_at_a_time_and_set_them_on_the_table_slowly_and_gently_20261002_154050_ep001",
+      "group": "take_the_balls_out_of_the_plate_one_at_a_time_and_set_them_on_the_table_slowly_and_gently",
+      "split": "validation",
+      "frames": 1026,
+      "sources": [
+        {
+          "path": "take_the_balls_out_of_the_plate_one_at_a_time_and_set_them_on_the_table_slowly_and_gently_20261002_154050_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "540fbe92b58f63ebb20ca30e21378de11ccf49c59db8745acbb35c9827223b95"
+        }
+      ],
+      "windows": 5
+    },
+    {
+      "name": "take_the_lid_off_the_container_20261002_144040_ep002",
+      "group": "take_the_lid_off_the_container",
+      "split": "validation",
+      "frames": 485,
+      "sources": [
+        {
+          "path": "take_the_lid_off_the_container_20261002_144040_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "5d085ef840dc46bc7ab7cfaf518919814d6e2a103d66375c10b603ef956c4486"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "take_the_pen_off_the_box_and_lay_it_down_in_front_of_you_20261002_195154_ep001",
+      "group": "take_the_pen_off_the_box_and_lay_it_down_in_front_of_you",
+      "split": "test",
+      "frames": 232,
+      "sources": [
+        {
+          "path": "take_the_pen_off_the_box_and_lay_it_down_in_front_of_you_20261002_195154_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "d6a2d15f5adc5e2389e9a4329c7d9df5c57443b4d72b4135569cb5bff660d181"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "take_the_pen_out_of_the_cup_20261002_195411_ep001",
+      "group": "take_the_pen_out_of_the_cup",
+      "split": "train",
+      "frames": 363,
+      "sources": [
+        {
+          "path": "take_the_pen_out_of_the_cup_20261002_195411_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "dbeb99a21cf4b764364debcc84ed5e8215be53ae8a6ac8c2e1c8ea755bc79a2b"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "take_the_pen_out_of_the_cup_20261002_195411_ep002",
+      "group": "take_the_pen_out_of_the_cup",
+      "split": "train",
+      "frames": 281,
+      "sources": [
+        {
+          "path": "take_the_pen_out_of_the_cup_20261002_195411_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "c7ff9be10b0d1525814a5945d38757ab72593509480bebc7a897169339c0f79a"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "take_the_pen_out_of_the_cup_and_draw_a_line_on_the_whiteboard_20261002_201120_ep001",
+      "group": "take_the_pen_out_of_the_cup_and_draw_a_line_on_the_whiteboard",
+      "split": "train",
+      "frames": 702,
+      "sources": [
+        {
+          "path": "take_the_pen_out_of_the_cup_and_draw_a_line_on_the_whiteboard_20261002_201120_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "379812f5b07d4553c00682b73ea693a6b9c6e700a5ceabaa320f9856089c807a"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "tear_off_a_page_20261002_194611_ep001",
+      "group": "tear_off_a_page",
+      "split": "validation",
+      "frames": 1090,
+      "sources": [
+        {
+          "path": "tear_off_a_page_20261002_194611_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "3fd0908f760d5df374c61b06675b93325122d2717beaf0adbc3fe5dc74ace16b"
+        }
+      ],
+      "windows": 5
+    },
+    {
+      "name": "thread_the_end_of_the_cable_through_the_handle_of_the_cup_20261002_180115_ep003",
+      "group": "thread_the_end_of_the_cable_through_the_handle_of_the_cup",
+      "split": "test",
+      "frames": 1342,
+      "sources": [
+        {
+          "path": "thread_the_end_of_the_cable_through_the_handle_of_the_cup_20261002_180115_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "9ff427622fe71e43d3996b6c9e8360075b51bdc71f5fa35d6835981b7bfaefe6"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "thread_the_end_of_the_cable_through_the_handle_of_the_cup_20261002_180115_ep004",
+      "group": "thread_the_end_of_the_cable_through_the_handle_of_the_cup",
+      "split": "test",
+      "frames": 986,
+      "sources": [
+        {
+          "path": "thread_the_end_of_the_cable_through_the_handle_of_the_cup_20261002_180115_ep004/data/chunk-000/file-000.parquet",
+          "sha256": "a09b9a1257872e0eede7f4063fe1772b5026fc6e79f3c04a256d8ab0654e457f"
+        }
+      ],
+      "windows": 5
+    },
+    {
+      "name": "throw_the_cubes_into_the_box_20261002_220937_ep002",
+      "group": "throw_the_cubes_into_the_box",
+      "split": "validation",
+      "frames": 352,
+      "sources": [
+        {
+          "path": "throw_the_cubes_into_the_box_20261002_220937_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "9b6b38ed7bfcf51cc1fa918a135f0930272827eff98b3c52b5486aa83861e376"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "throw_the_cubes_into_the_box_20261002_220937_ep003",
+      "group": "throw_the_cubes_into_the_box",
+      "split": "validation",
+      "frames": 376,
+      "sources": [
+        {
+          "path": "throw_the_cubes_into_the_box_20261002_220937_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "ca49428d1915dab914aed6f87c036d269f7b019aab6a52fc21928310fba408b2"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "throw_the_tennis_ball_into_the_box_20261002_215512_ep002",
+      "group": "throw_the_tennis_ball_into_the_box",
+      "split": "test",
+      "frames": 253,
+      "sources": [
+        {
+          "path": "throw_the_tennis_ball_into_the_box_20261002_215512_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "d2763025f9534df7ca3a1124587a20f30f834ccaa7529de6a29da114bcbe313c"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "throw_the_tennis_ball_into_the_box_20261002_215512_ep003",
+      "group": "throw_the_tennis_ball_into_the_box",
+      "split": "test",
+      "frames": 358,
+      "sources": [
+        {
+          "path": "throw_the_tennis_ball_into_the_box_20261002_215512_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "59a621b3ac808918f4d2342a532ae9c63d4e30cda6b151e911e64379cf4ddd5a"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "tighten_the_drawstring_of_the_bag_20261002_160140_ep003",
+      "group": "tighten_the_drawstring_of_the_bag",
+      "split": "train",
+      "frames": 378,
+      "sources": [
+        {
+          "path": "tighten_the_drawstring_of_the_bag_20261002_160140_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "45ae2206c68e09dc0bd0f6ebbbb3fb07029874a9e3055ef9048427bb61e2dadd"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "tilt_the_tray_so_the_beans_slide_to_one_side_then_set_the_tray_down_level_20261002_155612_ep001",
+      "group": "tilt_the_tray_so_the_beans_slide_to_one_side_then_set_the_tray_down_level",
+      "split": "train",
+      "frames": 420,
+      "sources": [
+        {
+          "path": "tilt_the_tray_so_the_beans_slide_to_one_side_then_set_the_tray_down_level_20261002_155612_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "ed0b8ac24e411a10135cc90be0ed07ae2391c543605f1e408b5568f48461b0dd"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "transfer_a_fish_tofu_cube_from_the_plate_to_the_container_20261002_204943_ep001",
+      "group": "transfer_a_fish_tofu_cube_from_the_plate_to_the_container",
+      "split": "train",
+      "frames": 613,
+      "sources": [
+        {
+          "path": "transfer_a_fish_tofu_cube_from_the_plate_to_the_container_20261002_204943_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "d25dc2d12e985558081d2f415592875d7327350e6296d8dbfaa34007902feea9"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "transfer_four_ladles_of_beans_from_the_container_to_the_tray_one_ladle_at_a_time_20261002_162404_ep001",
+      "group": "transfer_four_ladles_of_beans_from_the_container_to_the_tray_one_ladle_at_a_time",
+      "split": "train",
+      "frames": 976,
+      "sources": [
+        {
+          "path": "transfer_four_ladles_of_beans_from_the_container_to_the_tray_one_ladle_at_a_time_20261002_162404_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "c12e0a568defe8e1e6daa70672e69ae6dce1bf8c3c7951fea07b603789224ef8"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "turn_a_page_then_close_it_20261002_194503_ep001",
+      "group": "turn_a_page_then_close_it",
+      "split": "validation",
+      "frames": 732,
+      "sources": [
+        {
+          "path": "turn_a_page_then_close_it_20261002_194503_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "7f6ffd46104ffa153eb56571a329ce1a940870b8c18edc9e6e126cf0e9e64eed"
+        }
+      ],
+      "windows": 7
+    },
+    {
+      "name": "turn_on_the_switch_on_the_machine_20261002_202025_ep001",
+      "group": "turn_on_the_switch_on_the_machine",
+      "split": "train",
+      "frames": 950,
+      "sources": [
+        {
+          "path": "turn_on_the_switch_on_the_machine_20261002_202025_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "4969536f2c16dfdc7b6ae6797269239c3c9f67f09426ebfaebd8557b123b9ab7"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "turn_the_knob_on_the_machine_20261002_201929_ep001",
+      "group": "turn_the_knob_on_the_machine",
+      "split": "train",
+      "frames": 492,
+      "sources": [
+        {
+          "path": "turn_the_knob_on_the_machine_20261002_201929_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "4988c78c9170e3ba11d50b991b126ab9c85086e2b5ba9e247aca0cb6a14d1697"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "turn_the_knob_three_full_rotations_20261002_202420_ep001",
+      "group": "turn_the_knob_three_full_rotations",
+      "split": "validation",
+      "frames": 939,
+      "sources": [
+        {
+          "path": "turn_the_knob_three_full_rotations_20261002_202420_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "b4d4465e3625faf03513ced5ee1f2d1db22bcb28294e417876c0c51fe96eeb0d"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "twist_the_container_clockwise_180_then_counterclockwise_90_20261002_143015_ep005",
+      "group": "twist_the_container_clockwise_180_then_counterclockwise_90",
+      "split": "train",
+      "frames": 824,
+      "sources": [
+        {
+          "path": "twist_the_container_clockwise_180_then_counterclockwise_90_20261002_143015_ep005/data/chunk-000/file-000.parquet",
+          "sha256": "23102b9fac11aadb27a2fbccfac1e9ef5a0014338aa8c6d10d434be2f8858439"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "uncoil_the_cable_and_pull_it_taut_with_both_hands_20261002_181304_ep001",
+      "group": "uncoil_the_cable_and_pull_it_taut_with_both_hands",
+      "split": "test",
+      "frames": 2276,
+      "sources": [
+        {
+          "path": "uncoil_the_cable_and_pull_it_taut_with_both_hands_20261002_181304_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "2e52bbff80d3a8c958206820831998dd1aed335094bfe223e0c66c1f4f34874e"
+        }
+      ],
+      "windows": 6
+    },
+    {
+      "name": "unfold_the_towel_and_drape_it_over_the_plate_20261002_171445_ep001",
+      "group": "unfold_the_towel_and_drape_it_over_the_plate",
+      "split": "train",
+      "frames": 929,
+      "sources": [
+        {
+          "path": "unfold_the_towel_and_drape_it_over_the_plate_20261002_171445_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "3c1579984f967d891063a9ffb7ee19737dd95afd074f7b77cfc0249163514694"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "unfold_the_towel_and_shake_it_out_20261002_174147_ep001",
+      "group": "unfold_the_towel_and_shake_it_out",
+      "split": "validation",
+      "frames": 1296,
+      "sources": [
+        {
+          "path": "unfold_the_towel_and_shake_it_out_20261002_174147_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "295dbc97c44b8a269be7aaa214559adb9968744c2b3aef49ee721fa662cff0c0"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "unfold_the_towel_completely_20261002_170717_ep001",
+      "group": "unfold_the_towel_completely",
+      "split": "test",
+      "frames": 2651,
+      "sources": [
+        {
+          "path": "unfold_the_towel_completely_20261002_170717_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "be2eb8552b776ee90a266b9a0e3e072f60601948a01ba6e7bbfa1d2ef560c574"
+        }
+      ],
+      "windows": 8
+    },
+    {
+      "name": "unplug_the_charger_from_the_socket_20261002_203440_ep001",
+      "group": "unplug_the_charger_from_the_socket",
+      "split": "train",
+      "frames": 368,
+      "sources": [
+        {
+          "path": "unplug_the_charger_from_the_socket_20261002_203440_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "95c11a84b29055084793739c7fad852f9aeff99aa1739258e77d48fd4b2c0dd8"
+        }
+      ],
+      "windows": 4
+    },
+    {
+      "name": "unplug_the_charger_from_the_socket_and_store_it_in_the_box_20261002_214244_ep001",
+      "group": "unplug_the_charger_from_the_socket_and_store_it_in_the_box",
+      "split": "test",
+      "frames": 693,
+      "sources": [
+        {
+          "path": "unplug_the_charger_from_the_socket_and_store_it_in_the_box_20261002_214244_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "cb5467ce548f7fd25f9a09992efe1b81650251a07cc5abbec7c32c0e7cbb5bed"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "unplug_the_charger_from_the_socket_and_store_it_in_the_box_20261002_214244_ep002",
+      "group": "unplug_the_charger_from_the_socket_and_store_it_in_the_box",
+      "split": "test",
+      "frames": 1646,
+      "sources": [
+        {
+          "path": "unplug_the_charger_from_the_socket_and_store_it_in_the_box_20261002_214244_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "d4086b52a50a8a212f09b180befb520b4277157678264a1e1305040152fb53f8"
+        }
+      ],
+      "windows": 6
+    },
+    {
+      "name": "unstack_the_cup_the_container_and_the_tray_and_spread_them_out_on_the_table_20261002_152308_ep001",
+      "group": "unstack_the_cup_the_container_and_the_tray_and_spread_them_out_on_the_table",
+      "split": "validation",
+      "frames": 623,
+      "sources": [
+        {
+          "path": "unstack_the_cup_the_container_and_the_tray_and_spread_them_out_on_the_table_20261002_152308_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "1c0f0d30023c77a27194a0cfbc79fee1e454447fc92071f5e1781d18fbbde9c8"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "untie_the_knot_on_the_cup_20261002_214733_ep001",
+      "group": "untie_the_knot_on_the_cup",
+      "split": "train",
+      "frames": 405,
+      "sources": [
+        {
+          "path": "untie_the_knot_on_the_cup_20261002_214733_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "618cc833a887b7abdd5cab4cc761a84a9578e3e325435430bb6657820d7730b9"
+        }
+      ],
+      "windows": 2
+    },
+    {
+      "name": "use_the_gripper_to_press_the_space_bar_on_the_keyboard_20261002_201502_ep001",
+      "group": "use_the_gripper_to_press_the_space_bar_on_the_keyboard",
+      "split": "validation",
+      "frames": 462,
+      "sources": [
+        {
+          "path": "use_the_gripper_to_press_the_space_bar_on_the_keyboard_20261002_201502_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "8327dc286a38003dcfc682f74b0ee159e3d42e6670edb896056062f99a89e3ab"
+        }
+      ],
+      "windows": 0
+    },
+    {
+      "name": "use_the_spoon_to_scoop_the_soybeans_from_the_box_into_a_cup_and_finally_pour_them_onto_a_plate_20261002_221727_ep001",
+      "group": "use_the_spoon_to_scoop_the_soybeans_from_the_box_into_a_cup_and_finally_pour_them_onto_a_plate",
+      "split": "train",
+      "frames": 7939,
+      "sources": [
+        {
+          "path": "use_the_spoon_to_scoop_the_soybeans_from_the_box_into_a_cup_and_finally_pour_them_onto_a_plate_20261002_221727_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "7da0d1724b6614043d8c52d69137747abbdf5d13042890b1ede61eceff74038a"
+        }
+      ],
+      "windows": 6
+    },
+    {
+      "name": "wipe_the_books_with_the_towel_20261002_200759_ep001",
+      "group": "wipe_the_books_with_the_towel",
+      "split": "train",
+      "frames": 728,
+      "sources": [
+        {
+          "path": "wipe_the_books_with_the_towel_20261002_200759_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "17cb3554d6f10c8b68b9a8a42149cb3e15bc6f3407dfc24a74ac465e502e7b93"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "wipe_the_table_with_the_towel_in_circles_then_in_straight_strokes_from_left_to_right_20261002_172402_ep003",
+      "group": "wipe_the_table_with_the_towel_in_circles_then_in_straight_strokes_from_left_to_right",
+      "split": "validation",
+      "frames": 787,
+      "sources": [
+        {
+          "path": "wipe_the_table_with_the_towel_in_circles_then_in_straight_strokes_from_left_to_right_20261002_172402_ep003/data/chunk-000/file-000.parquet",
+          "sha256": "3efb405f25c0347fb1ac97d15021023f7c35573dc7c0b1143b881d21c10ffc6d"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "wipe_the_table_with_the_towel_in_circles_then_in_straight_strokes_from_left_to_right_20261002_172402_ep004",
+      "group": "wipe_the_table_with_the_towel_in_circles_then_in_straight_strokes_from_left_to_right",
+      "split": "validation",
+      "frames": 884,
+      "sources": [
+        {
+          "path": "wipe_the_table_with_the_towel_in_circles_then_in_straight_strokes_from_left_to_right_20261002_172402_ep004/data/chunk-000/file-000.parquet",
+          "sha256": "2a3ca4f3027ffef18dbd0f990b5dd4e272ced03be625bb910784c4baf8c23020"
+        }
+      ],
+      "windows": 3
+    },
+    {
+      "name": "wipe_the_whiteboard_with_the_sponge_20261002_220804_ep001",
+      "group": "wipe_the_whiteboard_with_the_sponge",
+      "split": "train",
+      "frames": 405,
+      "sources": [
+        {
+          "path": "wipe_the_whiteboard_with_the_sponge_20261002_220804_ep001/data/chunk-000/file-000.parquet",
+          "sha256": "7426de0670f91db9d360a21539e175cabb1595c7aea8cc538774e417479a778d"
+        }
+      ],
+      "windows": 1
+    },
+    {
+      "name": "wipe_the_whiteboard_with_the_sponge_20261002_220804_ep002",
+      "group": "wipe_the_whiteboard_with_the_sponge",
+      "split": "train",
+      "frames": 326,
+      "sources": [
+        {
+          "path": "wipe_the_whiteboard_with_the_sponge_20261002_220804_ep002/data/chunk-000/file-000.parquet",
+          "sha256": "c9f89bb5620df292a08cefd2d1674625d14ad685390789bbc2249181034924e2"
+        }
+      ],
+      "windows": 2
+    }
+  ],
+  "review_manifest_sha256": "75f6f88aa44b92e795a08cadff1d181d85805e74cf64c3906669e272801400c4",
+  "scene_sha256": "a6dcac56eb9b944db4ac5a6ffc438a9acfd2989f8283792361275a605f1aef5a",
+  "source_code_sha256": {
+    "src/bw_robo_sim/sysid.py": "13922bef8969ed4e77f134f05a6a65ba18c7345576fb9b360c8cbfbc4873b9fe",
+    "src/bw_robo_sim/control.py": "71ba0317dfc09f2598580ced7a2d5f318f944d31bc7a5d0cf4550b32a5807cdd",
+    "src/bw_robo_sim/backends/mujoco_env.py": "9ee79dcde8ae1843745a98aec7d8bae7f16b960a1d0d1390a9c26a9568a95dc4",
+    "scripts/build_assets.py": "10f57bdbbfbc9c62b9282f92ddad49b8886625e6fe20ccf513e238006900b355",
+    "src/bw_robo_sim/review_wrist.py": "45fd84f66bef6c58807cbed0dcdde100688ec382d86fd196cb2fdd9c27c96fb7"
+  },
+  "wrist_videos": {
+    "stack_the_two_tape_rolls_20261002_110457_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "700084def82afea503329abe1e016d350b40f0507003b6fb3af49a8dbefa1724",
+    "stack_the_two_tape_rolls_20261002_110457_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "34d51628f13287b2f9ff7deb5359c890141785aff22bf3dc28095aed9a723c58",
+    "stuff_the_towel_into_the_box_then_pull_it_out_20261002_165756_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "c9f88f86d950e10a4072dad84a523db72568da0b4f14c51f8b7b3f798c5cf68f",
+    "stuff_the_towel_into_the_box_then_pull_it_out_20261002_165756_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "48e38fb6f6645138910604ecfd6dd71041afe900d69786dbbf2cd0850f67e55d",
+    "measure_out_one_cup_of_beans_and_pour_the_beans_into_the_bag_20261002_162514_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "242e1e10a87aa513f8eb9c0489a05d16a0a38a3f9f81b8de74e5aa63085d71c2",
+    "measure_out_one_cup_of_beans_and_pour_the_beans_into_the_bag_20261002_162514_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "c2406d2ce42311a5e79c073dd4b54deb544b398ade2ae63b280cde311637c2fc",
+    "flip_the_tape_roll_over_20261002_111756_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "267207ae32b47a6449243a74d5a3065b0e4efde18920e8fea68d7dc2f64e3d10",
+    "flip_the_tape_roll_over_20261002_111756_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "fc600cc9db1476da650367d51d84c50e580c7460f1a8094a15348a49f19cb040",
+    "add_two_ladles_of_beans_to_the_left_cup_20261002_161639_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "91ad4dd807f35185f56189710dde0bae7f00cdf9e34262481cf4db770cc5fef4",
+    "add_two_ladles_of_beans_to_the_left_cup_20261002_161639_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "269e13ae2117ec10223375f5ee28d2b733b885f3ce56c2d4d408280a82418a7c",
+    "stuff_the_towel_into_the_bag_20261002_173750_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "506aba8a1a3bbcc52c9a4b42740b2dc2bb37296210ac6623112f78efbb893ab3",
+    "stuff_the_towel_into_the_bag_20261002_173750_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "3a9512baf2b114692439541fda2aaaf8a3bdaa44b98cd45ed015e7270e525727",
+    "wipe_the_whiteboard_with_the_sponge_20261002_220804_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "a9dbe6ab5b80587923960e2d0cb7d989b8546aba43b4dc405e861390d28a9f39",
+    "wipe_the_whiteboard_with_the_sponge_20261002_220804_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "ae79eab08dfa38520111c8248f8c5db1012e3dd79696a83e1e32b869d20ac961",
+    "crumple_the_paper_into_a_ball_and_toss_it_into_the_box_20261002_182728_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "fbf04e474f32b180125a5a39467bf99437aa5da66c029898f2c44c13e7d89d8a",
+    "crumple_the_paper_into_a_ball_and_toss_it_into_the_box_20261002_182728_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "2d38f253e1afcb3e03b5aacc144ce34d7de83efb0f2270e8ec72ea5960acf9aa",
+    "stick_a_label_on_the_book_20261002_205228_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "a65d6582c095a125029db1fe04558465bf00c6486b11263a0564db3d521c6f46",
+    "stick_a_label_on_the_book_20261002_205228_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "efb02b6481ba003d7407eec81849239c124f2128b0d64df8c64316da69840d24",
+    "lift_the_bottle_slowly_as_high_as_you_can_then_set_it_down_fast_on_the_far_side_of_the_table_20261002_120050_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "42b523d144583cb998ed85842cac49d33ba7978c34b78f95e0e0653218c52114",
+    "lift_the_bottle_slowly_as_high_as_you_can_then_set_it_down_fast_on_the_far_side_of_the_table_20261002_120050_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "5a07a83c7f202beb766b078652a7d8edca29d738c5fb3f91a41fa325353cf29c",
+    "take_the_pen_out_of_the_cup_20261002_195411_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "5eb065d635e00c2562cd73f779ea9f73084607631162866284165ce63bd6980a",
+    "take_the_pen_out_of_the_cup_20261002_195411_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "89a54b17994c4cd1705cc17493cfe480931efa6a62a3c31be55509940a263381",
+    "hand_the_bottle_from_the_left_hand_to_the_right_hand_then_from_the_right_hand_back_to_the_left_20261002_114111_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "1fa6b90ae16a141a9c1a84d4f32eb56300bb39d76ab5317e484675f7ecdcb576",
+    "hand_the_bottle_from_the_left_hand_to_the_right_hand_then_from_the_right_hand_back_to_the_left_20261002_114111_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "4d63b9abb86747714777c38391001e865d4b93db9affebe07e43f6db23f2aea1",
+    "cover_the_bottle_with_a_towel_20261002_172137_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "6044ee35bb8de1e3713378d011d4efb91d00f1426ee1439876f8db652e04488a",
+    "cover_the_bottle_with_a_towel_20261002_172137_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "131530c217188ed1745faca3ddc703d0dc37d6dadaaa7ea58cd41f1912f7eb38",
+    "pick_the_towel_up_by_two_corners_one_in_each_hand_and_stretch_it_out_20261002_170001_ep003/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "4b9f2af970ed2d91b77f0c75d53bbdbf715fb89445642ee11621e1c7f718a078",
+    "pick_the_towel_up_by_two_corners_one_in_each_hand_and_stretch_it_out_20261002_170001_ep003/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "c2c081c3cb7655ac346b85a4ee04ebdc0373ff19d807e5bd2bd26e50193f1cf0",
+    "unplug_the_charger_from_the_socket_20261002_203440_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "0eb760c064cfc5f06d50fed4c0ab63727009a97984e38fa4c65bd50acfdec811",
+    "unplug_the_charger_from_the_socket_20261002_203440_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "0c9c69f344ae11c631426a03a1d4b918c8c59839897d9705edcb744e027cbf75",
+    "insert_the_pen_into_the_cup_20261002_195230_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "6cb0f8801936fafa7304247338d5956a32dbaf8a8099a82fd4028a5e8eaa7f52",
+    "insert_the_pen_into_the_cup_20261002_195230_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "84381ef1363cded58f1c83483dfa0ca4c15e203f207e7d12743089aaa83364af",
+    "move_the_bottle_to_the_plate_then_to_the_box_and_finally_back_to_the_center_20261002_135428_ep003/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "bd1bf294b51815e2a10662a8803e37684a9b73a53a00e4ba3537726fd09ca17a",
+    "move_the_bottle_to_the_plate_then_to_the_box_and_finally_back_to_the_center_20261002_135428_ep003/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "787db53094d554256253356a30ec1b745838deded2856d89182ddeb5bf6ee0ee",
+    "pour_the_beans_from_the_full_cup_into_the_empty_cup_20261002_160829_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "b81ee76c2a4350770eb1cff7d92ad22ef27a847aca69642d9bf101b64b33621c",
+    "pour_the_beans_from_the_full_cup_into_the_empty_cup_20261002_160829_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "674265ff8893bd03eff6b709c55f080b73c1986bac11afc3b34c24b9641933a7",
+    "switch_the_full_cup_from_the_left_hand_to_the_right_hand_then_switch_the_cup_back_to_the_left_20261002_144553_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "34a438171cb92a2f49aedc5f33d2dacaeb77b363fb685be42fd33004d764ea36",
+    "switch_the_full_cup_from_the_left_hand_to_the_right_hand_then_switch_the_cup_back_to_the_left_20261002_144553_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "4efc762d67c1c6a4e0dddd28d407ef4cce37903ebffc79cb8adafff387d56340",
+    "throw_the_cubes_into_the_box_20261002_220937_ep003/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "e85cf53cd6bd94ee307e330b870079939da45f65cf4745d5b79c4035b088ff5d",
+    "throw_the_cubes_into_the_box_20261002_220937_ep003/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "5bbe59b406074f7f499dee1ad77e249be2e3bc13a639271c95a19d7ef70635d4",
+    "find_the_bean_hidden_under_one_of_the_three_upside_down_cups_lifting_one_cup_at_a_time_20261002_155116_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "c7d51885ad5afd318b744bc14bd5e286313c1f7f1cc3f08c4f650f41448cc360",
+    "find_the_bean_hidden_under_one_of_the_three_upside_down_cups_lifting_one_cup_at_a_time_20261002_155116_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "ffb954fd9926a07d26807b0332993e4d87ffc6c1153f4238933f8a11173caea8",
+    "knock_the_cup_over_and_set_it_upright_20261002_215927_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "b4512060646b24edb6f591acc421b20efc6b349f49c1b025b52b7e98a049bf5c",
+    "knock_the_cup_over_and_set_it_upright_20261002_215927_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "6c1fe898b7d245b7e945afd8a16315442232ab10335d7a0326eb6087f4f9b4e9",
+    "take_the_pen_off_the_box_and_lay_it_down_in_front_of_you_20261002_195154_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "e2e27dfcd57c63cd99853da296c4d9a43338e196dfe881f6ea6dbd37d91908e5",
+    "take_the_pen_off_the_box_and_lay_it_down_in_front_of_you_20261002_195154_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "8e7acf89d372aa51078d3af56a84c51f41ec4423198f06c51670b360133386d6",
+    "stuff_the_towel_into_the_box_then_pull_it_out_20261002_165756_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "9959290791ef2074d50d15c7110b91bff781919878793ab7d25e8aa500e3da83",
+    "stuff_the_towel_into_the_box_then_pull_it_out_20261002_165756_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "507558e2a406e8966e464ff1801820ffca3414d9cb3f10104e76467ba9df5fe5",
+    "pick_the_towel_up_by_two_corners_one_in_each_hand_and_stretch_it_out_20261002_170001_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "460c2e70fe3ffb840200eb68cf0cdfffbe47bb3d6e6e697302d4a1d469f40473",
+    "pick_the_towel_up_by_two_corners_one_in_each_hand_and_stretch_it_out_20261002_170001_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "328933d26550d99ebc536b39a7ce14fc75e35beed88783c8310aca87349815d8",
+    "pour_the_beans_from_the_cup_into_the_container_with_the_left_hand_steadying_the_container_with_the_right_20261002_160718_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "4fd91814815364cac3eea5fff888b8b297fa4006e056eb66b0ebc9de8641046a",
+    "pour_the_beans_from_the_cup_into_the_container_with_the_left_hand_steadying_the_container_with_the_right_20261002_160718_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "550038574332f4bd652264b250823d8b33226b00325f442d8d33ab26c7bf2b6e",
+    "unfold_the_towel_and_shake_it_out_20261002_174147_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "8a7763deb61d690a2513a5ebb502f23d7967b9c51c639612c7dc966d7b9a7016",
+    "unfold_the_towel_and_shake_it_out_20261002_174147_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "2fa2eef1af8591329b53e930c860463752502b907733ed0ec982b4b2dc8f2ca1",
+    "take_the_balls_out_of_the_plate_one_at_a_time_and_set_them_on_the_table_slowly_and_gently_20261002_154050_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "c487b7fab21b5d8a77c78a984eb292ad8fc297a7f3c37fa7d9f1ac1def4b5bd1",
+    "take_the_balls_out_of_the_plate_one_at_a_time_and_set_them_on_the_table_slowly_and_gently_20261002_154050_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "cea75b02ecf56b7b318fea6d41d54535fedb99e2e74bf12fc67110923940cf81",
+    "coil_the_cable_into_a_loop_20261002_180857_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "81a7b9e701b12d428f26eb2b5076401e69357a204eb067c2138584c5ac4c5a8a",
+    "coil_the_cable_into_a_loop_20261002_180857_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "a82ab0af6159a6cc5bb256d1a7752ef7bba507a0d5f2fc177d655e30f9799ce2",
+    "ring_the_bell_20261002_202555_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "a0612e5a88bcee685c6d5c3a2a23e47fc97dec55a05db7c8f712572a36c65c8c",
+    "ring_the_bell_20261002_202555_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "5b0897261893a1b25f8f9bf6fd6cf28a7f8f298357fcf123ce5662db0772a678",
+    "drop_a_sponge_into_the_plate_from_as_high_as_you_can_reach_20261002_154247_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "4216c168334099d5ea912aebf4abf075d31321c408382643b65063b6c7751e00",
+    "drop_a_sponge_into_the_plate_from_as_high_as_you_can_reach_20261002_154247_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "7b6bccc339f7ef6577f5b4b505954d15dbadb5a51702209e3e63c67e90c0b7b4",
+    "pick_up_the_pen_from_the_table_and_balance_it_across_the_top_of_the_box_20261002_195006_ep002/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "3248b546f2d4c5ac6f6876088bbf44ec6020d79dede30d87869bca443f6244f7",
+    "pick_up_the_pen_from_the_table_and_balance_it_across_the_top_of_the_box_20261002_195006_ep002/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "7e1701a126fceab8ffb0178f0dc91b2bb373093c07234018d8f6e92307551dd4",
+    "stir_the_water_with_a_wooden_spoon_20261002_201832_ep001/videos/observation.images.left_wrist_cam/chunk-000/file-000.mp4": "83d7cf68adeeecdd35c438a88edd8e880767fea7d13f0d1f1cfc32b8ac4d1da6",
+    "stir_the_water_with_a_wooden_spoon_20261002_201832_ep001/videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": "5402d91114d21f4f91b217e07d4ef694de2f1758f394ed2d7ac10f5522b72a97"
+  },
+  "review_basis": "visual separation in sampled paired wrist frames; no force-ground-truth claim",
+  "environment_camera_used": false
+}

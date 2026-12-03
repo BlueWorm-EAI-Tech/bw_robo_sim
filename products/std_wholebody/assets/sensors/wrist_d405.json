@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "device_model": "Intel RealSense D405",
+  "modality": "RGB",
+  "fps": 30,
+  "sampling": "first physics step at or after n/fps, shared stereo timestamp; latest frame per observation",
+  "pixel_convention": "zero-index pixel centers, top-left origin, u right, v down",
+  "projection": "rectified zero-skew pinhole; no distortion, depth, sensor noise, exposure or gain emulation",
+  "real_capture_settings_reference_only": {
+    "auto_exposure": false,
+    "exposure_us": 8000,
+    "gain": 16,
+    "fourcc": "YUYV",
+    "encoding": "rgb8",
+    "jpeg_quality": 85
+  },
+  "nominal_hfov_deg": 87,
+  "cameras": {
+    "left_wrist_cam": {
+      "mujoco_camera": "left_wrist",
+      "reference_serial": "327323070694",
+      "image_key": "observation.images.left_wrist_cam",
+      "reference_frame_id": "left_d405_color_optical_frame",
+      "resolution": [
+        480,
+        270
+      ],
+      "K": [
+        [
+          252.90723006743096,
+          0,
+          239.5
+        ],
+        [
+          0,
+          252.90723006743096,
+          134.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distortion_coefficients": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "intrinsics_status": "uncalibrated nominal 87 degree horizontal FOV; not measured for this device",
+      "mount": {
+        "parent_body": "A_left_Degree7_link",
+        "position_m": [
+          0.09,
+          0,
+          0.09
+        ],
+        "quaternion_wxyz": [
+          0.6324555320336759,
+          0.31622776601683794,
+          -0.31622776601683794,
+          -0.6324555320336759
+        ],
+        "camera_frame_convention": "+X right, +Y up, -Z forward (MuJoCo); exported optical pose uses +X right, +Y down, +Z forward",
+        "status": "approximate; preserves previously accepted wrist mount; no measured hand-eye transform"
+      }
+    },
+    "right_wrist_cam": {
+      "mujoco_camera": "right_wrist",
+      "reference_serial": "260423072118",
+      "image_key": "observation.images.right_wrist_cam",
+      "reference_frame_id": "right_d405_color_optical_frame",
+      "resolution": [
+        480,
+        270
+      ],
+      "K": [
+        [
+          252.90723006743096,
+          0,
+          239.5
+        ],
+        [
+          0,
+          252.90723006743096,
+          134.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distortion_coefficients": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "intrinsics_status": "uncalibrated nominal 87 degree horizontal FOV; not measured for this device",
+      "mount": {
+        "parent_body": "A_right_Degree7_link",
+        "position_m": [
+          0.09,
+          0,
+          0.09
+        ],
+        "quaternion_wxyz": [
+          0.6324555320336759,
+          0.31622776601683794,
+          -0.31622776601683794,
+          -0.6324555320336759
+        ],
+        "camera_frame_convention": "+X right, +Y up, -Z forward (MuJoCo); exported optical pose uses +X right, +Y down, +Z forward",
+        "status": "approximate; preserves previously accepted wrist mount; no measured hand-eye transform"
+      }
+    }
+  }
+}

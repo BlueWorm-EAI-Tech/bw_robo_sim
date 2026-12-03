@@ -1,0 +1,17 @@
+{
+  "cube_position": [
+    0.4,
+    0.2,
+    0.451
+  ],
+  "home": {
+    "C_joint": 0,
+    "A_left_Degree1_joint": 0.20646284,
+    "A_left_Degree2_joint": 0.06092922,
+    "A_left_Degree3_joint": 0.42576479,
+    "A_left_Degree4_joint": -0.03175345,
+    "A_left_Degree5_joint": -0.1404031,
+    "A_left_Degree6_joint": -0.1308971,
+    "A_left_Degree7_joint": -0.42645573
+  }
+}
