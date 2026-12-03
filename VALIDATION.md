@@ -8,8 +8,15 @@ The validation below was recorded before the repository's first commit. Check Gi
 
 - Ubuntu 22.04.5 LTS, RTX 5080, NVIDIA driver 595.99.02, uv 0.9.9, Python 3.11.14.
 - Both `./scripts/setup.sh` and `./scripts/setup.sh --sysid` passed after the installer pinned Python 3.11.
-- `./scripts/demo.sh --output evidence/readme_env_check_20261203` passed with `success: true`, lift and release, and exit code 0.
+- A temporary demo run passed with `success: true`, lift and release, and exit code 0; its output was removed after verification.
 - `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 MUJOCO_GL=egl .venv/bin/python -m pytest -q` passed: 17 tests, 6 Gymnasium warnings. Plugin auto-loading was disabled because the host ROS pytest plugin cannot import its Python 3.10 dependencies into this Python 3.11 environment.
+
+## Resource sizing measurement / 2026-12-03
+
+- One default headless demo: 13.99 s wall time, 15.45 s CPU time, 4083 MiB peak process RSS, 330 MiB peak increase in total GPU memory use, `success: true`.
+- Full 17-test suite: 48.78 s wall time, 49.95 s CPU time, 6238 MiB peak process RSS, 644 MiB peak increase in total GPU memory use, all passed.
+- GPU baseline was 644 MiB on a shared RTX 5080; GPU changes are whole-card samples rather than per-process allocation. Temporary benchmark outputs were removed.
+- Current on-disk sizes: `.venv` 459 MiB, robot assets 258 MiB, `.git` 104 MiB. The README minimum specification is an estimate from these measurements, not a validation on lower-spec hardware.
 
 ## Current default: realdata_v1
 

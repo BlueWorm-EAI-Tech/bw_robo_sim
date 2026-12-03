@@ -22,6 +22,20 @@ PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 MUJOCO_GL=egl .venv/bin/python -m pytest -q
 
 `./scripts/demo.sh --viewer` 需在有可用 `DISPLAY` 的图形桌面运行。重建视频复核图还需系统提供 `ffmpeg`；运行仿真和上述测试不依赖它。更多命令见 [COMMAND.md](COMMAND.md)，验证范围见 [VALIDATION.md](VALIDATION.md)。
 
+### 资源配置建议
+
+以下配置针对单实例运行当前抓放演示或完整测试、默认图像分辨率和 NVIDIA EGL 无头渲染。两档均根据本机峰值及余量估算；只有上文所列 RTX 5080 主机经过实测。推荐配置为桌面、依赖安装和其他常规进程留出更多余量。
+
+| 资源 | 最低配置（估算） | 推荐配置 |
+| --- | --- | --- |
+| 系统 | x86_64 Ubuntu 22.04，Python 3.11、`uv` | 同左；SSD 存储 |
+| CPU | 2 个现代逻辑核心 | 4 个或更多逻辑核心 |
+| 内存 | 12 GiB | 16 GiB 或更多 |
+| 显卡 | 支持 NVIDIA EGL 的 GPU，4 GiB 显存 | 支持 NVIDIA EGL 的 GPU，8 GiB 或更多显存 |
+| 可用磁盘空间 | 3 GiB | 10 GiB 或更多 |
+
+2026-12-03 在上述 RTX 5080 主机测量：演示约 14 秒，进程峰值 RSS 4.1 GiB；17 项测试约 49 秒，峰值 RSS 6.2 GiB。整卡显存相对运行前基线分别最多增加约 330 MiB、644 MiB；这是共享显卡的采样差值，不等于进程独占显存。当前 `.venv` 约 459 MiB，机器人资产约 258 MiB，Git 历史约 104 MiB；磁盘建议还预留依赖下载缓存和运行输出。更高分辨率、并行仿真、桌面查看器或其他 GPU 任务可能需要更多资源。CPU 软件渲染路径未在此环境验证。
+
 ## 快速开始
 
 ```bash
