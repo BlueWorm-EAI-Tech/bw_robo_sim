@@ -4,6 +4,24 @@ BlueWorm 仿真环境与资产库。当前提供 `std_wholebody / mujoco / pick_
 
 默认采用真机数据约束的 `realdata_v1` 有效运动响应配置；保留初版 `baseline` 对照。默认切换已通过物理抓放验证。辨识方法、实际结果及适用边界见 [标定报告](products/std_wholebody/mujoco/calibration/README.md)。
 
+## 运行环境配置（已在本机验证）
+
+验证主机为 Ubuntu 22.04.5 LTS，NVIDIA GeForce RTX 5080、驱动 595.99.02；使用 `uv 0.9.9`、Python 3.11.14、MuJoCo 3.3.7、Gymnasium 1.2.2。运行时依赖由 [pyproject.toml](pyproject.toml) 声明，[uv.lock](uv.lock) 固定版本。项目安装到仓库内的 `.venv`，不需要 ROS、机器人或相机；无头渲染在此主机使用 NVIDIA EGL。其他操作系统、GPU 和驱动组合尚未验证。
+
+先安装 `uv`，并保证可取得 Python 3.11，然后在仓库根目录执行以下已验证命令：
+
+```bash
+cd /home/szw-bot1/bw_robo_sim
+uv --version
+./scripts/setup.sh --sysid
+./scripts/demo.sh --output evidence/acceptance_realdata
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 MUJOCO_GL=egl .venv/bin/python -m pytest -q
+```
+
+`setup.sh` 使用 `uv sync --frozen --python 3.11`；`--sysid` 还安装数据辨识及报告依赖。仅运行仿真和测试可用 `./scripts/setup.sh`。演示脚本默认设置 `MUJOCO_GL=egl`，输出保存在被 Git 忽略的 `evidence/`。本机带 ROS 环境变量，pytest 自动加载的 ROS 插件会使测试启动失败，因此测试命令显式设置 `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1`。2026-12-03 在本机复测：两种安装模式均成功；无头物理抓放演示退出码为 0、`result.json` 的 `success` 为 `true`；上述测试为 17 passed、6 条 Gymnasium API 提示。
+
+`./scripts/demo.sh --viewer` 需在有可用 `DISPLAY` 的图形桌面运行。重建视频复核图还需系统提供 `ffmpeg`；运行仿真和上述测试不依赖它。更多命令见 [COMMAND.md](COMMAND.md)，验证范围见 [VALIDATION.md](VALIDATION.md)。
+
 ## 快速开始
 
 ```bash
