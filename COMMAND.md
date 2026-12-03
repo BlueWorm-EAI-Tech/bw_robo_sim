@@ -9,7 +9,7 @@
 ./scripts/setup.sh --sysid  # 同时安装辨识和报告依赖
 ```
 
-使用项目 `.venv` 及冻结的 `uv.lock`，不修改共享 Python 环境。需要 `uv`；本机 Python 3.11.14、MuJoCo 3.3.7、Gymnasium 1.2.2，支持 NVIDIA EGL。视频复核图重建另外需要 `ffmpeg`。
+使用项目 `.venv` 及冻结的 `uv.lock`，不修改共享 Python 环境。脚本要求 `uv` 和 Python 3.11；本机验证版本为 Python 3.11.14、MuJoCo 3.3.7、Gymnasium 1.2.2，支持 NVIDIA EGL。视频复核图重建另外需要 `ffmpeg`。安装步骤及环境边界见 [README 环境配置](README.md#运行环境配置已在本机验证)。
 
 ## 演示
 
@@ -26,7 +26,7 @@
 ## 测试
 
 ```bash
-MUJOCO_GL=egl .venv/bin/python -m pytest -q
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 MUJOCO_GL=egl .venv/bin/python -m pytest -q
 git diff --check
 ```
 

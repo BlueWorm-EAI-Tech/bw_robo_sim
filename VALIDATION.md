@@ -4,6 +4,13 @@ Host: 208; project: `/home/szw-bot1/bw_robo_sim`.
 
 The validation below was recorded before the repository's first commit. Check Git for the current branch and remote state.
 
+## Environment setup recheck / 2026-12-03
+
+- Ubuntu 22.04.5 LTS, RTX 5080, NVIDIA driver 595.99.02, uv 0.9.9, Python 3.11.14.
+- Both `./scripts/setup.sh` and `./scripts/setup.sh --sysid` passed after the installer pinned Python 3.11.
+- `./scripts/demo.sh --output evidence/readme_env_check_20261203` passed with `success: true`, lift and release, and exit code 0.
+- `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 MUJOCO_GL=egl .venv/bin/python -m pytest -q` passed: 17 tests, 6 Gymnasium warnings. Plugin auto-loading was disabled because the host ROS pytest plugin cannot import its Python 3.10 dependencies into this Python 3.11 environment.
+
 ## Current default: realdata_v1
 
 - Python 3.11.14; MuJoCo 3.3.7; Gymnasium 1.2.2; NVIDIA RTX 5080.
