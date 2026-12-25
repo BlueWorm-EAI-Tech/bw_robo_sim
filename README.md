@@ -1,8 +1,8 @@
 # bw_robo_sim
 
-BlueWorm 仿真环境与资产库。提供 `std_wholebody / mujoco / pick_and_place`：基于 `std_v1` 全身模型的 MuJoCo 桌面抓放环境。使用仓库内的独立 Python 环境，不连接 ROS、真机或真实相机。
+BlueWorm 仿真环境与资产库。提供 `std_wholebody / mujoco / pick_and_place`：基于 `std_v1` 全身模型的 MuJoCo 桌面抓放环境与 `std_wholebody / mujoco / robot_only` ：真机对齐标定后的仿真文件。
 
-默认动力学配置为 `realdata_v1`，另保留 `baseline` 对照。`realdata_v1` 描述的是位置指令到位置反馈的有效闭环响应，不是单独标定的真实电机增益。方法与适用边界见 [标定说明](products/std_wholebody/mujoco/calibration/README.md)。
+默认动力学配置为 `realdata_v1`，另保留 `baseline` 对照。`realdata_v1` 描述位置指令到位置反馈的有效闭环响应。
 
 ## 运行环境
 
@@ -59,9 +59,10 @@ PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 MUJOCO_GL=egl .venv/bin/python -m pytest -q
 bw_robo_sim/
 ├── products/std_wholebody/
 │   ├── assets/robot/                 # std_v1 URDF/STL、OBJ、凸分解网格、夹爪垫片、来源校验值
-│   ├── assets/sensors/               # 腕部 D405 与头部环境相机 D435i 的名义配置
+│   ├── assets/sensors/               # 腕部 D405 与头部环境相机 D435i 的配置
 │   └── mujoco/
 │       ├── pick_and_place/          # scene.xml、task.json
+│       ├── robot_only/              # 纯机器人 scene.xml、task.json
 │       └── calibration/             # 运行配置、复核清单、辨识报告与图表
 ├── src/bw_robo_sim/
 │   ├── __init__.py                   # 产品/引擎/任务选择及 Gymnasium 注册
@@ -73,7 +74,8 @@ bw_robo_sim/
 │   ├── wrist_cameras.py             # 腕部与头部环境相机的 RGB 采样
 │   ├── camera_panel.py              # 演示用三路相机窗口
 │   └── demo.py                      # 物理抓放演示
-├── scripts/                         # 安装、资产重建、辨识和运行入口
+├── scripts/                         # 安装、资产重建、辨识、纯机器人回放和话题同步入口
+├── examples/robot_only/             # 纯机器人回放的示例 episode
 ├── tests/                           # API、控制、渲染和抓放测试
 ├── evidence/                        # 运行输出
 ├── pyproject.toml
@@ -106,7 +108,7 @@ finally:
 - 物理步长 0.002 秒，每动作执行 20 步，控制频率 25 Hz；默认回合上限 750 步。
 - 稀疏奖励：成功为 1，否则为 0。成功要求平面距离 < 3.5 cm、高度误差 < 1.2 cm、方块线速度 < 0.05 m/s，且夹爪已打开；演示还要求曾抬升至 0.50 m 以上。
 - `reset(seed=42, options={"randomize": True})` 对方块 xy 做 ±1.5 cm 随机化。
-- 相机：`overview`、`front`、`left_wrist`、`right_wrist`、`env_cam`。通过 `env.render(camera="left_wrist")` 选择。腕部相机为 480×270，环境相机 `env_cam` 为头部 D435i，640×360。安装位姿按支架网格估计，属于名义外参。
+- 相机：`overview`、`front`、`left_wrist`、`right_wrist`、`env_cam`。通过 `env.render(camera="left_wrist")` 选择。腕部相机为 480×270，环境相机 `env_cam` 为头部 D435i，640×360。安装位姿按支架网格估计。
 
 ## 初始状态
 
@@ -130,9 +132,9 @@ finally:
 
 左右夹爪的四个手指都有贴合 CAD 的约 4 mm 垫片。左夹爪等式约束为 `A_left_Degree9_joint = +A_left_Degree8_joint`，右夹爪为 `A_right_Degree9_joint = -A_right_Degree8_joint`。见 [夹爪垫片说明](products/std_wholebody/assets/robot/GRIPPER_PADDING.md)。
 
-场景中的位置驱动为：`C_joint` 的 kp 4000、kv 40；夹爪主动指 `Degree8` 的 kp 800、kv 80；其余手臂和头部关节的 kp 350、kv 40。这些是场景中的位置伺服参数，不是辨识出的真实电机增益。
+场景中的位置驱动为：`C_joint` 的 kp 4000、kv 40；夹爪主动指 `Degree8` 的 kp 800、kv 80；其余手臂和头部关节的 kp 350、kv 40。
 
-`realdata_v1` 对选中的关节用有效闭环响应替换位置伺服；未选中的关节继续使用上述位置驱动。11 个关节采用拟合响应，3 个手臂关节以及升降和头部保留位置驱动。拟合参数不能解释为真实电机增益、惯量、接触摩擦或夹持力。
+`realdata_v1` 对选中的关节用有效闭环响应替换位置伺服；未选中的关节继续使用上述位置驱动。11 个关节采用拟合响应，3 个手臂关节以及升降和头部保留位置驱动。
 
 ## 相机
 
@@ -140,13 +142,59 @@ finally:
 
 - 腕部相机为 480×270、30 Hz RGB，挂在各自的 `A_*_Degree7_link` 上，使用当前安装朝向。
 - 环境相机 `env_cam` 是头部 D435i，挂在 `H_Degree3_link` 上，随头部俯仰运动，分辨率 640×360。
-- 安装位姿按支架网格估计。内参是名义针孔近似。
+- 安装位姿按支架网格估计。
 
 使用 `make(wrist_images=True)` 启用图像观测。默认配置同时给出左右腕部和 `env_cam` 的 RGB。相机的 K、分辨率、安装位置和姿态可配置，也可用 `camera_config` 传入 JSON 或 dict。
 
 `--viewer` 的三路相机面板显示绿色盘子标记 `target`（site group 1），并隐藏 group 0 的左右 TCP 标记。传感器采集隐藏全部 site，因此传感器图像不含盘子标记。
 
 配置、坐标约定、时序与导出命令见 [相机文档](products/std_wholebody/assets/sensors/README.md)。
+
+## 纯机器人环境回放与话题同步
+
+`products/std_wholebody/mujoco/robot_only/` 只有地面和 v1 机器人。数据集路径用 `--episode` 或 `--data` 指定，可以是 episode 目录、只含一条 episode 的数据集目录，或 parquet 文件。
+
+示例数据：`examples/robot_only/uncoil_the_cable_and_pull_it_taut_with_both_hands_20261002_181304_ep001`，包含双臂动作的关节 parquet 和 meta，不含视频。回放读取关节数据，需要 `./scripts/setup.sh --sysid` 安装的 pyarrow。
+
+```bash
+# 用记录的数据集驱动 robot_only 场景
+.venv/bin/python scripts/replay_robot_only.py \
+  --episode examples/robot_only/uncoil_the_cable_and_pull_it_taut_with_both_hands_20261002_181304_ep001 \
+  --output evidence/robot_only_replay
+
+# 回放 observation.state
+.venv/bin/python scripts/replay_robot_only.py \
+  --data examples/robot_only/uncoil_the_cable_and_pull_it_taut_with_both_hands_20261002_181304_ep001 \
+  --source state
+```
+
+`--source` 可选 `action`（默认）或 `state`。`--mode kinematic` 直接写入关节位置；默认 `dynamic` 由位置执行器跟踪每一帧。`--viewer` 打开查看窗口，`--realtime` 按 30 Hz 播放。输出写到 `evidence/robot_only_replay/`。
+
+默认用全身视角离屏渲染，底座、立柱、头部和双臂在整段回放中完整可见，并写出 `replay.mp4` 和 `replay.gif`，不需要图形桌面。`--no-video` 关闭画面输出。`--camera overview` 或 `--camera front` 可改用场景相机。`--viewer` 只用于图形桌面上的交互窗口。数据集不含升降指令，回放时升降固定在 `C_joint = -0.100` m。 示例回放会生成 `evidence/robot_only_replay/replay.mp4` 和 `evidence/robot_only_replay/replay.gif`。
+
+读取驱动话题并同步到 robot_only 场景：
+
+```bash
+# 先加载 ROS 2 环境，再用能同时导入 rclpy 和 mujoco 的 Python 运行
+python3 scripts/sync_robot_only_topics.py --source command
+
+# 同步驱动反馈
+python3 scripts/sync_robot_only_topics.py --source feedback --namespace <robot-namespace>
+
+# 没有驱动话题发布者时，用示例数据在本机发布相同字段布局的消息做验证
+python3 scripts/sync_robot_only_topics.py --self-test \
+  --episode examples/robot_only/uncoil_the_cable_and_pull_it_taut_with_both_hands_20261002_181304_ep001
+```
+
+`command` 订阅 `Teleop/joint_angle_solution/smooth` 和 `Teleop/gripper_pos`。`feedback` 订阅 `joint_states_fdb_V3`。脚本只订阅，不向机器人发布命令。`--namespace` 为话题加上命名空间前缀。`--duration` 限制运行秒数，默认直到中断。`--self-test` 在仅本机的 ROS 域上发布示例消息并检查同步结果。
+
+关节一致性检查仍使用：
+
+```bash
+.venv/bin/python scripts/compare_robot_only_replay.py --episode <episode-directory>
+```
+
+说明见 [robot_only](products/std_wholebody/mujoco/robot_only/README.md)。
 
 ## 原始 URDF 预览
 

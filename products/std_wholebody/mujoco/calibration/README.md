@@ -16,7 +16,7 @@ env = make(dynamics_profile="realdata_v1")
 q'' = wn² × (u(t-delay) + bias - q) - 2 × damping_ratio × wn × q'
 ```
 
-在 MuJoCo 中通过模型计算力矩实现这一响应，并按仿真关节力矩上限截断。未被选择的关节继续使用位置伺服。拟合参数是有效运动响应参数，不能解释为真实电机 PID、实测力矩、实际惯量或独立测得的传感器延迟。
+在 MuJoCo 中通过模型计算力矩实现这一响应，并按仿真关节力矩上限截断。未被选择的关节继续使用位置伺服。
 
 默认配置对 11 个关节使用拟合响应；左腕 pitch、右腕 roll/pitch 保留 baseline。升降、头部和底盘不使用这组拟合响应。部分参数的可辨识性有限，具体关节见 `realdata_v1.json` 的 `limited_identifiability_joints`。
 
@@ -36,9 +36,9 @@ q'' = wn² × (u(t-delay) + bias - q) - 2 × damping_ratio × wn × q'
 
 ## 相机与接触参数
 
-左右腕部相机挂在对应第 7 关节 link 下，采用名义安装位姿和当前安装朝向。`wrist_cameras.json` 记录其外参和内参均未标定。可用 `make(width=480, height=270)` 使用腕部图像的长宽比。
+左右腕部相机挂在对应第 7 关节 link 下，使用当前安装朝向。可用 `make(width=480, height=270)` 使用腕部图像的长宽比。
 
-仿真 `overview` 和 `front` 是查看场景的虚拟相机。头部环境相机 `env_cam` 是 D435i，挂在 `H_Degree3_link`，分辨率 640×360，位姿按支架网格估计，属于名义外参。
+仿真 `overview` 和 `front` 是查看场景的虚拟相机。头部环境相机 `env_cam` 是 D435i，挂在 `H_Degree3_link`，分辨率 640×360，位姿按支架网格估计。
 
 摩擦、接触柔顺性、物体质量、夹持力，以及连杆质量与惯量不由这组运动响应辨识给出，沿用场景中的参数。
 
@@ -67,8 +67,8 @@ q'' = wn² × (u(t-delay) + bias - q) - 2 × damping_ratio × wn × q'
 
 ## 夹爪垫片
 
-左右四个手指都使用贴合 CAD 的约 4 mm 垫片。材料参数未标定。见 [垫片构造与限制](../../assets/robot/GRIPPER_PADDING.md)。
+左右四个手指都使用贴合 CAD 的约 4 mm 垫片。见 [垫片构造与限制](../../assets/robot/GRIPPER_PADDING.md)。
 
 ## 相机配置
 
-双腕视图为 480×270、30 Hz，并支持分别替换 K 与安装位姿。默认配置还包含头部环境相机 `env_cam`。内参为名义针孔近似，外参未标定。详见 [相机说明](../../assets/sensors/README.md)。
+双腕视图为 480×270、30 Hz，并支持分别替换 K 与安装位姿。默认配置还包含头部环境相机 `env_cam`。详见 [相机说明](../../assets/sensors/README.md)。

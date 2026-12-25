@@ -64,7 +64,7 @@ PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 MUJOCO_GL=egl .venv/bin/python -m pytest -q
 
 ## 夹爪垫片
 
-左右四个手指都使用贴合 CAD 的约 4 mm 垫片。材料参数未标定。见 [垫片构造与限制](products/std_wholebody/assets/robot/GRIPPER_PADDING.md)。
+左右四个手指都使用贴合 CAD 的约 4 mm 垫片。见 [垫片构造与限制](products/std_wholebody/assets/robot/GRIPPER_PADDING.md)。
 
 ## 腕部与头部环境相机 RGB 导出
 
@@ -78,6 +78,44 @@ MUJOCO_GL=egl .venv/bin/python -m bw_robo_sim.capture_wrist \
 ```
 
 默认相机配置在 `products/std_wholebody/assets/sensors/wrist_d405.json`，包含左右腕部 D405 和头部环境相机 `env_cam`。默认导出在 1 秒仿真内从 t=0 开始，共 31 组同步 RGB；每组包含左右腕部各一张 480×270 图像，以及一张 640×360 的 `env_cam` 图像，并写出时间戳、内外参与本次配置。若自定义配置只保留两路腕部相机，则每组只有这两张图。自动图像观测通过 `make(wrist_images=True)` 开启；`env.wrist_frames()` 获取最近一次控制步产生的全部 30 Hz 帧，须每步读取。单次当前时刻快照用 `env.capture_wrist_cameras()`。默认状态观测继续保留。传感器图像隐藏全部 site，因此不含绿色盘子标记。完整参数与内外参约定见 [相机文档](products/std_wholebody/assets/sensors/README.md)。
+
+## 纯机器人场景回放与话题同步
+
+数据集路径用 `--episode` 或 `--data` 指定。示例数据：
+
+```bash
+.venv/bin/python scripts/replay_robot_only.py \
+  --episode examples/robot_only/uncoil_the_cable_and_pull_it_taut_with_both_hands_20261002_181304_ep001 \
+  --output evidence/robot_only_replay
+
+.venv/bin/python scripts/replay_robot_only.py \
+  --data examples/robot_only/uncoil_the_cable_and_pull_it_taut_with_both_hands_20261002_181304_ep001 \
+  --source state --mode kinematic
+```
+
+回放读取关节 parquet，需要 `./scripts/setup.sh --sysid` 安装的 pyarrow。`--source` 默认 `action`。`--mode` 默认 `dynamic`，由位置执行器跟踪每一帧；`kinematic` 直接写入关节位置。
+
+默认用全身视角离屏渲染，底座、立柱、头部和双臂在整段回放中完整可见，并写出 `replay.mp4` 和 `replay.gif`，不需要图形桌面。`--no-video` 关闭画面输出。`--camera overview` 或 `--camera front` 可改用场景相机。`--viewer` 只用于图形桌面上的交互窗口。数据集不含升降指令，回放时升降固定在 `C_joint = -0.100` m。 输出目录默认 `evidence/robot_only_replay`。
+
+驱动话题同步只订阅，不向机器人发布命令。先加载 ROS 2 环境，再用能同时导入 `rclpy` 和 `mujoco` 的 Python 运行：
+
+```bash
+python3 scripts/sync_robot_only_topics.py --source command
+python3 scripts/sync_robot_only_topics.py --source feedback --namespace <robot-namespace>
+
+python3 scripts/sync_robot_only_topics.py --self-test \
+  --episode examples/robot_only/uncoil_the_cable_and_pull_it_taut_with_both_hands_20261002_181304_ep001
+```
+
+`command` 订阅 `Teleop/joint_angle_solution/smooth` 和 `Teleop/gripper_pos`。`feedback` 订阅 `joint_states_fdb_V3`。`--self-test` 在仅本机的 ROS 域上发布示例消息并检查同步。
+
+关节坐标一致性检查：
+
+```bash
+.venv/bin/python scripts/compare_robot_only_replay.py --episode <episode-directory>
+```
+
+详见 [robot_only 说明](products/std_wholebody/mujoco/robot_only/README.md)。
 
 ## 原始 URDF 预览
 
