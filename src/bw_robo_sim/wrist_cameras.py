@@ -1,4 +1,4 @@
-"""Configurable wrist RGB pinhole cameras; no hardware access."""
+"""Configurable robot RGB pinhole cameras (wrist + head env); no hardware access."""
 import copy
 import json
 from pathlib import Path
@@ -7,13 +7,24 @@ import mujoco
 import numpy as np
 
 DEFAULT_CONFIG = Path(__file__).resolve().parents[2] / 'products/std_wholebody/assets/sensors/wrist_d405.json'
+# Both wrist roles are required. env_cam (head D435i on H_Degree3_link) is optional so that
+# older two-camera configs and --camera-config overrides keep working.
 ROLES = ('left_wrist_cam', 'right_wrist_cam')
+OPTIONAL_ROLES = ('env_cam',)
+# Public camera aliases: role -> MuJoCo <camera name>.
+MUJOCO_CAMERA_NAMES = {
+    'left_wrist_cam': 'left_wrist',
+    'right_wrist_cam': 'right_wrist',
+    'env_cam': 'env_cam',
+}
 
 
 def load_config(source=None):
     config = copy.deepcopy(source) if isinstance(source, dict) else json.loads(Path(source or DEFAULT_CONFIG).read_text())
-    if config.get('schema_version') != 1 or set(config.get('cameras', {})) != set(ROLES):
-        raise ValueError('Camera config requires schema_version=1 and both wrist roles')
+    roles = set(config.get('cameras', {}))
+    if (config.get('schema_version') != 1 or not set(ROLES) <= roles
+            or not roles <= set(ROLES) | set(OPTIONAL_ROLES)):
+        raise ValueError('Camera config requires schema_version=1, both wrist roles, and optionally env_cam')
     fps = config.get('fps', 0)
     if not np.isfinite(fps) or fps <= 0:
         raise ValueError('Camera fps must be finite and positive')
@@ -32,8 +43,10 @@ def load_config(source=None):
         p, q = np.asarray(pose['position_m']), np.asarray(pose['quaternion_wxyz'])
         if p.shape != (3,) or q.shape != (4,) or not np.all(np.isfinite(np.r_[p, q])) or not np.isclose(np.linalg.norm(q), 1):
             raise ValueError('Mount requires finite position and unit quaternion')
-        if camera['mujoco_camera'] != role.replace('_cam', ''):
-            raise ValueError('Wrist camera names must preserve the public camera aliases')
+        if camera['mujoco_camera'] != MUJOCO_CAMERA_NAMES[role]:
+            raise ValueError('Camera names must preserve the public camera aliases')
+        if camera.get('image_key', 'observation.images.' + role) != 'observation.images.' + role:
+            raise ValueError('image_key must be observation.images.<role>')
     return config
 
 

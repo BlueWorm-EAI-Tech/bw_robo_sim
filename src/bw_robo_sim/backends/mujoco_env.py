@@ -30,7 +30,7 @@ class PickAndPlaceEnv(gym.Env):
         self.dadr=self.model.jnt_dofadr[self.joint_ids]
         self.ranges=self.model.actuator_ctrlrange.copy()
         self.arm_act=np.array([self.model.actuator(f'A_left_Degree{i}_joint').id for i in range(1,8)])
-        self.finger_act=np.array([self.model.actuator(f'A_left_Degree{i}_joint').id for i in [8,9]])
+        self.finger_act=np.array([self.model.actuator('A_left_Degree8_joint').id])  # Degree9 mimics Degree8
         self.tcp_id=self.model.site('left_tcp').id
         self.cube_id=self.model.body('cube').id
         self.cube_qadr=self.model.joint('cube_free').qposadr[0]
@@ -76,8 +76,8 @@ class PickAndPlaceEnv(gym.Env):
             if 'cube' in names: contact_names.update(names-{'cube'})
         contact_geoms=sorted(contact_names)
         contact_names={n.split('_part_')[0] if '_pad_' in n else n for n in contact_names}
-        success=bool(np.linalg.norm(cube[:2]-goal[:2])<.035 and abs(cube[2]-goal[2])<.012 and speed<.05 and released)
         self.lifted=self.lifted or bool(cube[2]>.50)
+        success=bool(self.lifted and np.linalg.norm(cube[:2]-goal[:2])<.035 and abs(cube[2]-goal[2])<.012 and speed<.05 and released)
         info={'is_success':success,'has_lifted':self.lifted,'cube_contacts':sorted(contact_names),'cube_contact_geoms':contact_geoms, 'elapsed_steps':self.elapsed}
         if self.wrist_images:info['wrist_cameras']=self.wrist_cameras.info()
         return info

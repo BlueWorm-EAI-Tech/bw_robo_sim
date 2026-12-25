@@ -12,7 +12,7 @@ def test_conformal_geometry_and_asset_integrity():
     metadata = json.loads((ASSET / 'gripper_padding.json').read_text())
     assert len(metadata['pads']) == 4
     for pad in metadata['pads'].values():
-        folder = ASSET / 'meshes/padding'
+        folder = ASSET / 'meshes' / 'padding'
         source = ASSET / 'meshes' / pad['source_mesh']
         assert hashlib.sha256(source.read_bytes()).hexdigest() == pad['source_sha256']
         for filename, digest in pad['derived_sha256'].items():
@@ -36,16 +36,22 @@ def test_both_empty_grippers_stop_at_padded_gap():
     try:
         env.reset()
         action = env.home.copy()
+        # v1: Degree9 mimics Degree8, so only master finger actuators exist.
         for side in ['left', 'right']:
-            for degree in [8, 9]:
-                action[env.model.actuator(f'A_{side}_Degree{degree}_joint').id] = env.ranges[env.model.actuator(f'A_{side}_Degree{degree}_joint').id, 1]
+            act = env.model.actuator(f'A_{side}_Degree8_joint').id
+            action[act] = env.ranges[act, 1]
         peak = np.zeros(2)
         for _ in range(60 * env.frame_skip):
             env._physics_step(action)
             peak = np.maximum(peak, env.data.ten_length)
         limits = env.model.tendon_range[:, 1]
         assert np.all(peak <= limits + .0001)
-        assert np.all(np.abs(env.data.ten_length-limits) < .0001)
+        assert np.all(np.abs(env.data.ten_length - limits) < .0001)
         assert np.all(np.isfinite(env.data.qpos))
+        # Mimic coupling: slave tracks master.
+        for side, mult in [('left', 1.0), ('right', -1.0)]:
+            q8 = env.data.qpos[env.model.joint(f'A_{side}_Degree8_joint').qposadr[0]]
+            q9 = env.data.qpos[env.model.joint(f'A_{side}_Degree9_joint').qposadr[0]]
+            assert abs(q9 - mult * q8) < 1e-3
     finally:
         env.close()
