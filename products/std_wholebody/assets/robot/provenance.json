@@ -1,6 +1,6 @@
 {
-  "source": "/home/szw-bot1/bw_std_description",
-  "urdf": "/home/szw-bot1/bw_std_description/urdf/std_v1.urdf",
+  "source": "bw_std_description",
+  "urdf": "bw_std_description/urdf/std_v1.urdf",
   "files": {
     "assets/robot/meshes/base_link.STL": "df52dd27d171ddad01b1e4f37504fd9febac8b2e598c86b8775db0169d3f21d9",
     "assets/robot/meshes/base_link.obj": "dce7291cd7cb108a1def831850d5ca6c9843c5468313868880f330be5bb394f1",

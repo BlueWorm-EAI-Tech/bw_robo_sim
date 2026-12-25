@@ -1,14 +1,12 @@
-"""Pick-and-place baseline: complete acceptance checks (DRAFT, not part of the repo).
+"""Pick-and-place acceptance checks.
 
-Run from the repo root on 208:
-  cd /home/szw-bot1/bw_robo_sim
-  MUJOCO_GL=egl PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest -p no:cacheprovider \
-      -rA /tmp/pnp_test_design/test_pnp_baseline_acceptance.py
+Run from the repository root:
+  MUJOCO_GL=egl PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest -p no:cacheprovider       -rA tests/test_pnp_baseline_acceptance.py
 
-Environment overrides (read-only use; nothing is written into the repo):
-  PNP_REPO        repo root (default /home/szw-bot1/bw_robo_sim)
+Environment overrides:
+  PNP_REPO        repo root (default: the repository that contains this test)
   PNP_DEMO_OUTPUT directory that holds demo output (result.json, trace.json, demo.gif).
-                  If unset, the official demo is run into /tmp/pnp_test_design/demo_run.
+                  If unset, the official demo is run into a temporary directory.
 
 The checks target problems a user can see directly: table alignment, objects on the
 table, reset stability, home pose / reach, every demo phase, success criteria,
@@ -16,6 +14,7 @@ contact-only grasping, and visual coverage of the demo.
 Only cameras that exist in the official scene are used (discovered at runtime).
 """
 import json
+import tempfile
 import os
 import sys
 from pathlib import Path
@@ -24,13 +23,13 @@ import numpy as np
 import pytest
 import mujoco
 
-REPO = Path(os.environ.get("PNP_REPO", "/home/szw-bot1/bw_robo_sim"))
+REPO = Path(os.environ.get("PNP_REPO", Path(__file__).resolve().parents[1]))
 if str(REPO / "src") not in sys.path:
     sys.path.insert(0, str(REPO / "src"))
 
 from bw_robo_sim import make  # noqa: E402
 
-OUT = Path("/tmp/pnp_test_design/results")
+OUT = Path(os.environ.get("PNP_TEST_OUTPUT", tempfile.mkdtemp(prefix="pnp_acceptance_")))
 OUT.mkdir(parents=True, exist_ok=True)
 
 PHASES = ["approach", "descend", "grasp", "lift", "transfer", "place", "hold", "release", "retreat", "settle"]

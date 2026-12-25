@@ -11,12 +11,10 @@ from gripper_padding import build_pad
 
 ROOT = Path(__file__).resolve().parents[1]
 PRODUCT = ROOT / 'products/std_wholebody'
-CONVEX_COLLISION = Path('/home/szw-bot1/v1_sim_assets_export/convex_collision')
 sys.path.insert(0, str(ROOT / 'src'))
 from bw_robo_sim.wrist_cameras import load_config, camera_xml
 
 PACKAGE_PREFIXES = (
-    'package://mantis_description/',
     'package://bw_std_description/',
 )
 
@@ -46,6 +44,15 @@ def pose(element):
     q = np.zeros(4)
     mujoco.mju_mat2Quat(q, rotation(element.get('rpy', '0 0 0')).ravel())
     return {'pos': element.get('xyz', '0 0 0'), 'quat': fmt(q)}
+
+
+def recorded_source(source: Path) -> str:
+    """Record a source identity without a machine-specific absolute path."""
+    resolved = source.resolve()
+    try:
+        return str(resolved.relative_to(ROOT))
+    except ValueError:
+        return resolved.name
 
 
 def resolve_urdf(source: Path) -> Path:
@@ -119,7 +126,7 @@ def build_finger_pad(meshes: Path, urdf, side: str, degree: int):
     raise ValueError(f'Pad build failed for {link_name}: ' + ' | '.join(errors))
 
 
-def build(source):
+def build(source, convex_collision=None):
     import mujoco
     source = Path(source)
     dest = PRODUCT / 'assets/robot'
@@ -128,7 +135,11 @@ def build(source):
     urdf_path = resolve_urdf(source)
     shutil.copy2(urdf_path, dest / 'standard.urdf')
     urdf = ET.parse(urdf_path).getroot()
-    manifest = {'source': str(source), 'urdf': str(urdf_path), 'files': {}}
+    manifest = {
+        'source': recorded_source(source),
+        'urdf': recorded_source(source) + '/' + str(urdf_path.relative_to(source)),
+        'files': {},
+    }
     mesh_files = {}
     for mesh in urdf.findall('.//mesh'):
         rel = mesh_relpath(mesh.get('filename'))
@@ -156,30 +167,43 @@ def build(source):
     manifest['files']['assets/robot/standard.urdf'] = hashlib.sha256(urdf_path.read_bytes()).hexdigest()
     (dest / 'provenance.json').write_text(json.dumps(manifest, indent=2) + '\n')
 
-    # CoACD convex collision parts (shared with v1_sim_assets_export).
-    report_path = CONVEX_COLLISION / 'decomposition_report.json'
-    if report_path.exists():
-        decomp_report = json.loads(report_path.read_text())
-    else:
-        decomp_report = {}
-        for meta in sorted(CONVEX_COLLISION.glob('*/meta.json')):
-            info = json.loads(meta.read_text())
-            decomp_report[info['stem']] = info
-    if len(decomp_report) < 25:
-        raise RuntimeError(f'Convex decomposition incomplete: {len(decomp_report)}/25 links in {CONVEX_COLLISION}')
+    # CoACD convex collision parts. Use an explicit export directory when given;
+    # otherwise reuse the convex meshes already stored in this repository.
     convex_dir = meshes / 'convex'
     convex_dir.mkdir(exist_ok=True)
     convex_parts = {}  # link mesh stem -> list of asset names
-    for stem, info in decomp_report.items():
-        names = []
-        for p in info['parts']:
-            src = CONVEX_COLLISION / stem / p['file']
-            dst = convex_dir / p['file']
-            if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
-                shutil.copy2(src, dst)
-            names.append(Path(p['file']).stem)
+    if convex_collision is None:
+        for dst in sorted(convex_dir.glob('*_convex_*.obj')):
+            stem = dst.name.split('_convex_')[0]
+            convex_parts.setdefault(stem, []).append(dst.stem)
             manifest['files'][str(dst.relative_to(PRODUCT))] = hashlib.sha256(dst.read_bytes()).hexdigest()
-        convex_parts[stem] = names
+        if len(convex_parts) < 25:
+            raise RuntimeError(
+                'Convex collision meshes are incomplete in the repository. '
+                'Pass --convex-collision with the decomposition export directory.'
+            )
+    else:
+        convex_collision = Path(convex_collision)
+        report_path = convex_collision / 'decomposition_report.json'
+        if report_path.exists():
+            decomp_report = json.loads(report_path.read_text())
+        else:
+            decomp_report = {}
+            for meta in sorted(convex_collision.glob('*/meta.json')):
+                info = json.loads(meta.read_text())
+                decomp_report[info['stem']] = info
+        if len(decomp_report) < 25:
+            raise RuntimeError(f'Convex decomposition incomplete: {len(decomp_report)}/25 links in {convex_collision}')
+        for stem, info in decomp_report.items():
+            names = []
+            for part in info['parts']:
+                src = convex_collision / stem / part['file']
+                dst = convex_dir / part['file']
+                if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
+                    shutil.copy2(src, dst)
+                names.append(Path(part['file']).stem)
+                manifest['files'][str(dst.relative_to(PRODUCT))] = hashlib.sha256(dst.read_bytes()).hexdigest()
+            convex_parts[stem] = names
     (dest / 'provenance.json').write_text(json.dumps(manifest, indent=2) + '\n')
 
     cameras = load_config()
@@ -431,8 +455,12 @@ def build(source):
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
     p.add_argument(
-        '--source', type=Path,
-        default=Path('/home/szw-bot1/bw_std_description'),
+        '--source', type=Path, required=True,
         help='Description package root containing urdf/ and meshes/',
     )
-    build(p.parse_args().source)
+    p.add_argument(
+        '--convex-collision', type=Path, default=None,
+        help='Optional convex decomposition export. If omitted, reuse meshes/convex already in this repository.',
+    )
+    args = p.parse_args()
+    build(args.source, args.convex_collision)

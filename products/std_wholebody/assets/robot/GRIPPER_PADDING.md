@@ -1,36 +1,36 @@
-# Conformal gripper pads / 2026-12-02
+# Conformal gripper pads
 
-All four fingers now carry a nominal 4 mm conformal layer on the largest connected inward-facing contact patch of their original CAD STL. The metal CAD visuals and original body inertials remain unchanged. The tapered footprint and curved contact surface are preserved; this replaces the former left-only box pads. Each pad has 26 convex triangle-prism collision pieces rather than a single convex hull that would flatten the curve. Black meshes are visible; collision pieces are hidden.
+左右夹爪的四个手指都带有贴合原始 CAD 的约 4 mm 垫片，覆盖各自最大的连通内侧接触面。金属 CAD 外观和原始连杆惯量保持不变。垫片保留收窄轮廓和弯曲接触面。每个垫片由 166 个按源三角面生成的闭合凸块组成。黑色网格可见，碰撞块隐藏。
+
+左右夹爪通过关节等式约束联动：`A_left_Degree9_joint = +A_left_Degree8_joint`，`A_right_Degree9_joint = -A_right_Degree8_joint`。
 
 ## Geometry and closure
 
-- Normal thickness: 3.999747 to 4.000262 mm (all four source patches).
-- Contact patch area: approximately 2435 square mm per finger.
-- Padded open gap: 91.33 mm, approximately 8 mm less than the bare CAD gap.
-- Symmetric position-target maximum: approximately 45.665 mm per finger. Bare URDF joint ranges are retained, while actuator/action ranges reflect the pads.
-- Empty closure uses a fixed-tendon sum-of-slide-travel limit at the geometric gap. Gripper position-servo velocity damping is increased from 8 to 80 N s/m to prevent closure overshoot with the padded target range. The tendon stop uses no extra activation margin. These are numerical control/stop settings, not identified pad stiffness or damping.
-- Opposing pad-to-pad collision is disabled to avoid thin, tiled contact normals flipping after tunnelling. Pad-object and pad-scene collisions remain enabled. This is an approximate empty-closure stop, not a deformable rubber model.
-- Metallic finger backing still has no separate collision model. Contact outside the padded region is not validated.
+- 法向厚度：四个垫片为 3.999532 到 4.000776 mm。
+- 接触面面积：每个手指约 2366 平方毫米。
+- 带垫片后的闭合行程上限：左夹爪两指行程之和 83.980 mm，右夹爪 83.961 mm。对应的单指位置目标上限约为 41.990 mm 和 41.980 mm。
+- 原始 URDF 的手指关节范围仍保留，执行器范围按垫片后的行程设置。
+- 空载闭合用固定腱限制两指滑移行程之和。夹爪位置伺服的速度阻尼为 kv 80。腱限位没有额外激活余量。这些是数值控制和限位设置，不是垫片刚度或阻尼的实测值。
+- 相对的垫片之间关闭碰撞。垫片与物体、垫片与场景的碰撞仍然启用。这是近似的空载闭合限位，不是可变形橡胶模型。
+- 手指金属背面没有单独的碰撞模型。垫片区域以外的接触不在模型范围内。
 
-## Material and identification status
+## Material
 
-By user choice, friction `2 .02 .002`, contact `solref .008 1`, and `solimp .95 .99 .001` remain inherited and **uncalibrated**. Density, pad mass, hardness and compressibility are unknown; no pad mass was invented or added. This geometry update does not establish real grasp force, slip resistance, or payload capacity.
+垫片摩擦为 `2 .02 .002`，接触默认 `solref 0.008 1`、`solimp 0.95 0.99 0.001`，这些参数未标定。密度、垫片质量、硬度和可压缩性未知，模型没有单独加入垫片质量。这组几何不表示真实抓取力、抗滑能力或负载能力。
 
-`realdata_v1` arm-response parameters and `baseline` remain unchanged. Historical identification metrics and their original provenance describe the earlier scene. They must not be read as new-geometry identification results. The new checks establish geometric consistency, numerical closure, rendering and simulated pick/place only.
+`realdata_v1` 和 `baseline` 是有效闭环响应配置，不是真实电机增益。
 
-## Reproduction and evidence
+## Reproduction
 
-From project root:
+在仓库根目录执行：
 
 ```bash
-.venv/bin/python scripts/build_assets.py
-MUJOCO_GL=egl .venv/bin/python -m pytest -q
+.venv/bin/python scripts/build_assets.py --source <description-package>
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 MUJOCO_GL=egl .venv/bin/python -m pytest -q
 ./scripts/demo.sh --output evidence/gripper_padding/realdata_final
 ./scripts/demo.sh --dynamics-profile baseline --output evidence/gripper_padding/baseline_final
 ```
 
-`gripper_padding.json` records source transforms, contact faces, hashes, thickness and derived closure limits. `meshes/padding/*_construction.npz` stores source patches and normal-offset construction certificates. Tests verify asset hashes, source-face coincidence, normal thickness, watertightness and both grippers' maximum closure at each physics step.
+`<description-package>` 是包含 `urdf/std_v1.urdf` 的描述包根目录。
 
-Evidence: `evidence/gripper_padding/pytest.txt`, both demo output directories, `left_closeup.png`, `right_closeup.png`, and `closure_probe_final.json` (paths relative to project root).
-
-Final validation: 13 tests passed (6 expected Gymnasium API warnings); both profile demos succeeded. Default-profile maximum cube center height: 0.567683703 m. Both grippers' maximum and final slide sums match 91.33 mm within numerical precision, checked at each 2 ms physics step for both profiles.
+`gripper_padding.json` 记录源变换、接触面、哈希、厚度和闭合限位。`meshes/padding/*_construction.npz` 保存源接触面和法向偏移构造记录。测试检查资产哈希、与源面重合、法向厚度、封闭性，以及两侧夹爪在每个物理步的最大闭合。

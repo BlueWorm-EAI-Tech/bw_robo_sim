@@ -226,7 +226,7 @@ def evaluate(windows,candidate,output,publish=False):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('stage',choices=['audit','fit','evaluate','all'])
-    p.add_argument('--data',type=Path,default=Path('/home/szw-bot1/mantis_data/wholebody'))
+    p.add_argument('--data',type=Path,required=True,help='Recorded wholebody dataset root')
     p.add_argument('--output',type=Path,default=ROOT/'evidence/sysid')
     p.add_argument('--review-manifest',type=Path)
     p.add_argument('--publish',action='store_true')

@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
 set -e
 SIM_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
-DESCRIPTION_ROOT="${BW_STD_DESCRIPTION_ROOT:-/home/szw-bot1/bw_std_description}"
+if [[ -z "${BW_STD_DESCRIPTION_ROOT:-}" ]]; then
+  echo 'Set BW_STD_DESCRIPTION_ROOT to the description package root.' >&2
+  exit 2
+fi
+DESCRIPTION_ROOT="$BW_STD_DESCRIPTION_ROOT"
 PREVIEW_ROOT="$SIM_ROOT/evidence/urdf_review/ros"
 source /opt/ros/humble/setup.bash
 if [[ ! -f "$PREVIEW_ROOT/install/share/bw_std_description/package.xml" ]]; then

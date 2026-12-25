@@ -9,7 +9,7 @@ from bw_robo_sim.sysid import ROOT, PROFILE_DIR
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('--data',type=Path,default=Path('/home/szw-bot1/mantis_data/wholebody'))
+    p.add_argument('--data',type=Path,required=True,help='Recorded wholebody dataset root')
     p.add_argument('--manifest',type=Path,default=PROFILE_DIR/'review_manifest.json')
     p.add_argument('--output',type=Path,default=ROOT/'evidence/wrist_review_reproduced')
     p.add_argument('--accepted-only',action='store_true')

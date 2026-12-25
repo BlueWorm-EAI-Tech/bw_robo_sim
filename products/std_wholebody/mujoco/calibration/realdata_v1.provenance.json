@@ -1,5 +1,5 @@
 {
-  "source_data_root": "/home/szw-bot1/mantis_data/wholebody",
+  "source_data_root": "wholebody",
   "datasets": [
     {
       "name": "add_two_ladles_of_beans_to_the_left_cup_20261002_161639_ep001",
